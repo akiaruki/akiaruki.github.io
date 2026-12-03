@@ -1,40 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-app="cam">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <meta name="description" content="Privacy policy for Aki Cam on iPhone: no ads, no tracking, no data collected. Photos and videos go to your Photos library or Files, and purchases are handled by Apple.">
-  <title>Aki Cam privacy policy</title>
-  <link rel="canonical" href="https://akiaruki.github.io/aki-camera/privacy.html">
-  <style>
-    :root { color-scheme: dark; --bg:#080a09; --ink:#f1f3f1; --muted:#adb6af; --line:#ffffff24; --accent:#d9d4c3; }
-    * { box-sizing:border-box; }
-    html { background:var(--bg); color:var(--ink); font-family:Arial,Helvetica,sans-serif; }
-    body { margin:0; font-size:17px; line-height:1.75; }
-    .page { max-width:800px; margin:auto; padding:32px 24px 64px; }
-    nav { margin-bottom:56px; }
-    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; overflow-wrap:anywhere; }
-    a:hover { color:#fff; }
-    a:focus-visible { outline:2px solid var(--accent); outline-offset:5px; border-radius:2px; }
-    .eyebrow { color:var(--muted); font-size:13px; letter-spacing:.08em; text-transform:uppercase; margin:0 0 12px; }
-    h1 { font-size:clamp(32px,7vw,52px); line-height:1.12; letter-spacing:-.045em; font-weight:600; margin:0 0 22px; }
-    header { padding-bottom:32px; border-bottom:1px solid var(--line); }
-    .date { font-size:14px; color:var(--muted); margin:0; }
-    section { margin-top:34px; }
-    h2 { font-size:21px; line-height:1.35; letter-spacing:-.02em; font-weight:600; margin:0 0 12px; }
-    p { margin:0; overflow-wrap:break-word; }
-    footer { border-top:1px solid var(--line); margin-top:40px; padding-top:24px; color:var(--muted); font-size:14px; }
-    footer p + p { margin-top:10px; }
-    @media (max-width:480px) { .page { padding:24px 20px 48px; } nav { margin-bottom:40px; } body { font-size:16px; } }
-    @media print { :root { --bg:#fff; --ink:#111; --muted:#444; --line:#aaa; --accent:#111; } .page { max-width:none; padding:0; } nav { display:none; } section { break-inside:avoid; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09090a">
+<meta name="color-scheme" content="dark">
+<title>Aki Cam privacy policy</title>
+<meta name="description" content="Privacy policy for Aki Cam on iPhone: no ads, no tracking, no data collected. Photos and videos go to your Photos library or Files, and purchases are handled by Apple.">
+<link rel="canonical" href="https://akiaruki.github.io/aki-camera/privacy.html">
+<link rel="icon" type="image/svg+xml" href="favicon-tab.svg?v=20261104">
+<link rel="apple-touch-icon" href="app-icon.png">
+<link rel="stylesheet" href="../shared/aki-apps.css?v=20261203">
 </head>
 <body>
-  <div class="page">
-    <nav aria-label="Aki Cam"><a href="./">Back to Aki Cam</a></nav>
-    <main>
-      <header>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="./" aria-label="Aki Cam home"><img src="app-icon.png" width="56" height="56" alt=""><span>Aki Cam</span></a>
+  <nav aria-label="Pages">
+    <a href="./">Overview</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a>
+  </nav>
+  <a class="store" href="https://apps.apple.com/app/id6825324464" aria-label="Aki Cam on the App Store"><span>App Store</span></a>
+</header>
+
+<main id="main" class="doc">
+<header>
         <p class="eyebrow">iPhone · Aki Cam</p>
         <h1>Aki Cam privacy policy</h1>
         <p class="date">Last updated <time datetime="2026-11-20">20 November 2026</time></p>
@@ -63,12 +53,23 @@
         <h2 id="policy-6">Contact and privacy requests</h2>
         <p>Aki Cam is provided by Aki. For support or privacy questions, contact akistudio.mobile@gmail.com. If you email us, we receive your address, your message and any attachments, and use them only to answer your request. Changes to this policy will update its date.</p>
       </section>
-    </main>
-    <footer>
-      <p><a href="mailto:akistudio.mobile@gmail.com">akistudio.mobile@gmail.com</a></p>
-      <p><a href="support.html">Aki Cam support</a></p>
-      <p><a href="privacy-android.html">Camera privacy policy for Android</a></p>
-    </footer>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="./" aria-label="Aki Cam home"><img src="app-icon.png" width="56" height="56" alt=""><span>Aki Cam</span></a>
+      <nav class="links" aria-label="Footer">
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="mailto:akistudio.mobile@gmail.com">Contact</a>
+      </nav>
+    </div>
+    <div class="fine">
+      <p>Typeface: Inter, under the SIL Open Font License (<a href="../shared/fonts/Inter-OFL.txt">license</a>). App Store is a service mark of Apple Inc.</p>
+      <p>&copy; 2026 Aki &middot; Aki Cam</p>
+    </div>
   </div>
+</footer>
 </body>
 </html>

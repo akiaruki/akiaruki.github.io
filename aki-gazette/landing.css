@@ -1,0 +1,4 @@
+/* Aki Gazette landing page: the parts only this page has. The shared system is ../shared/aki-apps.css. */
+h1 em,h2 em{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--accent-ink)}
+.gallery img{border-radius:6px}
+.device{box-shadow:inset 0 0 0 1.5px #3b3b3f,inset 0 0 0 4px #121214,var(--shadow)}

@@ -1,0 +1,37 @@
+/* Aki Studio landing page: the parts only this page has. The shared system is ../shared/aki-apps.css. */
+.finder{aspect-ratio:736/414}
+.finder[aria-busy="true"] img{opacity:.82}
+.finder img{transition:opacity .25s}
+.look-status{font-size:13px;color:var(--dim);min-height:1.5em;margin-top:8px}
+.no-js .look-list{display:none}
+
+/* thirteen effects */
+.fx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;margin-top:30px}
+@media (min-width:480px){.fx-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1100px){.fx-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.fx-grid li{display:grid;gap:8px;justify-items:center;text-align:center;font-size:13px;line-height:1.3;color:var(--muted)}
+.fx-grid img{width:56px;height:56px;border-radius:14px;box-shadow:0 0 0 1px var(--line-2)}
+
+/* twelve tools */
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:30px}
+@media (min-width:480px){.tool-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tool-grid li{position:relative;display:grid;gap:8px;justify-items:center;text-align:center;padding:16px 4px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:13px;line-height:1.25;color:var(--ink)}
+.tool-grid img{width:26px;height:26px;opacity:.92}
+.tool-grid i{position:absolute;right:7px;top:6px;font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:.06em;color:var(--accent-ink)}
+
+/* Curves and Color Mixer previews */
+.demos{display:grid;gap:18px;margin-top:clamp(40px,6vw,72px);align-items:start}
+@media (min-width:980px){.demos{grid-template-columns:1fr 1fr;gap:24px}}
+.demos-head{margin-top:clamp(56px,8vw,104px)}
+.demos-head p{color:var(--muted);margin-top:10px;max-width:34em}
+.curves-demo,.color-mixer-demo{margin-top:0!important;width:100%!important;max-width:560px;font-family:var(--sans);line-height:1.4;background:var(--card)!important;border-color:var(--line)!important;box-shadow:none!important;border-radius:var(--r)!important}
+.curves-heading h3,.mixer-heading h3{font-family:var(--display);font-size:20px!important;font-weight:600!important}
+.curves-heading>span,.mixer-heading>span{font-size:12px!important;letter-spacing:.04em!important;color:var(--dim)!important}
+.curves-note,.mixer-note{font-size:13px!important;color:var(--dim)!important;margin-top:10px!important}
+.curves-channels button,.curves-sample p,.curves-sample button,.curves-region label,.curves-region output,.curves-regions summary,.mixer-reset{font-size:13px!important}
+.curves-values label{font-size:12px!important}
+.mixer-selection p,.mixer-slider label,.mixer-slider output{font-size:14px!important}
+.curves-panel{scrollbar-width:none}
+.curves-panel::-webkit-scrollbar{display:none}
+.curves-region input,.mixer-slider input{accent-color:var(--accent)!important}
+.curves-demo button:focus-visible,.curves-demo input:focus-visible,.curves-demo select:focus-visible,.color-mixer-demo button:focus-visible,.color-mixer-demo input:focus-visible{outline-color:var(--accent)!important}
