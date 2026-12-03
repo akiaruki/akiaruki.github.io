@@ -144,13 +144,18 @@ h3{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;line-height:1.15}
 .hero-cap i{width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .hero-cap b{color:var(--ink);font-weight:500}
 @media (max-width:520px){.hero .more{display:none}.hero .cta{margin-top:22px}.hero .lede{font-size:16px;margin-top:14px}.hero .eyebrow{margin-bottom:12px}}
-/* short phones: fewer words, so the whole device still fits */
+/* short phones: fewer words, tighter spacing, and a larger device that fades into the bottom edge on purpose */
 @media (max-width:899px) and (max-height:740px){
   .hero .lede-more{display:none}
   .hero-cap{display:none}
-  .hero-stage{padding:16px 0 20px}
-  .hero .cta{margin-top:18px}
-  .hero .eyebrow{margin-bottom:10px}
+  .hero-copy{padding-top:16px}
+  .hero .eyebrow{margin-bottom:8px;font-size:12px}
+  .hero .lede{margin-top:10px}
+  .hero .cta{margin-top:16px}
+  .hero-stage{padding:18px 0 0;align-items:flex-start}
+  .hero-stage .device{height:auto;width:min(52vw,220px);max-height:none}
+  .hero-stage::after{content:"";position:absolute;left:calc(var(--pad)*-1);right:calc(var(--pad)*-1);bottom:0;height:42%;pointer-events:none;
+    background:linear-gradient(to bottom,transparent 0,var(--bg) 88%)}
 }
 @media (min-width:900px){
   .hero-in{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
@@ -169,7 +174,8 @@ h3{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;line-height:1.15}
 .facts li:nth-child(n+3){border-top:1px solid var(--line)}
 .facts b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;line-height:1.1}
 .facts span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
-@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,1fr)}.facts li{padding:34px 24px 34px 0}.facts li:nth-child(n+3){border-top:0}.facts li+li{padding-left:24px;border-left:1px solid var(--line)}}
+@media (min-width:1000px){.facts ul{grid-template-columns:repeat(4,1fr)}.facts li{padding:34px 20px 34px 0}.facts li:nth-child(n+3){border-top:0}.facts li+li{padding-left:24px;border-left:1px solid var(--line)}
+  .facts b{font-size:clamp(24px,2.3vw,30px);white-space:nowrap}}
 
 /* ---------- picture with a picker (Looks) ---------- */
 .looks-grid{display:grid;gap:28px;margin-top:clamp(36px,5vw,64px);align-items:start}

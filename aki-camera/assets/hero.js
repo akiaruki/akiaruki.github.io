@@ -134,11 +134,12 @@ export function initHero({ hero, canvas, stage, caption, reduced }) {
     camera.aspect = W / H; camera.updateProjectionMatrix();
     const k = (2 * DIST * Math.tan(THREE.MathUtils.degToRad(FOV / 2))) / H;      // world units per CSS px at z=0
     const desk = window.innerWidth >= 900;
-    const px = Math.min(sr.height * (desk ? 0.78 : 0.8), sr.width * 0.62 * PH, desk ? 780 : 600);
+    const short = !desk && window.innerHeight <= 740;                              // short phones: a larger phone that fades into the bottom edge
+    const px = short ? Math.min(window.innerWidth * 0.52, 220) * PH : Math.min(sr.height * (desk ? 0.78 : 0.8), sr.width * 0.62 * PH, desk ? 780 : 600);
     scale = (px * k) / PH;
     narrow = sr.width < 640;
     baseX = ((sr.left + sr.width / 2) - (hr.left + W / 2)) * k;
-    baseY = -(((sr.top + sr.height / 2) - (desk ? 22 : 16)) - (hr.top + H / 2)) * k;
+    baseY = -((short ? sr.top + 18 + px / 2 : (sr.top + sr.height / 2) - (desk ? 22 : 16)) - (hr.top + H / 2)) * k;
     rig.scale.setScalar(scale);
     wake();
   }
