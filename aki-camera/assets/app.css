@@ -109,3 +109,5 @@
 .dial input:focus-visible{outline-offset:-2px}
 
 .tilt{transition:transform .6s var(--ease);will-change:transform}
+/* phones: the short lede, so the phone in the hero stays large */
+@media (max-width:520px){.hero .lede-more{display:none}}

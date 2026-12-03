@@ -125,11 +125,11 @@ h3{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;line-height:1.15}
 .shot{margin:0 auto;width:min(74%,310px)}
 .shot figcaption,.cap{font-size:13px;color:var(--dim);text-align:center;margin-top:18px}
 
-/* ---------- hero ---------- */
-.hero{min-height:min(100vh,1180px);min-height:min(100svh,1180px);padding-top:56px;display:grid;overflow:hidden;isolation:isolate;
+/* ---------- hero: exactly the first screen ---------- */
+.hero{height:100vh;height:100svh;min-height:520px;padding-top:56px;display:grid;grid-template-rows:minmax(0,1fr);overflow:hidden;isolation:isolate;
   background:radial-gradient(120% 70% at 70% 45%,var(--hero-glow) 0%,var(--bg) 62%)}
-.hero-in{display:grid;grid-template-rows:auto 1fr;width:100%;max-width:1440px;margin:0 auto;padding:0 var(--pad)}
-.hero-copy{padding-top:clamp(20px,4vh,56px);max-width:600px;position:relative;z-index:1}
+.hero-in{display:grid;grid-template-rows:auto minmax(0,1fr);width:100%;height:100%;min-height:0;max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+.hero-copy{padding-top:clamp(18px,4svh,56px);max-width:600px;position:relative;z-index:1}
 .hero-copy .lede{max-width:30em}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:30px}
 .app-store-badge{display:inline-block;line-height:0;border-radius:9px}
@@ -137,20 +137,29 @@ h3{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;line-height:1.15}
 .more{font-size:16px;font-weight:500;text-decoration:none;color:var(--ink);padding:12px 2px;border-bottom:1px solid transparent}
 .more:hover{border-bottom-color:var(--line-2)}
 .more span{color:var(--accent-ink);margin-left:4px}
-.hero-stage{position:relative;min-height:min(72svh,620px);display:grid;place-items:center;padding:8px 0 64px}
-@media (max-width:520px){.hero .more{display:none}.hero .cta{margin-top:22px}.hero .lede{font-size:16px;margin-top:14px}.hero .eyebrow{margin-bottom:12px}}
-.hero-stage .device{height:min(64svh,560px)}
-.hero-cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);white-space:nowrap;
+.hero-stage{position:relative;min-height:0;display:flex;align-items:center;justify-content:center;padding:clamp(16px,3svh,28px) 0 clamp(64px,9svh,80px)}
+.hero-stage .device{height:100%;max-height:640px;flex:none}
+.hero-cap{position:absolute;left:50%;bottom:clamp(12px,2.4svh,24px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);white-space:nowrap;
   padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .hero-cap i{width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .hero-cap b{color:var(--ink);font-weight:500}
-@media (min-width:900px){
-  .hero-in{grid-template-rows:1fr;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
-  .hero-copy{padding:0 0 4vh}
-  .hero-stage{min-height:min(calc(100svh - 56px),1124px);padding:24px 0 72px}
-  .hero-stage .device{height:min(74svh,780px)}
-  .hero-cap{bottom:28px}
+@media (max-width:520px){.hero .more{display:none}.hero .cta{margin-top:22px}.hero .lede{font-size:16px;margin-top:14px}.hero .eyebrow{margin-bottom:12px}}
+/* short phones: fewer words, so the whole device still fits */
+@media (max-width:899px) and (max-height:740px){
+  .hero .lede-more{display:none}
+  .hero-cap{display:none}
+  .hero-stage{padding:16px 0 20px}
+  .hero .cta{margin-top:18px}
+  .hero .eyebrow{margin-bottom:10px}
 }
+@media (min-width:900px){
+  .hero-in{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .hero-copy{padding:0 0 2svh}
+  .hero-stage{height:100%;padding:clamp(24px,5svh,56px) 0 clamp(72px,10svh,96px)}
+  .hero-stage .device{max-height:780px}
+  .hero-cap{bottom:clamp(18px,3svh,32px)}
+}
+@media (min-width:900px) and (max-height:760px){h1{font-size:clamp(40px,5.6vw,72px)}}
 
 /* ---------- facts ---------- */
 .facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}

@@ -134,7 +134,7 @@ export function initHero({ hero, canvas, stage, caption, reduced }) {
     camera.aspect = W / H; camera.updateProjectionMatrix();
     const k = (2 * DIST * Math.tan(THREE.MathUtils.degToRad(FOV / 2))) / H;      // world units per CSS px at z=0
     const desk = window.innerWidth >= 900;
-    const px = Math.min(sr.height * (desk ? 0.78 : 0.86), sr.width * 0.62 * PH, desk ? 780 : 600);
+    const px = Math.min(sr.height * (desk ? 0.78 : 0.8), sr.width * 0.62 * PH, desk ? 780 : 600);
     scale = (px * k) / PH;
     narrow = sr.width < 640;
     baseX = ((sr.left + sr.width / 2) - (hr.left + W / 2)) * k;
