@@ -1,0 +1,150 @@
+# Publishes the Aki Cam 2.3 page when the App Store shows 2.3, and not before.
+# It merges the branch release/aki-cam-2.3 into main and asks GitHub Pages to build: a push made
+# with GITHUB_TOKEN does not start a Pages build by itself (GitHub Pages docs, "Configuring a
+# publishing source"), so the workflow requests one through the REST API.
+# Every run checks, in order: the year is 2026, it is on or after 2026-12-21 08:00 UTC, the public
+# App Store lookup reports version 2.3, the branch exists and is not already in main. Any failed
+# check means nothing happens. With dry_run, it runs every check and prints what it would do.
+# To stop it: Actions > "Release Aki Cam 2.3 page" > ... > Disable workflow.
+name: Release Aki Cam 2.3 page
+
+on:
+  schedule:
+    - cron: '17 * 21-31 12 *'   # hourly at :17 UTC, 21-31 December
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run the checks and print what would happen, without merging'
+        type: boolean
+        default: true
+      test_pages_api:
+        description: 'Only prove the Pages build request works: rebuild current main as it is (no merge)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  issues: write
+
+concurrency:
+  group: release-aki-cam-2-3
+  cancel-in-progress: false
+
+env:
+  RELEASE_BRANCH: release/aki-cam-2.3
+  APP_ID: '6825324464'
+  WANT_VERSION: '2.3'
+  NOT_BEFORE: '2026-12-21T08:00:00Z'
+  DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out main with history
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Checks
+        id: check
+        shell: bash
+        run: |
+          set -u
+          ok=true
+          say() { echo "$1"; echo "- $1" >> "$GITHUB_STEP_SUMMARY"; }
+          echo "### Aki Cam 2.3 page release checks" >> "$GITHUB_STEP_SUMMARY"
+
+          year=$(date -u +%Y); now=$(date -u +%s); not_before=$(date -u -d "$NOT_BEFORE" +%s)
+          if [ "$year" = "2026" ]; then say "Year: $year (ok)"; else say "Year: $year, not 2026 (stop)"; ok=false; fi
+          if [ "$now" -ge "$not_before" ]; then say "Time: $(date -u +%FT%TZ), on or after $NOT_BEFORE (ok)"
+          else say "Time: $(date -u +%FT%TZ), before $NOT_BEFORE (stop)"; ok=false; fi
+
+          store=$(curl -fsS --retry 3 --max-time 30 "https://itunes.apple.com/lookup?id=${APP_ID}&country=us" \
+            | jq -r 'if .resultCount > 0 then .results[0].version else "none" end' 2>/dev/null || echo "error")
+          if [ "$store" = "$WANT_VERSION" ]; then say "App Store (US) version: $store (ok)"
+          else say "App Store (US) version: $store, not $WANT_VERSION (stop)"; ok=false; fi
+
+          if git rev-parse --verify -q "refs/remotes/origin/$RELEASE_BRANCH" >/dev/null; then
+            if git merge-base --is-ancestor "origin/$RELEASE_BRANCH" origin/main; then
+              say "Branch $RELEASE_BRANCH: already in main (stop)"; ok=false
+            else
+              say "Branch $RELEASE_BRANCH: $(git rev-parse --short "origin/$RELEASE_BRANCH"), not yet in main (ok)"
+            fi
+          else
+            say "Branch $RELEASE_BRANCH: not found (stop)"; ok=false
+          fi
+
+          if [ "$ok" = true ] && [ "$DRY_RUN" = true ]; then
+            say "Dry run: every check passed. It would merge $RELEASE_BRANCH into main, push, and request a Pages build."
+          elif [ "$ok" = true ]; then
+            say "Every check passed: publishing."
+          else
+            say "Not publishing$([ "$DRY_RUN" = true ] && echo ' (dry run)'): nothing changed."
+          fi
+          echo "go=$([ "$ok" = true ] && [ "$DRY_RUN" != true ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Test the Pages build request (rebuilds current main, changes nothing)
+        if: github.event_name == 'workflow_dispatch' && inputs.test_pages_api
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '"requested: " + .status'
+          sleep 30
+          gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '"latest build: " + .status + " " + .commit'
+          echo "- Pages build request with GITHUB_TOKEN: accepted" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Merge the release branch into main and push
+        if: steps.check.outputs.go == 'true'
+        shell: bash
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git merge --ff-only "origin/$RELEASE_BRANCH" 2>/dev/null \
+            || git merge --no-ff --no-edit -m "Publish the Aki Cam 2.3 page (App Store shows 2.3)" "origin/$RELEASE_BRANCH"
+          git push origin HEAD:main
+          echo "- Merged and pushed main at $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Request a Pages build and wait for it
+        if: steps.check.outputs.go == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          repo="$GITHUB_REPOSITORY"
+          gh api -X POST "repos/$repo/pages/builds" --jq '.status'
+          for i in $(seq 1 30); do
+            sleep 20
+            status=$(gh api "repos/$repo/pages/builds/latest" --jq '.status + " " + .commit')
+            echo "Pages build: $status"
+            case "$status" in built*) break;; errored*) echo "::error::Pages build errored"; exit 1;; esac
+          done
+          echo "- Pages build: $status" >> "$GITHUB_STEP_SUMMARY"
+          for i in $(seq 1 12); do
+            if curl -fsS "https://akiaruki.github.io/aki-camera/?v=$(date +%s)" | grep -q '74 Looks'; then
+              echo "- Live page shows 74 Looks" >> "$GITHUB_STEP_SUMMARY"; exit 0
+            fi
+            sleep 20
+          done
+          echo "::warning::The live page did not show 74 Looks yet (CDN cache can lag a few minutes)"
+
+      - name: Open an issue so the owner sees it
+        if: steps.check.outputs.go == 'true' && always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OUTCOME: ${{ job.status }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Aki Cam 2.3 page published ($OUTCOME)" \
+            --body "The App Store shows Aki Cam 2.3, so this workflow merged \`$RELEASE_BRANCH\` into main and requested a Pages build. Run: $RUN_URL
+          Page: https://akiaruki.github.io/aki-camera/
+          The workflow now does nothing on later runs (the branch is in main). You can disable it in Actions."
