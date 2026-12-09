@@ -1,13 +1,12 @@
-// Aki Cam hero: a floating phone whose screen wipes between real app screenshots,
+// Aki Cam hero: a floating phone whose screen wipes between screens of the app (3.0),
 // in front of depth-stacked photographs. Three.js r170 (vendored, MIT).
 import * as THREE from './vendor/three.module.min.js';
 
 const SCREENS = [
-  { src: 'assets/img/s-camera-720.webp', tag: 'Looks', name: 'アキ 黄金 Kogane' },
-  { src: 'assets/img/s-camcorder-720.webp', tag: 'Camcorder', name: 'Handy ’96' },
-  { src: 'assets/img/s-pro-720.webp', tag: 'Pro controls', name: 'ISO · Shutter · WB · Focus' },
-  { src: 'assets/img/s-filters-720.webp', tag: 'Lens filters', name: 'Black Mist' },
-  { src: 'assets/img/s-bw-720.webp', tag: 'Looks', name: 'B&W Noir' },
+  { src: 'assets/img/s3-winter-720.webp', tag: 'Looks', name: 'Winter 雪明り Yukiakari' },
+  { src: 'assets/img/s3-astro-720.webp', tag: 'Astro', name: 'Stars and star trails' },
+  { src: 'assets/img/s3-camcorder-720.webp', tag: 'Camcorder', name: 'Handy ’96' },
+  { src: 'assets/img/s3-kogane-720.webp', tag: 'Looks', name: 'アキ 黄金 Kogane' },
 ];
 // x, y, z in phone-widths around the phone; photo behind the glass
 const CARDS = [

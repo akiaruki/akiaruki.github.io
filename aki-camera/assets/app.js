@@ -39,7 +39,7 @@ function webgl2() { try { return !!document.createElement('canvas').getContext('
   if (!hero || !canvas) return;
   const start = () => idle(() => {
     if (!webgl2()) return;                                    // poster stays
-    import('./hero.js').then((m) => m.initHero({ hero, canvas, stage: $('.hero-stage', hero), caption: $('#hero-cap'), reduced }))
+    import('./hero.js?v=20261221').then((m) => m.initHero({ hero, canvas, stage: $('.hero-stage', hero), caption: $('#hero-cap'), reduced }))
       .catch(() => hero.classList.remove('gl-on'));
   });
   if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
