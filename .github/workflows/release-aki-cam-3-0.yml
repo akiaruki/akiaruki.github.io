@@ -1,12 +1,12 @@
-# Publishes the Aki Cam 2.3 page when the App Store shows 2.3, and not before.
-# It merges the branch release/aki-cam-2.3 into main and asks GitHub Pages to build: a push made
+# Publishes the Aki Cam 3.0 page when the App Store shows 3.0, and not before.
+# It merges the branch aki-cam-3.0 into main and asks GitHub Pages to build: a push made
 # with GITHUB_TOKEN does not start a Pages build by itself (GitHub Pages docs, "Configuring a
 # publishing source"), so the workflow requests one through the REST API.
 # Every run checks, in order: the year is 2026, it is on or after 2026-12-21 08:00 UTC, the public
-# App Store lookup reports version 2.3, the branch exists and is not already in main. Any failed
+# App Store lookup reports version 3.0, the branch exists and is not already in main. Any failed
 # check means nothing happens. With dry_run, it runs every check and prints what it would do.
-# To stop it: Actions > "Release Aki Cam 2.3 page" > ... > Disable workflow.
-name: Release Aki Cam 2.3 page
+# To stop it: Actions > "Release Aki Cam 3.0 page" > ... > Disable workflow.
+name: Release Aki Cam 3.0 page
 
 on:
   schedule:
@@ -28,13 +28,13 @@ permissions:
   issues: write
 
 concurrency:
-  group: release-aki-cam-2-3
+  group: release-aki-cam-3-0
   cancel-in-progress: false
 
 env:
-  RELEASE_BRANCH: release/aki-cam-2.3
+  RELEASE_BRANCH: aki-cam-3.0
   APP_ID: '6825324464'
-  WANT_VERSION: '2.3'
+  WANT_VERSION: '3.0'
   NOT_BEFORE: '2026-12-21T08:00:00Z'
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
 
@@ -56,7 +56,7 @@ jobs:
           set -u
           ok=true
           say() { echo "$1"; echo "- $1" >> "$GITHUB_STEP_SUMMARY"; }
-          echo "### Aki Cam 2.3 page release checks" >> "$GITHUB_STEP_SUMMARY"
+          echo "### Aki Cam 3.0 page release checks" >> "$GITHUB_STEP_SUMMARY"
 
           year=$(date -u +%Y); now=$(date -u +%s); not_before=$(date -u -d "$NOT_BEFORE" +%s)
           if [ "$year" = "2026" ]; then say "Year: $year (ok)"; else say "Year: $year, not 2026 (stop)"; ok=false; fi
@@ -107,7 +107,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git merge --ff-only "origin/$RELEASE_BRANCH" 2>/dev/null \
-            || git merge --no-ff --no-edit -m "Publish the Aki Cam 2.3 page (App Store shows 2.3)" "origin/$RELEASE_BRANCH"
+            || git merge --no-ff --no-edit -m "Publish the Aki Cam 3.0 page (App Store shows 3.0)" "origin/$RELEASE_BRANCH"
           git push origin HEAD:main
           echo "- Merged and pushed main at $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
 
@@ -144,7 +144,7 @@ jobs:
           OUTCOME: ${{ job.status }}
         run: |
           gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "Aki Cam 2.3 page published ($OUTCOME)" \
-            --body "The App Store shows Aki Cam 2.3, so this workflow merged \`$RELEASE_BRANCH\` into main and requested a Pages build. Run: $RUN_URL
+            --title "Aki Cam 3.0 page published ($OUTCOME)" \
+            --body "The App Store shows Aki Cam 3.0, so this workflow merged \`$RELEASE_BRANCH\` into main and requested a Pages build. Run: $RUN_URL
           Page: https://akiaruki.github.io/aki-camera/
           The workflow now does nothing on later runs (the branch is in main). You can disable it in Actions."
