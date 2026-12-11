@@ -120,3 +120,9 @@
 .ticks .pro-tag{margin-left:.3em}
 .packs{font-size:15px;color:var(--muted);max-width:none;margin-top:14px;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
 .packs b{color:var(--ink);font-weight:500}
+/* ---------- App Store gallery ---------- */
+.shots{display:flex;gap:clamp(12px,1.6vw,20px);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:clamp(28px,4vw,44px) max(20px,calc((100vw - 1160px)/2)) 8px;scroll-padding-inline:max(20px,calc((100vw - 1160px)/2))}
+.shots::-webkit-scrollbar{display:none}
+.shots figure{flex:0 0 min(58vw,260px);margin:0;scroll-snap-align:start;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 30px 60px -24px rgba(0,0,0,.8);aspect-ratio:360/783}
+.shots img{display:block;width:100%;height:100%;object-fit:cover}
+.shots:focus-visible{outline:2px solid var(--accent,#f5c04a);outline-offset:4px}

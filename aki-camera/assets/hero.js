@@ -4,15 +4,15 @@ import * as THREE from './vendor/three.module.min.js';
 
 const SCREENS = [
   { src: 'assets/img/s3-winter-720.webp', tag: 'Looks', name: 'Winter 雪明り Yukiakari' },
-  { src: 'assets/img/s3-astro-720.webp', tag: 'Astro', name: 'Stars and star trails' },
-  { src: 'assets/img/s3-camcorder-720.webp', tag: 'Camcorder', name: 'Handy ’96' },
-  { src: 'assets/img/s3-kogane-720.webp', tag: 'Looks', name: 'アキ 黄金 Kogane' },
+  { src: 'assets/img/s3-astro-sky-720.webp', tag: 'Astro', name: 'Stars and star trails' },
+  { src: 'assets/img/s3-camcorder-aug96-720.webp', tag: 'Camcorder', name: 'Handy ’96' },
+  { src: 'assets/img/s3-kogane-yasaka-720.webp', tag: 'Looks', name: 'アキ 黄金 Kogane' },
 ];
 // x, y, z in phone-widths around the phone; photo behind the glass
 const CARDS = [
-  ['p-sakura', -1.32, 0.62, -0.9], ['p-coast', 1.34, -0.42, -0.8],
-  ['p-snow', 2.3, 0.72, -2.0], ['p-maple', -2.25, -0.55, -2.1],
-  ['p-bay', 1.22, 1.5, -1.7], ['p-falls', -1.15, -1.55, -1.5],
+  ['x-meguro', -1.32, 0.62, -0.9], ['x-reel76', 1.34, -0.42, -0.8],
+  ['x-chalk', 2.3, 0.72, -2.0], ['x-widedv03', -2.25, -0.55, -2.1],
+  ['x-teriha', 1.22, 1.5, -1.7], ['x-fuyubare', -1.15, -1.55, -1.5],
 ];
 const PW = 1, PH = 2.118, SW = 0.948, SH = SW * 2622 / 1206, R = 0.158;
 
