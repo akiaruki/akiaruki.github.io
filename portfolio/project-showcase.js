@@ -5,7 +5,7 @@
   const assetPrefix = location.pathname.startsWith('/portfolio/') ? '../' : '';
   const apps = [
     { name: 'Aki Studio', subtitle: 'Photo editing', image: 'aki-studio/favicon-app.png', introduction: 'Aki Studio is a photo editor with Looks, color grading and tools for adjusting your photographs.' },
-    { name: 'Aki Camera', subtitle: 'Camera & video', image: 'aki-camera/app-icon.png', introduction: 'Aki Camera brings camera capture, video recording and Aki Looks together for everyday photography.' },
+    { name: 'Aki Camera', subtitle: 'Camera & video', image: 'aki-camera/app-icon.webp?v=30', introduction: 'Aki Camera brings camera capture, video recording and Aki Looks together for everyday photography.' },
     { name: 'Aki Gazette', subtitle: 'Layouts & design', image: 'aki-gazette/favicon-app.png', introduction: 'Aki Gazette is a creative workspace for arranging photographs, words and artwork into photo stories and graphics.' },
   ];
   const heading = document.createElement('div');
