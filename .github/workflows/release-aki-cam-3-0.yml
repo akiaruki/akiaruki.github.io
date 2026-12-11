@@ -2,7 +2,7 @@
 # It merges the branch aki-cam-3.0 into main and asks GitHub Pages to build: a push made
 # with GITHUB_TOKEN does not start a Pages build by itself (GitHub Pages docs, "Configuring a
 # publishing source"), so the workflow requests one through the REST API.
-# Every run checks, in order: the year is 2026, it is on or after 2026-12-21 08:00 UTC, the public
+# Every run checks, in order: the year is 2026, it is on or after 2026-12-11 00:00 UTC (3.0 released early), the public
 # App Store lookup reports version 3.0, the branch exists and is not already in main. Any failed
 # check means nothing happens. With dry_run, it runs every check and prints what it would do.
 # To stop it: Actions > "Release Aki Cam 3.0 page" > ... > Disable workflow.
@@ -10,7 +10,7 @@ name: Release Aki Cam 3.0 page
 
 on:
   schedule:
-    - cron: '17 * 21-31 12 *'   # hourly at :17 UTC, 21-31 December
+    - cron: '17 * 11-31 12 *'   # hourly at :17 UTC, 11-31 December
   workflow_dispatch:
     inputs:
       dry_run:
@@ -35,7 +35,7 @@ env:
   RELEASE_BRANCH: aki-cam-3.0
   APP_ID: '6825324464'
   WANT_VERSION: '3.0'
-  NOT_BEFORE: '2026-12-21T08:00:00Z'
+  NOT_BEFORE: '2026-12-11T00:00:00Z'
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
 
 jobs:
