@@ -1,0 +1,73 @@
+{
+  "backend": {
+    "renderer": "WebKit WebGL",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "width": 736,
+  "height": 414,
+  "looks": [
+    {
+      "name": "èƒ¡æ¡ƒ",
+      "romanized": "Kurumi",
+      "slug": "kurumi",
+      "sha256": "23da522bf5fd580e452e4a59bc5a3e08c36ec0cce30466399387ae537815b980",
+      "repeatMatches": 3
+    },
+    {
+      "name": "ç™½é›ª",
+      "romanized": "Shirayuki",
+      "slug": "shirayuki",
+      "sha256": "272e2a2be265340f5b29c21ed1f6220e4c4e578b668efead0f97a4abc62f45ca",
+      "repeatMatches": 3
+    },
+    {
+      "name": "è‹¥è‘‰",
+      "romanized": "Wakaba",
+      "slug": "wakaba",
+      "sha256": "25298721a5e7a4c160c77f0d05941d0fded669133091d0dc792829386a3957b1",
+      "repeatMatches": 3
+    },
+    {
+      "name": "é»„é‡‘",
+      "romanized": "Kogane",
+      "slug": "kogane",
+      "sha256": "0c75332b630ad55eb96b31bff638c52d0be0e47896a5a5e78b154ad9eb060b8f",
+      "repeatMatches": 3
+    },
+    {
+      "name": "æ™‚é›¨",
+      "romanized": "Shigure",
+      "slug": "shigure",
+      "sha256": "7e832e526fe9dd6eeb848ae1731e62a82926d6db1b2eb6b5e3e9122e2ecc0b77",
+      "repeatMatches": 3
+    }
+  ],
+  "method": "The app's own Look engine, run offline in an isolated rendering harness; not a physical-device capture.",
+  "referenceComparison": {
+    "kurumi": {
+      "meanAbsoluteError": 0.0806290695232094,
+      "maxError": 1,
+      "p99": 1
+    },
+    "shirayuki": {
+      "meanAbsoluteError": 0.08625529475600364,
+      "maxError": 1,
+      "p99": 1
+    },
+    "wakaba": {
+      "meanAbsoluteError": 0.08260147553035077,
+      "maxError": 1,
+      "p99": 1
+    },
+    "kogane": {
+      "meanAbsoluteError": 0.08598618112441364,
+      "maxError": 1,
+      "p99": 1
+    },
+    "shigure": {
+      "meanAbsoluteError": 0.07879669012112302,
+      "maxError": 1,
+      "p99": 1
+    }
+  }
+}
