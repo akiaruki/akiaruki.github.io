@@ -1,3 +1,5 @@
+(() => {
+'use strict';
 // Aki Cam landing page. No framework: small modules, each started only when its section is near.
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -49,7 +51,7 @@ function webgl2() { try { return !!document.createElement('canvas').getContext('
 
 /* ---------- the 3D stage (WebGL, loaded after first paint; still posters without it) ---------- */
 (() => {
-  const canvas = $('#stage'); if (!canvas || reduced) return;
+  const canvas = $('#stage'); if (!canvas || reduced || location.protocol === 'file:') return;
   const conn = navigator.connection;
   if (conn && conn.saveData) return;
   const start = () => idle(() => {
@@ -57,13 +59,12 @@ function webgl2() { try { return !!document.createElement('canvas').getContext('
     import('./stage.js?v=20261214r').then((m) => m.initStage({
       canvas, root,
       slots: [
-        { el: $('[data-slot="hero"]'), screens: [0, 1, 2, 3], yaw: -0.34, pitch: 0.07, roll: -0.035, sway: 0, cards: 'hero', caption: $('#hero-cap') },
         { el: $('[data-slot="astro"]'), screens: [1], yaw: 0.36, pitch: 0.06, roll: 0.03, sway: -0.5, section: $('#update'), stars: true },
         { el: $('[data-slot="get"]'), screens: [3, 0, 2, 1], yaw: 0, pitch: -0.42, roll: 0, sway: 0.5, cards: 'get' },
       ].filter((s) => s.el),
     })).catch(() => root.classList.remove('gl'));
   });
-  if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
+  near($('#update'), start, '600px');
 })();
 
 /* ---------- pointer tilt for framed pictures ---------- */
@@ -81,33 +82,39 @@ if (finePointer && !reduced) {
 /* ---------- Looks viewfinder ---------- */
 (() => {
   const finder = $('#finder'); if (!finder) return;
-  const base = $('.base', finder), next = $('.next', finder), wipe = $('.wipe', finder);
+  const base = $('.base', finder), faded = $('.fade-layer', finder), wipe = $('.wipe', finder);
   const col = $('#look-col'), name = $('#look-name'), desc = $('#look-desc');
-  const list = $('#look-list'), tabs = $('#look-tabs');
-  let token = 0, anim = null;
-  function show(btn) {
-    const src = btn.dataset.src, my = ++token;
+  const list = $('#look-list'), tabs = $('#look-tabs'), fade = $('#fade');
+  let token = 0;
+  fade.addEventListener('input', () => {
+    faded.style.opacity = String(fade.value / 100);
+    fade.nextElementSibling.value = fade.value + '%';
+    fade.setAttribute('aria-valuetext', fade.value + '%');
+  });
+  async function show(btn) {
+    const my = ++token, {src,alt} = btn.dataset, end = src.replace('.webp','-fade.webp');
     press(list, btn);
-    col.textContent = btn.dataset.col; name.textContent = btn.dataset.name; desc.textContent = btn.dataset.desc;
-    base.alt = btn.dataset.alt;
-    loadImage(src).then(() => {
+    try {
+      await Promise.all([loadImage(src), loadImage(end)]);
       if (my !== token) return;
-      if (anim) { anim.forEach((a) => a.cancel()); anim = null; }
-      if (reduced || !next.animate) { base.src = src; return; }
-      next.src = src;
-      const o = { duration: 620, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'forwards' };
-      const a1 = next.animate([{ clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0 0 0)' }], o);
-      const a2 = wipe.animate([{ left: '0%', opacity: 1 }, { left: '100%', opacity: 1, offset: .96 }, { left: '100%', opacity: 0 }], o);
-      anim = [a1, a2];
-      a1.finished.then(() => { if (my !== token) return; base.src = src; return imageReady(base); }).then(() => { if (my === token && anim) { anim.forEach((a) => a.cancel()); anim = null; } }).catch(() => {});
-    }).catch(() => {});
+      base.src = src; faded.src = end; base.alt = alt;
+      col.textContent = btn.dataset.col; name.textContent = btn.dataset.name; desc.textContent = btn.dataset.desc;
+      if (!reduced && wipe.animate) {
+        wipe.getAnimations().forEach(a => a.cancel());
+        wipe.animate([{left:'0%',opacity:1},{left:'100%',opacity:0}], {duration:480,easing:'ease-out'});
+      }
+    } catch {
+      if (my === token) desc.textContent = 'Preview unavailable. Tap the Look to retry.';
+    }
   }
+
   list.addEventListener('click', (e) => { const b = e.target.closest('button.look'); if (b) show(b); });
   if (finePointer) list.addEventListener('pointerover', (e) => { const b = e.target.closest('button.look'); if (b && !b.dataset.warm) { b.dataset.warm = 1; new Image().src = b.dataset.src; } });
   tabs.addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     press(tabs, b);
     $$('.look-group', list).forEach((g) => { g.hidden = g.dataset.col !== b.dataset.col; });
+    const first = $('.look-group:not([hidden]) .look', list); if (first) show(first);
     if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollTo({ left: b.offsetLeft - (tabs.clientWidth - b.offsetWidth) / 2, behavior: reduced ? 'auto' : 'smooth' });
   });
 })();
@@ -120,7 +127,7 @@ $$('.rail').forEach((rail) => {
   const ends = () => { if (!nav) return; const max = rail.scrollWidth - rail.clientWidth; prev.disabled = rail.scrollLeft < 8; next.disabled = rail.scrollLeft > max - 8; };
   if (nav) nav.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) rail.scrollBy({ left: step() * (b.dataset.dir === 'next' ? 1 : -1), behavior: reduced ? 'auto' : 'smooth' }); });
   // wide screens open on the third picture, so the arc is full on both sides
-  const first = figs[rail.clientWidth > 900 ? 2 : 0];
+  const first = figs[rail.id !== 'shots' && rail.clientWidth > 900 ? 2 : 0];
   const prevBehavior = rail.style.scrollBehavior; rail.style.scrollBehavior = 'auto';
   rail.scrollLeft = first.offsetLeft - (rail.clientWidth - first.offsetWidth) / 2;
   rail.style.scrollBehavior = prevBehavior;
@@ -319,3 +326,5 @@ near($('#pro-card'), async () => {
     card.addEventListener('pointerleave', () => { level.style.transform = ''; level.classList.add('ok'); });
   }
 });
+
+})();
