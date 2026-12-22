@@ -1,0 +1,32 @@
+/* The page at the main address. Tokens and header come from aki-camera/assets/app.css. */
+.home .top{position:absolute;z-index:5}
+.home .top .brand{font-size:27px;letter-spacing:.02em}
+.lead{position:relative;isolation:isolate;overflow:hidden;padding:calc(var(--bar) + 32px) 0 0;background:#221812}
+.lead-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;z-index:-2}
+.lead::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a0808d6,#100b0b8a 46%,#10080640),linear-gradient(180deg,#08050580,transparent 34%,#0b0b0c 100%)}
+.lead-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:var(--s-7);min-height:min(82vh,820px)}
+.lead-app{display:flex;align-items:center;gap:14px;font-weight:600;font-size:19px}
+.lead-app img{border-radius:14px}
+.lead h1{font-size:clamp(50px,7vw,116px);line-height:1;letter-spacing:-.045em;margin:.32em 0 .3em}
+.lead h1 em{display:inline-block;color:#ffd091}
+.lead .lede{margin-top:0;color:#fffaf1e6;max-width:27em}
+.lead-links{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:var(--s-6)}
+.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:60px;background:#fffdf7;color:#171411;font-weight:600;font-size:15px;text-decoration:none}
+.lead-phone{width:min(100%,350px);height:auto;justify-self:center;align-self:end;margin-bottom:-110px;transform:rotate(5deg);filter:drop-shadow(0 40px 60px #000a)}
+.apps{padding-block:var(--sec)}
+.apps h2{font-size:clamp(30px,4vw,54px);letter-spacing:-.04em}
+.apps ul{display:grid;gap:var(--s-4);margin-top:var(--s-7)}
+@media (min-width:820px){.apps ul{grid-template-columns:repeat(3,1fr)}}
+.apps li a{display:grid;gap:8px;height:100%;align-content:start;padding:30px 26px;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .3s}
+.apps li a:hover{border-color:var(--amber-line);transform:translateY(-3px)}
+.apps li img{border-radius:17px;margin-bottom:14px}
+.apps li b{font:600 21px/1.2 var(--display);letter-spacing:-.02em}
+.apps li span,.maker{color:var(--ink-2);line-height:1.5}
+.maker{margin-top:var(--s-7);font-size:17px}
+.maker a{color:var(--amber);text-underline-offset:4px}
+.cam-languages{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:var(--s-4)}
+.cam-languages a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink-2)}
+.cam-languages a:hover{color:var(--ink)}
+.fine-line{margin-top:var(--s-6);color:var(--ink-3)}
+@media (max-width:819px){.lead-grid{grid-template-columns:1fr;gap:var(--s-6);min-height:0}.lead-phone{width:min(70%,270px);margin-bottom:-150px}}
+@media (prefers-reduced-motion:reduce){.apps li a{transition:none}.apps li a:hover{transform:none}}

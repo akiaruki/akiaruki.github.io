@@ -7,7 +7,7 @@ const prefs = matchMedia('(prefers-reduced-motion: reduce)');
 function toggleNav(open) {
   nav.classList.toggle('open', open);
   menu.setAttribute('aria-expanded', String(open));
-  menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  menu.setAttribute('aria-label', page ? (open ? page.close : page.menu) : open ? 'Close navigation' : 'Open navigation');
 }
 menu.onclick = () => toggleNav(!nav.classList.contains('open'));
 document.addEventListener('click', e => { if (!menu.contains(e.target)) toggleNav(false); });
@@ -18,13 +18,15 @@ function scroll() {
   cover.style.setProperty('--scroll', prefs.matches ? 0 : Math.max(0,Math.min(1,scrollY / cover.clientHeight)));
 }
 addEventListener('scroll',scroll,{passive:true}); scroll();
-const path = 'assets/cam331/';
+const page = window.AKI_PAGE;                      // a page in another language brings its own names
+const path = (document.documentElement.dataset.base||'')+'assets/cam331/';
 const scenes = [
   ['kyoto','Kyoto, Japan','黄金 Kogane','Your first frame.','Choose a Look and see its color before you shoot. The guide in 3.3.1 introduces each control in turn.'],
   ['fuji','Fujiyoshida, Japan','Golden grids','Frame it your way.','Pick from nine composition guides. With Adjustable, hold a grid line and drag it to fit the scene.'],
   ['train','Kamakura, Japan','Handy ’96','Roll the tape.','Switch to Video and choose a camcorder. Ten sets pair retro color with a recording light, counter and tape sound.'],
   ['stars','Okinawa, Japan','Astro guide','Stay after dark.','Use the sky guide to find the Milky Way. Pro can stack stars or trace their trails. Version 3.3.1 brings Astro to every rear lens.']
 ];
+if (page) page.scenes.forEach(([place,name],i) => { scenes[i][1]=place; scenes[i][2]=name; });
 const selector = [...document.querySelectorAll('.picker button')], cycle = one('.cycle');
 const land = one('.landscape'), phone = one('.handset'), rig = one('.rig'), meter = one('.elapsed');
 const leak = document.createElement('div');
@@ -80,7 +82,7 @@ let warming=-1, current=0, target=0, ticket=0, started=0, visible=true, playing=
 let px=0, py=0, tx=0, ty=0, since=0, time=0, id=0;
 const duration=10500;
 function setPlaying(value){
-  playing=value;cycle.classList.toggle('off',!playing);cycle.setAttribute('aria-label',playing?'Pause scenes':'Play scenes');
+  playing=value;cycle.classList.toggle('off',!playing);cycle.setAttribute('aria-label',page?(playing?page.pause:page.play):playing?'Pause scenes':'Play scenes');
   sync();
 }
 const ease='cubic-bezier(.22,.72,.19,1)';
@@ -241,6 +243,7 @@ function openTour(){
 }
 // Some touch browsers omit the compatibility click after a fast horizontal swipe.
 // Honor a short, stationary touch that starts and ends on this button only.
+if(watchButton){
 watchButton.addEventListener('pointerdown',e=>{
   tourPress=e.pointerType==='touch'&&e.isPrimary ? {id:e.pointerId,x:e.clientX,y:e.clientY} : null;
 });
@@ -251,6 +254,7 @@ watchButton.addEventListener('pointerup',e=>{
   if(watchButton.contains(document.elementFromPoint(e.clientX,e.clientY)))openTour();
 });
 watchButton.onclick=openTour;
+}
 
 one('.tour .close').onclick=()=>tour.close();
 tour.onclick=e=>{if(e.target===tour)tour.close();};

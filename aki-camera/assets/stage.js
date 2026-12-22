@@ -11,6 +11,8 @@ const SCREENS = [
   { src: 'assets/img/s3-camcorder-aug96-720.webp', tag: 'Camcorder', name: 'Handy ’96' },
   { src: 'assets/img/s3-kogane-yasaka-720.webp', tag: 'Looks', name: 'アキ 黄金 Kogane' },
 ];
+const ROOT = document.documentElement.dataset.base || '';
+SCREENS.forEach((s, i) => { s.src = ROOT + s.src; if (window.AKI_PAGE) [s.tag, s.name] = window.AKI_PAGE.stage[i]; });
 const CARD_PHOTOS = ['x-meguro', 'x-reel76', 'x-chalk', 'x-widedv03', 'x-teriha', 'x-fuyubare'];
 // x, y, z in phone-widths around the phone, per slot that carries cards
 const CARD_LAYOUT = {
@@ -194,7 +196,7 @@ export function initStage({ canvas, root, slots }) {
       uniforms: { tA: { value: blank }, uFade: { value: 0 }, uSize: { value: new THREE.Vector2(CW, CH) }, uR: { value: 0.06 } } });
     const m = new THREE.Mesh(cardGeo, mat); m.renderOrder = -1; m.visible = false; cardRig.add(m);
     const c = { m, mat, i, ready: 0, fade: 0 }; cards.push(c);
-    load(`assets/img/${name}-420.webp`).then((t) => { mat.uniforms.tA.value = t; c.ready = 1; wake(); }).catch(() => {});
+    load(`${ROOT}assets/img/${name}-420.webp`).then((t) => { mat.uniforms.tA.value = t; c.ready = 1; wake(); }).catch(() => {});
   });
 
   // ---------- stars ----------

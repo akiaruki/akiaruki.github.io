@@ -56,7 +56,7 @@ function webgl2() { try { return !!document.createElement('canvas').getContext('
   if (conn && conn.saveData) return;
   const start = () => idle(() => {
     if (!webgl2()) return;
-    import('./stage.js?v=20261214r').then((m) => m.initStage({
+    import('./stage.js?v=20261222').then((m) => m.initStage({
       canvas, root,
       slots: [
         { el: $('[data-slot="astro"]'), screens: [1], yaw: 0.36, pitch: 0.06, roll: 0.03, sway: -0.5, section: $('#update'), stars: true },
@@ -98,13 +98,13 @@ if (finePointer && !reduced) {
       await Promise.all([loadImage(src), loadImage(end)]);
       if (my !== token) return;
       base.src = src; faded.src = end; base.alt = alt;
-      col.textContent = btn.dataset.col; name.textContent = btn.dataset.name; desc.textContent = btn.dataset.desc;
+      col.textContent = btn.dataset.col; name.textContent = btn.dataset.name; desc.textContent = btn.dataset.desc; desc.hidden = !btn.dataset.desc;
       if (!reduced && wipe.animate) {
         wipe.getAnimations().forEach(a => a.cancel());
         wipe.animate([{left:'0%',opacity:1},{left:'100%',opacity:0}], {duration:480,easing:'ease-out'});
       }
     } catch {
-      if (my === token) desc.textContent = 'Preview unavailable. Tap the Look to retry.';
+      if (my === token && !window.AKI_PAGE) desc.textContent = 'Preview unavailable. Tap the Look to retry.';
     }
   }
 
@@ -259,7 +259,7 @@ near($('#pro-card'), async () => {
     const first = $('.cast', stack);
     STOPS.forEach((_, i) => {
       if (i === AUTO) return;
-      const f = document.createElement('img'), base = `assets/img/manual-${i + 1}`;
+      const f = document.createElement('img'), base = `${document.documentElement.dataset.base||''}assets/img/manual-${i + 1}`;
       f.alt = ''; f.setAttribute('aria-hidden', 'true'); f.decoding = 'async'; f.width = 840; f.height = 1120; f.style.visibility = 'hidden';
       f.sizes = img.sizes; f.srcset = `${base}-420.webp 420w, ${base}-840.webp 840w`; f.src = `${base}-840.webp`;
       stack.insertBefore(f, i < AUTO ? img : first);                        // brighter frames sit above darker ones
