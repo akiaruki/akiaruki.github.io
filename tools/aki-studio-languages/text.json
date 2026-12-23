@@ -1,0 +1,2019 @@
+{
+ "en": {
+  "name": "Aki Studio: Photo Editor",
+  "subtitle": "Vintage Film Filters & Presets",
+  "promo": "New in 2.0: drag on your photo to edit it. 74 film Looks, 13 effects, curves, a color mixer, date stamp, and batch editing for up to nine photos. No ads.",
+  "description": "Aki Studio is a photo editor for iPhone and iPad that gives your photos the color of film. Choose a film Look, shape light and color with one dial, and save at full resolution. No ads, no account, no tracking.\n\n74 FILM LOOKS\nVintage, cinematic, everyday and black-and-white film filters: アキ, リン, Film, Cinematic, Daily and B&W, plus twenty-four Looks for spring, summer, autumn and winter. Each Look adjusts itself to the light and color of your photo. Set its strength, put your favorites first, and hold the photo to see the original.\n\nEDIT WITH ONE DIAL\nChoose a tool and drag on your photo: right is more, left is less. Exposure, contrast, highlights, shadows, warmth, tint, vibrance, clarity, dehaze, sharpening, noise reduction and more. Not sure which tool you need? Type what you see, such as “too dark”, and Find shows what helps.\n\nCOLOR GRADING\nDraw the tone curve right on your photo. Touch a color and change only that color with the Color Mixer. Tint shadows and highlights with Split Toning, or turn a photo black and white and set how light each color becomes.\n\n13 FILM AND LENS EFFECTS\nHalation, Mist, Light leaks, Film burn, Dust & scratches, Infrared, Fisheye, Motion blur, Zoom blur, Color fringing, Anamorphic streaks, Star filter and Newsprint. Use several at once. Motion blur and Zoom blur can keep your subject sharp.\n\nBATCH EDITING\nEdit up to nine photos together. The same edit goes on every photo, while each keeps its own crop, frame and date.\n\nFRAMES AND DATE STAMP\nAdd a white or black border, an instant frame, or a date stamp in the corner of your photo. Crop to common shapes, straighten the horizon and correct leaning buildings.\n\nRAW AND LUTS\nOpen supported RAW photos and 48 MP images from Photos or Files. Import your own .cube LUTs with Pro. File and camera compatibility varies.\n\nBASIC AND AKI STUDIO PRO\nBasic needs no purchase: Daily and B&W Looks, light, color and detail adjustments, crop, frames, date stamp, and full-resolution JPEG export with no watermark.\nAki Studio Pro adds all 74 Looks, Curves, Color Mixer, Split Toning, the black-and-white mixer, perspective and lens correction, vignette, glow and grain, the 13 effects, batch editing, LUT and .aki Look import, and PNG and WebP export.\nTry Pro Looks and tools on your own photo before you buy. When you save, Aki Studio asks for Pro, or lets you save a copy without the Pro edits.\nPro Monthly is a subscription. Pro Lifetime is a one-time purchase and is not offered in every country. Payment is charged to your Apple Account at confirmation of purchase. A subscription renews automatically unless cancelled at least 24 hours before the end of the current period, and your account is charged for renewal within 24 hours before the period ends. Manage or cancel it in Account Settings after purchase. Restore Purchases is available in the app.\n\nYOUR PHOTOS STAY YOURS\nPhotos and edits are processed on your device. The app opens only the photos you choose, never changes your original, and does not collect personal data.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Photo",
+    "Editor"
+   ],
+   "02": [
+    "74 Film",
+    "Looks"
+   ],
+   "03": [
+    "Drag to",
+    "Edit"
+   ],
+   "04": [
+    "Film",
+    "Effects"
+   ],
+   "05": [
+    "Color",
+    "Mixer"
+   ],
+   "06": [
+    "Batch",
+    "Editing"
+   ],
+   "07": [
+    "Black &",
+    "White"
+   ],
+   "08": [
+    "Tone",
+    "Curves"
+   ],
+   "09": [
+    "Frames &",
+    "Date Stamp"
+   ],
+   "10": [
+    "Find Any",
+    "Tool"
+   ]
+  },
+  "subs": {
+   "01": "Give every photo the color of film.",
+   "02": "The same looks you love in Aki Cam.",
+   "03": "Slide on the photo. Right is more.",
+   "04": "Add halation, light leaks, dust and more.",
+   "05": "Change one color and leave the rest alone.",
+   "06": "Edit up to nine photos at once.",
+   "07": "Six monochrome looks with real depth.",
+   "08": "Draw the curve right on your photo.",
+   "09": "Finish your photo like a print.",
+   "10": "Type “too dark” and get the right fix."
+  }
+ },
+ "ca": {
+  "name": "Aki Studio: Editor de fotos",
+  "subtitle": "Editar fotos, filtres vintage",
+  "promo": "Novetat 2.0: llisca sobre la foto per editar-la. 74 Looks de pel·lícula, 13 efectes, corbes, mesclador de color, segell de data i lots de 9 fotos. Sense anuncis.",
+  "description": "Aki Studio és un editor de fotos per a iPhone i iPad que dona a les teves fotos el color de la pel·lícula. Tria un Look de pel·lícula, modela la llum i el color amb una sola roda i desa a resolució completa. Sense anuncis, sense compte, sense seguiment.\n\n74 LOOKS DE PEL·LÍCULA\nFiltres de pel·lícula vintage, cinematogràfics, quotidians i en blanc i negre: アキ, リン, Film, Cinematic, Daily i B&W, a més de vint-i-quatre Looks per a la primavera, l'estiu, la tardor i l'hivern. Cada Look s'ajusta a la llum i al color de la teva foto. Tria'n la intensitat, posa primer els preferits i mantén premuda la foto per veure l'original.\n\nEDITA AMB UNA SOLA RODA\nTria una eina i llisca sobre la foto: cap a la dreta, més; cap a l'esquerra, menys. Exposició, contrast, llums, ombres, calidesa, matís, vibrància, claredat, antiboira, nitidesa, reducció de soroll i més. No saps quina eina necessites? Escriu el que veus, per exemple «massa fosca», i Cerca et mostra què hi pot ajudar.\n\nETALONATGE DE COLOR\nDibuixa la corba de to damunt de la foto. Toca un color i canvia només aquest color amb el Mesclador de color. Tenyeix les ombres i les llums amb la Tonificació dividida, o passa una foto a blanc i negre i decideix com de clar queda cada color.\n\n13 EFECTES DE PEL·LÍCULA I OBJECTIU\nHalació, Mist, Fuites de llum, Cremada film, Pols i ratllades, Infraroig, Ull de peix, Moviment difús, Zoom difús, Franges de color, Ratlles anamòrfiques, Filtre estrella i Paper de diari. Fes-ne servir uns quants alhora. El Moviment difús i el Zoom difús poden mantenir nítid el subjecte.\n\nEDICIÓ PER LOTS\nEdita fins a nou fotos juntes. La mateixa edició s'aplica a totes les fotos, i cadascuna conserva el seu retall, marc i data.\n\nMARCS I SEGELL DE DATA\nAfegeix una vora blanca o negra, un marc de foto instantània o un segell de data en una cantonada de la foto. Retalla a les proporcions habituals, redreça l'horitzó i corregeix els edificis inclinats.\n\nRAW I LUT\nObre fotos RAW compatibles i imatges de 48 MP des de Fotos o Fitxers. Amb Pro, importa les teves LUT .cube. La compatibilitat de fitxers i càmeres varia.\n\nBÀSIC I AKI STUDIO PRO\nBàsic no requereix cap compra: Looks Daily i B&W, ajustos de llum, color i detall, retall, marcs, segell de data i exportació JPEG a resolució completa sense marca d'aigua.\nAki Studio Pro afegeix els 74 Looks, Corbes, Mesclador de color, Tonificació dividida, el Mesclador B/N, la correcció de perspectiva i d'objectiu, vinyeta, resplendor i gra, els 13 efectes, l'edició per lots, la importació de LUT i de Looks .aki, i l'exportació PNG i WebP.\nProva els Looks i les eines Pro amb la teva foto abans de comprar. En desar, Aki Studio et demana Pro o et deixa desar una còpia sense les edicions Pro.\nPro Mensual és una subscripció. Pro Lifetime és una compra única que no s'ofereix a tots els països. El pagament es carrega al teu compte d'Apple en confirmar la compra. La subscripció es renova automàticament tret que es cancel·li com a mínim 24 hores abans del final del període actual, i es carrega la renovació al teu compte dins de les 24 hores anteriors al final del període. Gestiona-la o cancel·la-la a la configuració del compte després de la compra. Restaura les compres està disponible a l'app.\n\nLES TEVES FOTOGRAFIES SÓN TEVES\nLes fotos i les edicions es processen al teu dispositiu. L'app només obre les fotos que triïs, no canvia mai l'original i no recull dades personals.\n\nCondicions d'ús: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "de fotos"
+   ],
+   "02": [
+    "74 Looks",
+    "de pel·lícula"
+   ],
+   "03": [
+    "Llisca i",
+    "edita"
+   ],
+   "04": [
+    "Efectes",
+    "de pel·lícula"
+   ],
+   "05": [
+    "Mesclador",
+    "de color"
+   ],
+   "06": [
+    "Edició",
+    "per lots"
+   ],
+   "07": [
+    "Blanc",
+    "i negre"
+   ],
+   "08": [
+    "Corbes",
+    "de to"
+   ],
+   "09": [
+    "Marcs i",
+    "segell de data"
+   ],
+   "10": [
+    "Troba",
+    "cada eina"
+   ]
+  },
+  "subs": {
+   "01": "Dona a cada foto color de cinema analògic.",
+   "02": "Els mateixos Looks que t’agraden a Aki Cam.",
+   "03": "Llisca sobre la foto. Cap a la dreta, més.",
+   "04": "Halació, fuites de llum, pols i molt més.",
+   "05": "Canvia un color i deixa la resta igual.",
+   "06": "Edita fins a nou fotos alhora.",
+   "07": "Sis Looks monocroms amb molta profunditat.",
+   "08": "Dibuixa la corba damunt de la foto.",
+   "09": "Acaba la foto com una còpia en paper.",
+   "10": "Escriu «massa fosca» i troba la solució."
+  }
+ },
+ "cs": {
+  "name": "Aki Studio: Editor fotek",
+  "subtitle": "Úprava fotek, vintage filtry",
+  "promo": "Novinka ve 2.0: upravujte tažením po fotce. 74 filmových Looků, 13 efektů, křivky, míchání barev, datum a dávkové úpravy až devíti fotek. Bez reklam.",
+  "description": "Aki Studio je editor fotek pro iPhone a iPad, který vašim fotkám dává barvy filmu. Vyberte filmový Look, tvarujte světlo a barvu jedním otočným ovladačem a ukládejte v plném rozlišení. Bez reklam, bez účtu, bez sledování.\n\n74 FILMOVÝCH LOOKŮ\nVintage, filmové, každodenní a černobílé filmové filtry: アキ, リン, Film, Cinematic, Daily a B&W a k nim čtyřiadvacet Looků pro jaro, léto, podzim a zimu. Každý Look se sám přizpůsobí světlu a barvám vaší fotky. Nastavte jeho sílu, dejte oblíbené na začátek a podržením fotky zobrazíte originál.\n\nÚPRAVY JEDNÍM OVLADAČEM\nVyberte nástroj a táhněte po fotce: doprava víc, doleva míň. Expozice, Kontrast, Světla, Stíny, Teplota, Odstín, Živost, Čirost, Odmlžení, Doostření, Redukce šumu a další. Nevíte, který nástroj potřebujete? Napište, co vidíte, třeba „moc tmavé“, a Najít ukáže, co pomůže.\n\nBAREVNÉ LADĚNÍ\nKreslete tónovou křivku přímo na fotce. Dotkněte se barvy a pomocí Míchání barev změňte jen ji. Obarvěte stíny a světla pomocí Děleného tónování, nebo udělejte fotku černobílou a nastavte, jak světlá bude každá barva.\n\n13 FILMOVÝCH A OBJEKTIVOVÝCH EFEKTŮ\nHalation, Mist, Světelné úniky, Film burn, Prach a škrábance, Infračervené, Rybí oko, Pohybové rozmazání, Rozmazání zoom, Barevné lemování, Anamorfní pruhy, Hvězdicový filtr a Novinový tisk. Použijte jich několik najednou. Pohybové rozmazání a Rozmazání zoom mohou nechat váš motiv ostrý.\n\nDÁVKOVÉ ÚPRAVY\nUpravujte až devět fotek společně. Stejná úprava se použije na všechny, přitom si každá zachová vlastní ořez, rámeček a datum.\n\nRÁMEČKY A DATOVÉ RAZÍTKO\nPřidejte bílý nebo černý okraj, rámeček jako u okamžité fotky nebo datové razítko do rohu snímku. Ořízněte do běžných formátů, srovnejte horizont a opravte nakloněné budovy.\n\nRAW A LUT\nOtevírejte podporované fotografie RAW a snímky o 48 MP z Fotek nebo Souborů. S Pro importujte vlastní LUT .cube. Kompatibilita souborů a fotoaparátů se liší.\n\nZÁKLADNÍ VERZE A AKI STUDIO PRO\nZákladní verze nevyžaduje žádný nákup: Looky Daily a B&W, úpravy světla, barev a detailů, ořez, rámečky, datové razítko a export JPEG v plném rozlišení bez vodoznaku.\nAki Studio Pro přidává všech 74 Looků, Křivky, Míchání barev, Dělené tónování, mixér černobílé, korekci perspektivy a objektivu, vinětaci, záři a zrno, 13 efektů, dávkové úpravy, import LUT a Looků .aki a export PNG a WebP.\nPro Looky a nástroje si můžete před nákupem vyzkoušet na vlastní fotce. Při ukládání vás Aki Studio požádá o Pro, nebo vám umožní uložit kopii bez úprav Pro.\nPro Monthly je předplatné. Pro Lifetime je jednorázový nákup, který se nenabízí ve všech zemích. Platba se strhává z vašeho účtu Apple při potvrzení nákupu. Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem aktuálního období, a obnovení se účtuje během 24 hodin před koncem období. Předplatné můžete po nákupu spravovat nebo zrušit v Nastavení účtu. V aplikaci je dostupná funkce Obnovit nákupy.\n\nVAŠE FOTOGRAFIE ZŮSTÁVAJÍ VAŠE\nFotky a úpravy se zpracovávají ve vašem zařízení. Aplikace otevírá jen fotky, které vyberete, váš originál nikdy nemění a neshromažďuje osobní údaje.\n\nPodmínky použití: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany soukromí: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "fotek"
+   ],
+   "02": [
+    "74 filmových",
+    "Looků"
+   ],
+   "03": [
+    "Tažením",
+    "upravíte"
+   ],
+   "04": [
+    "Filmové",
+    "efekty"
+   ],
+   "05": [
+    "Míchání",
+    "barev"
+   ],
+   "06": [
+    "Dávkové",
+    "úpravy"
+   ],
+   "07": [
+    "Černá",
+    "a bílá"
+   ],
+   "08": [
+    "Tónové",
+    "křivky"
+   ],
+   "09": [
+    "Rámečky",
+    "a datumovka"
+   ],
+   "10": [
+    "Najděte",
+    "každý nástroj"
+   ]
+  },
+  "subs": {
+   "01": "Dejte každé fotce barvy filmu.",
+   "02": "Stejné Looky, které máte rádi v Aki Cam.",
+   "03": "Táhněte po fotce. Doprava znamená víc.",
+   "04": "Halation, světelné úniky, prach a další.",
+   "05": "Změňte jednu barvu, ostatní zůstanou.",
+   "06": "Upravte až devět fotek najednou.",
+   "07": "Šest černobílých Looků se skutečnou hloubkou.",
+   "08": "Kreslete křivku přímo na fotce.",
+   "09": "Dokončete fotku jako papírový snímek.",
+   "10": "Napište „moc tmavé“ a hned víte, co s tím."
+  }
+ },
+ "da": {
+  "name": "Aki Studio: Billedredigering",
+  "subtitle": "Rediger billeder, filmfilter",
+  "promo": "Nyt i 2.0: træk på dit foto for at redigere. 74 filmlooks, 13 effekter, kurver, farvemixer, datostempel og batchredigering af op til ni fotos. Ingen reklamer.",
+  "description": "Aki Studio er en fotoeditor til iPhone og iPad, der giver dine fotos filmens farver. Vælg et filmlook, form lys og farve med ét hjul, og gem i fuld opløsning. Ingen reklamer, ingen konto, ingen sporing.\n\n74 FILMLOOKS\nFilmfiltre i vintage, cinematisk, hverdagsagtig og sort-hvid stil: アキ, リン, Film, Cinematic, Daily og B&W, plus fireogtyve Looks til forår, sommer, efterår og vinter. Hvert Look tilpasser sig dit fotos lys og farve. Indstil styrken, sæt dine favoritter først, og hold på fotoet for at se originalen.\n\nREDIGÉR MED ÉT HJUL\nVælg et værktøj, og træk på dit foto: mod højre giver mere, mod venstre mindre. Eksponering, kontrast, højlys, skygger, varme, tint, livlighed, klarhed, fjern dis, skærpning, støjreduktion og mere. Ved du ikke, hvilket værktøj du skal bruge? Skriv det, du ser, f.eks. ”for mørkt”, og Søg viser, hvad der hjælper.\n\nFARVEGRADERING\nTegn tonekurven direkte på dit foto. Rør ved en farve, og ændr kun den med Farvemixer. Ton skygger og højlys med Delt tonering, eller gør et foto sort/hvidt, og bestem, hvor lys hver farve skal være.\n\n13 FILM- OG LINSEEFFEKTER\nHalation, Mist, Lyslækager, Film burn, Støv og ridser, Infrared, Fisheye, Motion blur, Zoom blur, Farvekanter, Anamorfe striber, Stjernefilter og Avistryk. Brug flere på én gang. Motion blur og Zoom blur kan holde dit motiv skarpt.\n\nBATCHREDIGERING\nRedigér op til ni fotos sammen. Den samme redigering lægges på alle fotos, mens hvert foto beholder sin egen beskæring, ramme og dato.\n\nRAMMER OG DATOSTEMPEL\nTilføj en hvid eller sort kant, en instant-ramme eller et datostempel i hjørnet af dit foto. Beskær til gængse formater, ret horisonten op, og korriger skæve bygninger.\n\nRAW OG LUT\nÅbn understøttede RAW-fotos og billeder på 48 MP fra Fotos eller Filer. Importér dine egne .cube-LUT'er med Pro. Kompatibiliteten for filer og kameraer varierer.\n\nBASIC OG AKI STUDIO PRO\nBasic kræver intet køb: Looks i Daily og B&W, justering af lys, farve og detaljer, beskæring, rammer, datostempel og JPEG-eksport i fuld opløsning uden vandmærke.\nAki Studio Pro tilføjer alle 74 Looks, Kurver, Farvemixer, Delt tonering, sort/hvid-mixeren, korrektion af perspektiv og linse, vignettering, glød og korn, de 13 effekter, batchredigering, import af LUT og .aki-Looks samt eksport til PNG og WebP.\nDu kan prøve Pro Looks og værktøjer på dit eget foto, før du køber. Når du gemmer, beder Aki Studio om Pro eller lader dig gemme en kopi uden Pro-redigeringerne.\nPro Månedlig er et abonnement. Pro Livstid er et engangskøb, der ikke tilbydes i alle lande. Betalingen debiteres din Apple-konto ved bekræftelse af købet. Et abonnement fornyes automatisk, medmindre det annulleres mindst 24 timer før udgangen af den aktuelle periode, og din konto debiteres for fornyelsen inden for 24 timer før periodens udløb. Administrer eller annuller det i Kontoindstillinger efter købet. Gendan køb er tilgængelig i appen.\n\nDINE FOTOS FORBLIVER DINE\nFotos og redigeringer behandles på din enhed. Appen åbner kun de fotos, du vælger, ændrer aldrig din original og indsamler ikke personlige data.\n\nBrugsvilkår: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Foto-",
+    "editor"
+   ],
+   "02": [
+    "74",
+    "filmlooks"
+   ],
+   "03": [
+    "Træk og",
+    "redigér"
+   ],
+   "04": [
+    "Film-",
+    "effekter"
+   ],
+   "05": [
+    "Farve-",
+    "mixer"
+   ],
+   "06": [
+    "Batch-",
+    "redigering"
+   ],
+   "07": [
+    "Sort-hvid"
+   ],
+   "08": [
+    "Tone-",
+    "kurver"
+   ],
+   "09": [
+    "Rammer og",
+    "datostempel"
+   ],
+   "10": [
+    "Find alle",
+    "værktøjer"
+   ]
+  },
+  "subs": {
+   "01": "Giv alle fotos filmens farver.",
+   "02": "De samme Looks, du elsker i Aki Cam.",
+   "03": "Stryg på billedet. Mod højre giver mere.",
+   "04": "Halation, lyslækager, støv og mere.",
+   "05": "Skift én farve, og lad resten være.",
+   "06": "Redigér op til ni fotos på én gang.",
+   "07": "Seks sort-hvide Looks med ægte dybde.",
+   "08": "Tegn kurven direkte på dit foto.",
+   "09": "Afslut dit foto som et papirbillede.",
+   "10": "Skriv ”for mørkt”, og få den rette løsning."
+  }
+ },
+ "de": {
+  "name": "Aki Studio: Foto-Editor",
+  "subtitle": "Bilder bearbeiten, Film-Filter",
+  "promo": "Neu in 2.0: Zieh über dein Foto, um es zu bearbeiten. 74 Film-Looks, 13 Effekte, Kurven, Farbmixer, Datumsstempel und bis zu neun Fotos im Stapel. Keine Werbung.",
+  "description": "Aki Studio ist ein Foto-Editor für iPhone und iPad, der deinen Fotos die Farben von Film gibt. Wähle einen Film-Look, forme Licht und Farbe mit einem einzigen Drehrad und sichere in voller Auflösung. Keine Werbung, kein Account, kein Tracking.\n\n74 FILM-LOOKS\nFilmfilter im Vintage-, Kino-, Alltags- und Schwarz-Weiß-Stil: アキ, リン, Film, Cinematic, Daily und B&W, dazu vierundzwanzig Looks für Frühling, Sommer, Herbst und Winter. Jeder Look passt sich an Licht und Farbe deines Fotos an. Lege seine Stärke fest, setze deine Favoriten nach vorn und halte das Foto gedrückt, um das Original zu sehen.\n\nBEARBEITEN MIT EINEM DREHRAD\nWähle ein Werkzeug und zieh über dein Foto: Nach rechts ist mehr, nach links weniger. Belichtung, Kontrast, Lichter, Tiefen, Wärme, Tönung, Dynamik, Klarheit, Dunst, Schärfen, Rauschreduzierung und mehr. Du weißt nicht, welches Werkzeug du brauchst? Tipp ein, was du siehst, etwa „zu dunkel“, und Suchen zeigt dir, was hilft.\n\nCOLOR GRADING\nZeichne die Gradationskurve direkt auf dein Foto. Tippe eine Farbe an und ändere mit dem Farbmixer nur diese Farbe. Töne Tiefen und Lichter mit der Teiltonung oder mach ein Foto schwarz-weiß und bestimme, wie hell jede Farbe wird.\n\n13 FILM- UND OBJEKTIVEFFEKTE\nHalation, Mist, Lichtlecks, Filmbrand, Staub & Kratzer, Infrarot, Fisheye, Bewegungsunschärfe, Zoomunschärfe, Farbsäume, Anamorphe Streifen, Sternfilter und Zeitungsdruck. Verwende mehrere gleichzeitig. Bei Bewegungsunschärfe und Zoomunschärfe kann dein Motiv scharf bleiben.\n\nSTAPELBEARBEITUNG\nBearbeite bis zu neun Fotos zusammen. Jedes Foto bekommt dieselbe Bearbeitung und behält dabei seinen eigenen Crop, Rahmen und sein eigenes Datum.\n\nRAHMEN UND DATUMSSTEMPEL\nFüge einen weißen oder schwarzen Rand, einen Sofortbild-Rahmen oder einen Datumsstempel in der Ecke deines Fotos hinzu. Schneide auf gängige Formate zu, richte den Horizont gerade und korrigiere stürzende Gebäude.\n\nRAW UND LUTS\nÖffne unterstützte RAW-Fotos und 48-MP-Bilder aus Fotos oder Dateien. Importiere mit Pro deine eigenen .cube-LUTs. Die Kompatibilität von Dateien und Kameras variiert.\n\nBASIC UND AKI STUDIO PRO\nBasic erfordert keinen Kauf: die Looks Daily und B&W, Anpassungen für Licht, Farbe und Details, Crop, Rahmen, Datumsstempel und JPEG-Export in voller Auflösung ohne Wasserzeichen.\nAki Studio Pro bietet zusätzlich alle 74 Looks, Kurven, Farbmixer, Teiltonung, den S/W-Mixer, Perspektiv- und Objektivkorrektur, Vignette, Glühen und Korn, die 13 Effekte, Stapelbearbeitung, den Import von LUTs und .aki-Looks sowie PNG- und WebP-Export.\nProbiere Pro-Looks und -Tools vor dem Kauf auf deinem eigenen Foto aus. Beim Sichern fragt Aki Studio nach Pro oder lässt dich eine Kopie ohne Pro-Bearbeitungen sichern.\nPro Monatlich ist ein Abonnement. Pro Lebenslang ist ein Einmalkauf, der nicht in jedem Land angeboten wird. Die Zahlung wird bei Kaufbestätigung deinem Apple Account belastet. Ein Abonnement verlängert sich automatisch, es sei denn, es wird mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt; die Verlängerung wird deinem Account innerhalb von 24 Stunden vor Ende des Zeitraums berechnet. Verwalte oder kündige es nach dem Kauf in den Account-Einstellungen. „Käufe wiederherstellen“ ist in der App verfügbar.\n\nDEINE FOTOS BLEIBEN DEINE\nFotos und Bearbeitungen werden auf deinem Gerät verarbeitet. Die App öffnet nur die Fotos, die du auswählst, ändert niemals dein Original und erfasst keine personenbezogenen Daten.\n\nNutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzrichtlinie: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Foto-",
+    "Editor"
+   ],
+   "02": [
+    "74",
+    "Film-Looks"
+   ],
+   "03": [
+    "Wischen &",
+    "anpassen"
+   ],
+   "04": [
+    "Film-",
+    "Effekte"
+   ],
+   "05": [
+    "Farb-",
+    "mixer"
+   ],
+   "06": [
+    "Stapel-",
+    "bearbeitung"
+   ],
+   "07": [
+    "Schwarz &",
+    "Weiß"
+   ],
+   "08": [
+    "Gradations-",
+    "kurven"
+   ],
+   "09": [
+    "Rahmen &",
+    "Datumsstempel"
+   ],
+   "10": [
+    "Finde jedes",
+    "Werkzeug"
+   ]
+  },
+  "subs": {
+   "01": "Gib jedem Foto die Farben von Film.",
+   "02": "Dieselben Looks, die du an Aki Cam liebst.",
+   "03": "Zieh über das Foto. Nach rechts ist mehr.",
+   "04": "Halation, Lichtlecks, Staub und mehr.",
+   "05": "Ändere eine Farbe, der Rest bleibt.",
+   "06": "Bearbeite bis zu neun Fotos auf einmal.",
+   "07": "Sechs Schwarz-Weiß-Looks mit echter Tiefe.",
+   "08": "Zeichne die Kurve direkt auf dein Foto.",
+   "09": "Vollende dein Foto wie einen Abzug.",
+   "10": "Tipp „zu dunkel“ ein und finde die Lösung."
+  }
+ },
+ "el": {
+  "name": "Aki Studio: Επεξεργασία Φωτό",
+  "subtitle": "Φίλτρα φωτογραφιών vintage",
+  "promo": "Νέο στο 2.0: σύρετε στη φωτογραφία για επεξεργασία. 74 Look φιλμ, 13 εφέ, καμπύλες, μίκτης χρώματος, σφραγίδα ημερομηνίας, ομαδική επεξεργασία έως 9. Χωρίς διαφημίσεις.",
+  "description": "Το Aki Studio είναι ένας επεξεργαστής φωτογραφιών για iPhone και iPad που δίνει στις φωτογραφίες σας χρώμα φιλμ. Επιλέξτε ένα Look φιλμ, πλάστε φως και χρώμα με ένα καντράν και αποθηκεύστε σε πλήρη ανάλυση. Χωρίς διαφημίσεις, χωρίς λογαριασμό, χωρίς παρακολούθηση.\n\n74 LOOK ΦΙΛΜ\nVintage, κινηματογραφικά, καθημερινά και ασπρόμαυρα φίλτρα φιλμ: アキ, リン, Film, Cinematic, Daily και B&W, καθώς και είκοσι τέσσερα Look για άνοιξη, καλοκαίρι, φθινόπωρο και χειμώνα. Κάθε Look προσαρμόζεται στο φως και το χρώμα της φωτογραφίας σας. Ορίστε την ένταση, βάλτε πρώτα τα αγαπημένα σας και κρατήστε πατημένη τη φωτογραφία για να δείτε το πρωτότυπο.\n\nΕΠΕΞΕΡΓΑΣΙΑ ΜΕ ΕΝΑ ΚΑΝΤΡΑΝ\nΕπιλέξτε ένα εργαλείο και σύρετε πάνω στη φωτογραφία: δεξιά περισσότερο, αριστερά λιγότερο. Έκθεση, αντίθεση, φώτα, σκιές, θερμότητα, απόχρωση, ζωντάνια, διαύγεια, αντιομίχλη, όξυνση, μείωση θορύβου και άλλα. Δεν ξέρετε ποιο εργαλείο χρειάζεστε; Γράψτε αυτό που βλέπετε, όπως «πολύ σκοτεινή», και η Εύρεση δείχνει τι βοηθά.\n\nΔΙΑΒΑΘΜΙΣΗ ΧΡΩΜΑΤΟΣ\nΣχεδιάστε την τονική καμπύλη πάνω στη φωτογραφία. Αγγίξτε ένα χρώμα και αλλάξτε μόνο αυτό με τον Μίκτη χρώματος. Χρωματίστε σκιές και φώτα με τη Διαχωρισμένη τόνωση ή κάντε μια φωτογραφία ασπρόμαυρη και ορίστε πόσο φωτεινό γίνεται κάθε χρώμα.\n\n13 ΕΦΕ ΦΙΛΜ ΚΑΙ ΦΑΚΟΥ\nHalation, Ομίχλη, Διαρροές φωτός, Καμένο φιλμ, Σκόνη και γδαρσίματα, Υπέρυθρο, Fisheye, Θόλωμα κίνησης, Θόλωμα ζουμ, Χρωματική εκτροπή, Αναμορφωτικές λωρίδες, Φίλτρο αστεριού και Εφημερίδα. Χρησιμοποιήστε πολλά μαζί. Το Θόλωμα κίνησης και το Θόλωμα ζουμ μπορούν να κρατούν το θέμα σας ευκρινές.\n\nΟΜΑΔΙΚΗ ΕΠΕΞΕΡΓΑΣΙΑ\nΕπεξεργαστείτε έως εννέα φωτογραφίες μαζί. Η ίδια επεξεργασία εφαρμόζεται σε κάθε φωτογραφία, ενώ καθεμία κρατά τη δική της περικοπή, πλαίσιο και ημερομηνία.\n\nΠΛΑΙΣΙΑ ΚΑΙ ΣΦΡΑΓΙΔΑ ΗΜΕΡΟΜΗΝΙΑΣ\nΠροσθέστε λευκό ή μαύρο περίγραμμα, πλαίσιο instant ή σφραγίδα ημερομηνίας στη γωνία της φωτογραφίας. Περικόψτε σε συνηθισμένες αναλογίες, ισιώστε τον ορίζοντα και διορθώστε τα κτίρια που γέρνουν.\n\nRAW ΚΑΙ LUT\nΑνοίξτε υποστηριζόμενες φωτογραφίες RAW και εικόνες 48 MP από τις Φωτογραφίες ή τα Αρχεία. Εισαγάγετε τα δικά σας LUT .cube με το Pro. Η συμβατότητα αρχείων και καμερών διαφέρει.\n\nBASIC ΚΑΙ AKI STUDIO PRO\nΤο Basic δεν απαιτεί αγορά: τα Look Daily και B&W, ρυθμίσεις φωτός, χρώματος και λεπτομέρειας, περικοπή, πλαίσια, σφραγίδα ημερομηνίας και εξαγωγή JPEG πλήρους ανάλυσης χωρίς υδατογράφημα.\nΤο Aki Studio Pro προσθέτει και τα 74 Look, τις Καμπύλες, τον Μίκτη χρώματος, τη Διαχωρισμένη τόνωση, τον ασπρόμαυρο μίκτη, διόρθωση προοπτικής και φακού, βινιέτα, λάμψη και κόκκο, τα 13 εφέ, ομαδική επεξεργασία, εισαγωγή LUT και Look .aki, καθώς και εξαγωγή PNG και WebP.\nΔοκιμάστε Look και εργαλεία Pro στη δική σας φωτογραφία πριν αγοράσετε. Κατά την αποθήκευση, το Aki Studio ζητά Pro ή σας επιτρέπει να αποθηκεύσετε αντίγραφο χωρίς τις αλλαγές Pro.\nΤο Pro Μηνιαία είναι συνδρομή. Το Pro Lifetime είναι εφάπαξ αγορά που δεν προσφέρεται σε όλες τις χώρες. Η πληρωμή χρεώνεται στον Λογαριασμό σας Apple κατά την επιβεβαίωση της αγοράς. Η συνδρομή ανανεώνεται αυτόματα, εκτός αν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου, και ο λογαριασμός σας χρεώνεται για την ανανέωση εντός 24 ωρών πριν από το τέλος της περιόδου. Διαχειριστείτε ή ακυρώστε την στις Ρυθμίσεις Λογαριασμού μετά την αγορά. Η Επαναφορά αγορών είναι διαθέσιμη στην εφαρμογή.\n\nΟΙ ΦΩΤΟΓΡΑΦΙΕΣ ΣΑΣ ΜΕΝΟΥΝ ΔΙΚΕΣ ΣΑΣ\nΟι φωτογραφίες και οι αλλαγές επεξεργάζονται στη συσκευή σας. Η εφαρμογή ανοίγει μόνο τις φωτογραφίες που επιλέγετε, δεν αλλάζει ποτέ το πρωτότυπο και δεν συλλέγει προσωπικά δεδομένα.\n\nΌροι χρήσης: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Επεξεργασία",
+    "φωτογραφιών"
+   ],
+   "02": [
+    "74 Look",
+    "φιλμ"
+   ],
+   "03": [
+    "Σύρετε &",
+    "ρυθμίστε"
+   ],
+   "04": [
+    "Εφέ",
+    "φιλμ"
+   ],
+   "05": [
+    "Μίκτης",
+    "χρώματος"
+   ],
+   "06": [
+    "Ομαδική",
+    "επεξεργασία"
+   ],
+   "07": [
+    "Ασπρόμαυρο"
+   ],
+   "08": [
+    "Τονικές",
+    "καμπύλες"
+   ],
+   "09": [
+    "Σφραγίδα",
+    "ημερομηνίας"
+   ],
+   "10": [
+    "Βρείτε κάθε",
+    "εργαλείο"
+   ]
+  },
+  "subs": {
+   "01": "Δώστε σε κάθε φωτογραφία χρώμα φιλμ.",
+   "02": "Τα ίδια Look που αγαπάτε στο Aki Cam.",
+   "03": "Σύρετε πάνω στη φωτογραφία. Δεξιά, πιο πολύ.",
+   "04": "Halation, διαρροές φωτός, σκόνη και άλλα.",
+   "05": "Αλλάξτε ένα χρώμα, τα άλλα μένουν ίδια.",
+   "06": "Επεξεργαστείτε έως εννέα φωτογραφίες μαζί.",
+   "07": "Έξι μονόχρωμα Look με αληθινό βάθος.",
+   "08": "Σχεδιάστε την καμπύλη πάνω στη φωτογραφία.",
+   "09": "Και πλαίσια, για φινίρισμα σαν εκτύπωση.",
+   "10": "Γράψτε «πολύ σκοτεινή» και δείτε τη λύση."
+  }
+ },
+ "es": {
+  "name": "Aki Studio: Editor de fotos",
+  "subtitle": "Editar fotos, filtros vintage",
+  "promo": "Nuevo en 2.0: desliza sobre tu foto para editarla. 74 Looks de película, 13 efectos, curvas, mezclador de color, sello de fecha y lotes de 9 fotos. Sin anuncios.",
+  "description": "Aki Studio es un editor de fotos para iPhone y iPad que da a tus fotos el color de la película. Elige un Look de película, da forma a la luz y al color con una sola rueda y guarda en resolución completa. Sin anuncios, sin cuenta, sin rastreo.\n\n74 LOOKS DE PELÍCULA\nFiltros de película vintage, cinematográficos, para el día a día y en blanco y negro: アキ, リン, Film, Cinematic, Daily y B&W, además de veinticuatro Looks para primavera, verano, otoño e invierno. Cada Look se ajusta a la luz y el color de tu foto. Elige su intensidad, pon primero tus favoritos y mantén pulsada la foto para ver el original.\n\nEDITA CON UNA SOLA RUEDA\nElige una herramienta y desliza sobre tu foto: a la derecha es más; a la izquierda, menos. Exposición, contraste, altas luces, sombras, calidez, matiz, vibranza, claridad, neblina, nitidez, reducción de ruido y más. ¿No sabes qué herramienta necesitas? Escribe lo que ves, por ejemplo «muy oscura», y Buscar te muestra lo que ayuda.\n\nGRADACIÓN DE COLOR\nDibuja la curva de tono sobre la propia foto. Toca un color y cambia solo ese color con el Mezclador de color. Tiñe las sombras y las altas luces con Virado dividido, o pasa una foto a blanco y negro y decide lo claro que queda cada color.\n\n13 EFECTOS DE PELÍCULA Y OBJETIVO\nHalación, Mist, Fugas de luz, Quemado, Polvo y arañazos, Infrarrojo, Ojo de pez, Blur de movimiento, Blur de zoom, Bordes de color, Destellos anamórficos, Filtro estrella y Papel prensa. Usa varios a la vez. El Blur de movimiento y el Blur de zoom pueden mantener nítido tu sujeto.\n\nEDICIÓN POR LOTES\nEdita hasta nueve fotos juntas. La misma edición se aplica a cada foto, y cada una conserva su propio recorte, marco y fecha.\n\nMARCOS Y SELLO DE FECHA\nAñade un borde blanco o negro, un marco de foto instantánea o un sello de fecha en una esquina de tu foto. Recorta a las proporciones habituales, endereza el horizonte y corrige los edificios inclinados.\n\nRAW Y LUT\nAbre fotos RAW compatibles e imágenes de 48 MP desde Fotos o Archivos. Importa tus propios LUT .cube con Pro. La compatibilidad de archivos y cámaras varía.\n\nBASIC Y AKI STUDIO PRO\nBasic no requiere ninguna compra: Looks Daily y B&W, ajustes de luz, color y detalle, recorte, marcos, sello de fecha y exportación a JPEG en resolución completa sin marca de agua.\nAki Studio Pro añade los 74 Looks, Curvas, Mezclador de color, Virado dividido, el Mezclador B/N, la corrección de perspectiva y de objetivo, viñeteado, resplandor y grano, los 13 efectos, edición por lotes, importación de LUT y Looks .aki, y exportación a PNG y WebP.\nPuedes probar los Looks y herramientas Pro con tu propia foto antes de comprar. Al guardar, Aki Studio te pide Pro o te deja guardar una copia sin las ediciones Pro.\nPro Mensual es una suscripción. Pro Lifetime es una compra única que no se ofrece en todos los países. El pago se carga a tu cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente a menos que se cancele al menos 24 horas antes del final del periodo actual, y se cobra la renovación en las 24 horas previas al final del periodo. Gestiónala o cancélala en los ajustes de la cuenta después de la compra. Restaurar compras está disponible en la app.\n\nTUS FOTOGRAFÍAS SIGUEN SIENDO TUYAS\nLas fotos y las ediciones se procesan en tu dispositivo. La app solo abre las fotos que eliges, nunca cambia tu original y no recoge datos personales.\n\nCondiciones de uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "de fotos"
+   ],
+   "02": [
+    "74 Looks",
+    "de película"
+   ],
+   "03": [
+    "Desliza",
+    "y edita"
+   ],
+   "04": [
+    "Efectos",
+    "de película"
+   ],
+   "05": [
+    "Mezclador",
+    "de color"
+   ],
+   "06": [
+    "Edición",
+    "por lotes"
+   ],
+   "07": [
+    "Blanco",
+    "y negro"
+   ],
+   "08": [
+    "Curvas",
+    "de tono"
+   ],
+   "09": [
+    "Marcos y",
+    "sello de fecha"
+   ],
+   "10": [
+    "Busca tu",
+    "herramienta"
+   ]
+  },
+  "subs": {
+   "01": "Dale a cada foto color de película.",
+   "02": "Los mismos Looks que te gustan en Aki Cam.",
+   "03": "Desliza sobre la foto. A la derecha, más.",
+   "04": "Halación, fugas de luz, polvo y más.",
+   "05": "Cambia un color y deja el resto igual.",
+   "06": "Edita hasta nueve fotos a la vez.",
+   "07": "Seis Looks monocromos con mucha profundidad.",
+   "08": "Dibuja la curva sobre la propia foto.",
+   "09": "Remata tu foto como una copia en papel.",
+   "10": "Escribe «muy oscura» y da con la solución."
+  }
+ },
+ "fi": {
+  "name": "Aki Studio: Kuvankäsittely",
+  "subtitle": "Filtterit kuviin, vintage",
+  "promo": "Uutta 2.0:ssa: muokkaa vetämällä kuvan päällä. 74 filmi-ilmettä, 13 tehostetta, käyrät, värisekoitin, päiväleima ja enintään yhdeksän kuvan erämuokkaus. Ei mainoksia.",
+  "description": "Aki Studio on kuvaeditori iPhonelle ja iPadille, joka antaa kuvillesi filmin värit. Valitse filmi-ilme, muotoile valoa ja väriä yhdellä säätimellä ja tallenna täydellä tarkkuudella. Ei mainoksia, ei tiliä, ei seurantaa.\n\n74 FILMI-ILMETTÄ\nVintage-, elokuvamaisia, arkisia ja mustavalkoisia filmisuodattimia: アキ, リン, Film, Cinematic, Daily ja B&W sekä kaksikymmentäneljä Look-ilmettä keväälle, kesälle, syksylle ja talvelle. Jokainen Look mukautuu kuvasi valoon ja väreihin. Säädä voimakkuus, nosta suosikit ensimmäisiksi ja näe alkuperäinen pitämällä sormea kuvan päällä.\n\nMUOKKAA YHDELLÄ SÄÄTIMELLÄ\nValitse työkalu ja vedä kuvan päällä: oikealle saat lisää, vasemmalle vähemmän. Valotus, kontrasti, kirkkaat kohdat, varjot, lämpö, värisävy, eloisuus, selkeys, sumun poisto, terävöinti, kohinanvaimennus ja muuta. Etkö tiedä, mitä työkalua tarvitset? Kirjoita, mitä näet, esimerkiksi ”liian tumma”, niin Etsi näyttää, mikä auttaa.\n\nVÄRIMÄÄRITTELY\nPiirrä sävykäyrä suoraan kuvan päälle. Kosketa väriä ja muuta vain sitä Värisekoittimella. Sävytä varjot ja kirkkaat kohdat Jaetulla sävytyksellä tai tee kuvasta mustavalkoinen ja määritä, kuinka vaaleaksi kukin väri muuttuu.\n\n13 FILMI- JA LINSSITEHOSTETTA\nHalation, Mist, Valovuodot, Filmin palo, Pöly ja naarmut, Infrapuna, Kalansilmä, Liikesumennus, Zoom-sumennus, Värireunat, Anamorfiset viirut, Tähtisuodatin ja Sanomalehti. Käytä useita yhtä aikaa. Liikesumennus ja Zoom-sumennus voivat pitää kohteesi terävänä.\n\nERÄMUOKKAUS\nMuokkaa jopa yhdeksää kuvaa yhdessä. Sama muokkaus lisätään jokaiseen kuvaan, ja kukin säilyttää oman rajauksensa, kehyksensä ja päiväyksensä.\n\nKEHYKSET JA PÄIVÄLEIMA\nLisää valkoinen tai musta reunus, instant-kehys tai päiväleima kuvan kulmaan. Rajaa yleisiin kuvasuhteisiin, suorista horisontti ja korjaa kallistuneet rakennukset.\n\nRAW JA LUT\nAvaa tuettuja RAW-valokuvia ja 48 MP:n kuvia Kuvat-apista tai Tiedostoista. Tuo omia .cube-LUT-taulukoita Pron kanssa. Tiedosto- ja kamerayhteensopivuus vaihtelee.\n\nBASIC JA AKI STUDIO PRO\nBasic ei vaadi ostoa: Daily- ja B&W-Look-ilmeet, valon, värin ja yksityiskohtien säädöt, rajaus, kehykset, päiväleima ja täysitarkkuuksinen JPEG-vienti ilman vesileimaa.\nAki Studio Pro lisää kaikki 74 Look-ilmettä, Käyrät, Värisekoittimen, Jaetun sävytyksen, mustavalkosekoittimen, perspektiivin ja linssin korjauksen, vinjetoinnin, hehkun ja rakeisuuden, 13 tehostetta, erämuokkauksen, LUT- ja .aki-Look-tuonnin sekä PNG- ja WebP-viennin.\nVoit kokeilla Pro-Look-ilmeitä ja -työkaluja omalla kuvallasi ennen ostoa. Kun tallennat, Aki Studio pyytää Proa tai antaa sinun tallentaa kopion ilman Pro-muokkauksia.\nPro Kuukausi on tilaus. Pro Lifetime on kertaosto, jota ei tarjota kaikissa maissa. Maksu veloitetaan Apple-tililtäsi oston vahvistuksen yhteydessä. Tilaus uusiutuu automaattisesti, ellei sitä peruuteta vähintään 24 tuntia ennen nykyisen jakson päättymistä, ja tililtäsi veloitetaan uusiminen 24 tunnin sisällä ennen jakson päättymistä. Hallitse tai peruuta sitä tilin asetuksissa oston jälkeen. Palauta ostokset -toiminto on käytettävissä apissa.\n\nKUVASI PYSYVÄT SINUN\nKuvat ja muokkaukset käsitellään laitteellasi. Appi avaa vain valitsemasi kuvat, ei koskaan muuta alkuperäistä eikä kerää henkilötietoja.\n\nKäyttöehdot: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Kuvan-",
+    "käsittely"
+   ],
+   "02": [
+    "74 filmin",
+    "Look-ilmettä"
+   ],
+   "03": [
+    "Vedä ja",
+    "säädä"
+   ],
+   "04": [
+    "Filmi-",
+    "tehosteet"
+   ],
+   "05": [
+    "Väri-",
+    "sekoitin"
+   ],
+   "06": [
+    "Erä-",
+    "muokkaus"
+   ],
+   "07": [
+    "Musta-",
+    "valkoinen"
+   ],
+   "08": [
+    "Sävy-",
+    "käyrät"
+   ],
+   "09": [
+    "Kehykset ja",
+    "päiväleima"
+   ],
+   "10": [
+    "Löydä joka",
+    "työkalu"
+   ]
+  },
+  "subs": {
+   "01": "Anna jokaiselle kuvalle filmin värit.",
+   "02": "Tutut Look-ilmeet Aki Cam -sovelluksesta.",
+   "03": "Vedä kuvan päällä. Oikealle saat lisää.",
+   "04": "Halation, valovuodot, pöly ja paljon muuta.",
+   "05": "Muuta yhtä väriä, muut pysyvät ennallaan.",
+   "06": "Muokkaa jopa yhdeksää kuvaa kerralla.",
+   "07": "Kuusi syvää mustavalkoista Look-ilmettä.",
+   "08": "Piirrä käyrä suoraan kuvan päälle.",
+   "09": "Viimeistele kuva kuin paperivedos.",
+   "10": "Kirjoita ”liian tumma” ja löydä korjaus."
+  }
+ },
+ "fr": {
+  "name": "Aki Studio: Retouche photo",
+  "subtitle": "Filtres vintage et argentiques",
+  "promo": "Nouveauté 2.0 : glissez sur la photo pour la retoucher. 74 Looks argentiques, 13 effets, courbes, mixeur de couleurs, date incrustée, lots de 9 photos. Sans pub.",
+  "description": "Aki Studio est un éditeur photo pour iPhone et iPad qui donne à vos photos les couleurs de l'argentique. Choisissez un Look argentique, sculptez lumière et couleurs avec une seule molette et enregistrez en pleine résolution. Sans pub, sans compte, sans suivi.\n\n74 LOOKS ARGENTIQUES\nDes filtres argentiques vintage, cinéma, quotidiens et noir et blanc : アキ, リン, Film, Cinematic, Daily et B&W, plus vingt-quatre Looks pour le printemps, l'été, l'automne et l'hiver. Chaque Look s'ajuste à la lumière et aux couleurs de votre photo. Réglez son intensité, placez vos favoris en premier et maintenez la photo pour voir l'original.\n\nRETOUCHEZ AVEC UNE SEULE MOLETTE\nChoisissez un outil et glissez sur votre photo : à droite, c'est plus ; à gauche, c'est moins. Exposition, contraste, hautes lumières, ombres, chaleur, teinte, vibrance, clarté, anti-voile, netteté, réduction du bruit et plus encore. Vous ne savez pas quel outil choisir ? Écrivez ce que vous voyez, par exemple « trop sombre », et Chercher vous montre ce qui peut aider.\n\nÉTALONNAGE DES COULEURS\nDessinez la courbe de tonalité directement sur votre photo. Touchez une couleur et ne modifiez qu'elle avec le Mixeur de couleurs. Teintez les ombres et les hautes lumières avec Virage partiel, ou passez une photo en noir et blanc et réglez la clarté de chaque couleur.\n\n13 EFFETS DE PELLICULE ET D'OBJECTIF\nHalation, Brume, Fuites de lumière, Brûlure film, Poussière et rayures, Infrarouge, Fisheye, Flou de mouvement, Flou de zoom, Franges colorées, Traînées anamorphiques, Filtre étoile et Papier journal. Utilisez-en plusieurs à la fois. Les flous de mouvement et de zoom peuvent garder votre sujet net.\n\nRETOUCHE PAR LOT\nRetouchez jusqu'à neuf photos ensemble. La même retouche s'applique à chaque photo, et chacune garde son recadrage, son cadre et sa date.\n\nCADRES ET DATE INCRUSTÉE\nAjoutez une bordure blanche ou noire, un cadre instantané ou une date incrustée dans un coin de votre photo. Recadrez aux formats courants, redressez l'horizon et corrigez les bâtiments qui penchent.\n\nRAW ET LUT\nOuvrez les photos RAW prises en charge et les images de 48 Mpx depuis Photos ou Fichiers. Importez vos propres LUT .cube avec Pro. La compatibilité des fichiers et des appareils photo varie.\n\nBASIQUE ET AKI STUDIO PRO\nBasique ne nécessite aucun achat : les Looks Daily et B&W, les réglages de lumière, de couleur et de détail, le recadrage, les cadres, la date incrustée et l'export JPEG pleine résolution sans filigrane.\nAki Studio Pro ajoute les 74 Looks, Courbes, Mixeur de couleurs, Virage partiel, le Mixeur N&B, la correction de perspective et d'objectif, le vignettage, la lueur et le grain, les 13 effets, la retouche par lot, l'import de LUT et de Looks .aki, et l'export PNG et WebP.\nEssayez les Looks et outils Pro sur votre propre photo avant d'acheter. Au moment d'enregistrer, Aki Studio propose Pro ou vous laisse enregistrer une copie sans les retouches Pro.\nPro Mensuel est un abonnement. Pro à vie est un achat unique, non proposé dans tous les pays. Le paiement est débité de votre compte Apple à la confirmation de l'achat. Un abonnement se renouvelle automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours ; le renouvellement est débité dans les 24 heures précédant la fin de la période. Gérez ou annulez-le dans les réglages du compte après l'achat. Restaurer les achats est disponible dans l'app.\n\nVOS PHOTOGRAPHIES VOUS APPARTIENNENT\nLes photos et les retouches sont traitées sur votre appareil. L'app n'ouvre que les photos que vous choisissez, ne modifie jamais votre original et ne collecte aucune donnée personnelle.\n\nConditions d'utilisation : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité : https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Éditeur",
+    "photo"
+   ],
+   "02": [
+    "74 Looks",
+    "argentiques"
+   ],
+   "03": [
+    "Glissez,",
+    "retouchez"
+   ],
+   "04": [
+    "Effets",
+    "argentiques"
+   ],
+   "05": [
+    "Mixeur de",
+    "couleurs"
+   ],
+   "06": [
+    "Retouche",
+    "par lot"
+   ],
+   "07": [
+    "Noir et",
+    "blanc"
+   ],
+   "08": [
+    "Courbes de",
+    "tonalité"
+   ],
+   "09": [
+    "Cadres et",
+    "date incrustée"
+   ],
+   "10": [
+    "Trouvez",
+    "chaque outil"
+   ]
+  },
+  "subs": {
+   "01": "Des couleurs argentiques pour chaque photo.",
+   "02": "Les mêmes Looks que vous aimez dans Aki Cam.",
+   "03": "Glissez sur la photo. À droite, c’est plus.",
+   "04": "Halation, fuites de lumière, poussière, etc.",
+   "05": "Changez une couleur sans toucher aux autres.",
+   "06": "Retouchez jusqu’à neuf photos à la fois.",
+   "07": "Six Looks monochromes d’une vraie profondeur.",
+   "08": "Dessinez la courbe directement sur la photo.",
+   "09": "La touche finale, comme sur un tirage.",
+   "10": "Tapez « trop sombre » et trouvez la solution."
+  }
+ },
+ "hi": {
+  "name": "Aki Studio: फ़ोटो एडिटर",
+  "subtitle": "विंटेज फ़िल्टर, फ़ोटो एडिटिंग",
+  "promo": "2.0 में नया: फ़ोटो पर खींचकर एडिट करें। 74 फ़िल्म लुक, 13 इफ़ेक्ट, कर्व्स, कलर मिक्सर, डेट स्टैंप और नौ तक फ़ोटो की बैच एडिटिंग। कोई विज्ञापन नहीं।",
+  "description": "Aki Studio iPhone और iPad के लिए एक फ़ोटो एडिटर है, जो आपकी फ़ोटो को फ़िल्म के रंग देता है। कोई फ़िल्म लुक चुनें, एक डायल से रोशनी और रंग को आकार दें, और पूरे रेज़ोल्यूशन में सेव करें। कोई विज्ञापन नहीं, कोई अकाउंट नहीं, कोई ट्रैकिंग नहीं।\n\n74 फ़िल्म लुक\nविंटेज, सिनेमाई, रोज़मर्रा और ब्लैक-एंड-व्हाइट फ़िल्म फ़िल्टर: アキ, リン, Film, Cinematic, Daily और B&W, साथ में बसंत, गर्मी, पतझड़ और सर्दी के लिए चौबीस लुक। हर लुक आपकी फ़ोटो की रोशनी और रंग के हिसाब से ख़ुद एडजस्ट होता है। उसकी स्ट्रेंथ सेट करें, पसंदीदा लुक सबसे आगे रखें, और ओरिजिनल देखने के लिए फ़ोटो को दबाकर रखें।\n\nएक डायल से एडिट करें\nकोई टूल चुनें और अपनी फ़ोटो पर खींचें: दाएँ यानी ज़्यादा, बाएँ यानी कम। एक्सपोज़र, कंट्रास्ट, हाइलाइट, शैडो, वार्मथ, टिंट, वाइब्रेंस, क्लैरिटी, डीहेज़, शार्पनिंग, नॉइज़ रिडक्शन और बहुत कुछ। पता नहीं कौन-सा टूल चाहिए? जो दिख रहा है वह लिखें, जैसे “बहुत अँधेरी”, और “खोजें” काम के टूल दिखाता है।\n\nकलर ग्रेडिंग\nटोन कर्व सीधे अपनी फ़ोटो पर बनाएँ। कलर मिक्सर से किसी रंग को छुएँ और सिर्फ़ वही रंग बदलें। स्प्लिट टोनिंग से शैडो और हाइलाइट को रंग दें, या फ़ोटो को ब्लैक एंड व्हाइट करें और तय करें कि हर रंग कितना हल्का दिखे।\n\n13 फ़िल्म और लेंस इफ़ेक्ट\nहैलेशन, मिस्ट, लाइट लीक, फ़िल्म बर्न, धूल और खरोंच, इन्फ़्रारेड, फ़िशआई, मोशन ब्लर, ज़ूम ब्लर, कलर फ़्रिंजिंग, एनामॉर्फ़िक स्ट्रीक, स्टार फ़िल्टर और न्यूज़प्रिंट। कई एक साथ इस्तेमाल करें। मोशन ब्लर और ज़ूम ब्लर में आपका सब्जेक्ट शार्प रह सकता है।\n\nबैच एडिटिंग\nएक साथ नौ तक फ़ोटो एडिट करें। वही एडिट हर फ़ोटो पर लगता है, जबकि हर फ़ोटो का अपना क्रॉप, फ़्रेम और तारीख़ बनी रहती है।\n\nफ़्रेम और डेट स्टैंप\nसफ़ेद या काला बॉर्डर, इंस्टैंट फ़्रेम, या फ़ोटो के कोने में डेट स्टैंप जोड़ें। आम आकारों में क्रॉप करें, क्षितिज को सीधा करें और झुकी हुई इमारतों को ठीक करें।\n\nRAW और LUT\nफ़ोटो या फ़ाइलें से समर्थित RAW फ़ोटो और 48 MP इमेज खोलें। Pro के साथ अपने .cube LUT इंपोर्ट करें। फ़ाइल और कैमरा संगतता अलग-अलग हो सकती है।\n\nBASIC और AKI STUDIO PRO\nBasic के लिए कोई खरीदारी ज़रूरी नहीं। इसमें Daily और B&W लुक, रोशनी, रंग और डिटेल के एडजस्टमेंट, क्रॉप, फ़्रेम, डेट स्टैंप, और बिना वॉटरमार्क के पूरे रेज़ोल्यूशन का JPEG एक्सपोर्ट शामिल है।\nAki Studio Pro में जुड़ता है: सभी 74 लुक, कर्व्स, कलर मिक्सर, स्प्लिट टोनिंग, B&W मिक्सर, पर्सपेक्टिव और लेंस करेक्शन, विग्नेट, हाइलाइट ग्लो और ग्रेन, 13 इफ़ेक्ट, बैच एडिटिंग, LUT और .aki लुक इंपोर्ट, और PNG व WebP एक्सपोर्ट।\nखरीदने से पहले आप अपनी फ़ोटो पर Pro लुक और टूल आज़मा सकते हैं। सेव करते समय Aki Studio Pro माँगता है, या आपको Pro एडिट के बिना कॉपी सेव करने देता है।\nPro Monthly एक सदस्यता है। Pro Lifetime एक बार की खरीदारी है जो हर देश में उपलब्ध नहीं है। भुगतान खरीदारी की पुष्टि पर, आपके Apple Account से लिया जाता है। सदस्यता अपने आप रिन्यू होती है, जब तक कि मौजूदा अवधि खत्म होने से कम से कम 24 घंटे पहले रद्द न की जाए, और रिन्यूअल का शुल्क अवधि खत्म होने से पहले के 24 घंटों के भीतर आपके अकाउंट से लिया जाता है। खरीदारी के बाद Account Settings में इसे प्रबंधित करें या रद्द करें। खरीदारी रिस्टोर करें ऐप में उपलब्ध है।\n\nआपकी फ़ोटो आपकी ही रहती हैं\nफ़ोटो और एडिट आपके डिवाइस पर ही प्रोसेस होते हैं। ऐप सिर्फ़ वही फ़ोटो खोलता है जो आप चुनते हैं, आपका ओरिजिनल कभी नहीं बदलता, और निजी डेटा इकट्ठा नहीं करता।\n\nउपयोग की शर्तें: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "फ़ोटो",
+    "एडिटर"
+   ],
+   "02": [
+    "74 फ़िल्म",
+    "लुक"
+   ],
+   "03": [
+    "खींचें और",
+    "एडिट करें"
+   ],
+   "04": [
+    "फ़िल्म",
+    "इफ़ेक्ट"
+   ],
+   "05": [
+    "कलर",
+    "मिक्सर"
+   ],
+   "06": [
+    "बैच",
+    "एडिटिंग"
+   ],
+   "07": [
+    "ब्लैक एंड",
+    "व्हाइट"
+   ],
+   "08": [
+    "टोन",
+    "कर्व्स"
+   ],
+   "09": [
+    "फ़्रेम और",
+    "डेट स्टैंप"
+   ],
+   "10": [
+    "हर टूल",
+    "खोजें"
+   ]
+  },
+  "subs": {
+   "01": "हर फ़ोटो को फ़िल्म के रंग दें।",
+   "02": "वही लुक जो आपको Aki Cam में पसंद हैं।",
+   "03": "फ़ोटो पर उँगली खिसकाएँ। दाएँ यानी ज़्यादा।",
+   "04": "हैलेशन, लाइट लीक, धूल और बहुत कुछ जोड़ें।",
+   "05": "एक रंग बदलें, बाकी वैसे ही रहें।",
+   "06": "एक साथ नौ तक फ़ोटो एडिट करें।",
+   "07": "गहराई वाले छह मोनोक्रोम लुक।",
+   "08": "कर्व सीधे अपनी फ़ोटो पर बनाएँ।",
+   "09": "अपनी फ़ोटो को प्रिंट जैसा रूप दें।",
+   "10": "“बहुत अँधेरी” लिखें और सही उपाय पाएँ।"
+  }
+ },
+ "hr": {
+  "name": "Aki Studio: Uređivanje slika",
+  "subtitle": "Vintage filteri za slike",
+  "promo": "Novo u 2.0: uređujte povlačenjem po fotografiji. 74 filmska Looka, 13 efekata, krivulje, miješanje boja, datum i do devet fotografija zajedno. Bez oglasa.",
+  "description": "Aki Studio je uređivač fotografija za iPhone i iPad koji vašim fotografijama daje boje filma. Odaberite filmski Look, oblikujte svjetlo i boju jednim kotačićem i spremite u punoj rezoluciji. Bez oglasa, bez računa, bez praćenja.\n\n74 FILMSKA LOOKA\nVintage, kinematografski, svakodnevni i crno-bijeli filmski filtri: アキ, リン, Film, Cinematic, Daily i B&W te dvadeset i četiri Looka za proljeće, ljeto, jesen i zimu. Svaki se Look sam prilagođava svjetlu i bojama vaše fotografije. Podesite njegovu jačinu, stavite omiljene na početak i zadržite prst na fotografiji da vidite original.\n\nUREĐIVANJE JEDNIM KOTAČIĆEM\nOdaberite alat i povucite po fotografiji: desno je više, lijevo manje. Ekspozicija, Kontrast, Svjetla, Sjene, Toplina, Nijansa, Živost, Jasnoća, Bez magle, Izoštravanje, Smanjenje šuma i još mnogo toga. Niste sigurni koji vam alat treba? Upišite što vidite, na primjer „pretamno”, a Traži će pokazati što pomaže.\n\nKORIGIRANJE BOJA\nNacrtajte tonsku krivulju izravno na fotografiji. Dodirnite boju i alatom Miješanje boja promijenite samo nju. Obojite sjene i svjetla alatom Podij. toniranje ili pretvorite fotografiju u crno-bijelu i odredite koliko će svijetla biti svaka boja.\n\n13 FILMSKIH I OBJEKTIVSKIH EFEKATA\nHalation, Mist, Curenje svjetla, Film burn, Prašina i ogrebotine, Infracrveno, Riblje oko, Zamućenje pokreta, Zamuć. zumom, Obojeni rubovi, Anamorfne pruge, Zvjezdani filtar i Novinski tisak. Koristite ih više odjednom. Zamućenje pokreta i Zamuć. zumom mogu zadržati motiv oštrim.\n\nSKUPNO UREĐIVANJE\nUređujte zajedno do devet fotografija. Ista se izmjena primjenjuje na svaku, a svaka zadržava vlastito obrezivanje, okvir i datum.\n\nOKVIRI I ŽIG S DATUMOM\nDodajte bijeli ili crni rub, okvir poput instant fotografije ili žig s datumom u kut fotografije. Obrežite na uobičajene formate, izravnajte horizont i ispravite nagnute zgrade.\n\nRAW I LUT\nOtvarajte podržane RAW fotografije i slike od 48 MP iz Fotografija ili Datoteka. Uz Pro uvezite vlastite .cube LUT-ove. Kompatibilnost datoteka i kamera varira.\n\nOSNOVNA VERZIJA I AKI STUDIO PRO\nOsnovna verzija ne traži kupnju: Lookovi Daily i B&W, prilagodbe svjetla, boje i detalja, obrezivanje, okviri, žig s datumom i izvoz u JPEG u punoj rezoluciji bez vodenog žiga.\nAki Studio Pro dodaje sva 74 Looka, Krivulje, Miješanje boja, Podij. toniranje, crno-bijeli mikser, korekciju perspektive i objektiva, vinjetu, sjaj i zrno, 13 efekata, skupno uređivanje, uvoz LUT-ova i .aki Lookova te izvoz u PNG i WebP.\nPro Lookove i alate možete isprobati na vlastitoj fotografiji prije kupnje. Pri spremanju Aki Studio traži Pro ili vam omogućuje da spremite kopiju bez Pro izmjena.\nPro Monthly je pretplata. Pro Lifetime je jednokratna kupnja koja se ne nudi u svim zemljama. Plaćanje se naplaćuje s vašeg Apple računa pri potvrdi kupnje. Pretplata se obnavlja automatski osim ako se ne otkaže najmanje 24 sata prije kraja trenutačnog razdoblja, a obnova se naplaćuje unutar 24 sata prije kraja razdoblja. Pretplatom možete nakon kupnje upravljati ili je otkazati u Postavkama računa. Vraćanje kupnji dostupno je u aplikaciji.\n\nVAŠE FOTOGRAFIJE OSTAJU VAŠE\nFotografije i izmjene obrađuju se na vašem uređaju. Aplikacija otvara samo fotografije koje odaberete, nikada ne mijenja vaš original i ne prikuplja osobne podatke.\n\nUvjeti korištenja: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravilnik o privatnosti: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Uređivač",
+    "fotografija"
+   ],
+   "02": [
+    "74 filmska",
+    "Looka"
+   ],
+   "03": [
+    "Povucite i",
+    "uredite"
+   ],
+   "04": [
+    "Filmski",
+    "efekti"
+   ],
+   "05": [
+    "Miješanje",
+    "boja"
+   ],
+   "06": [
+    "Skupno",
+    "uređivanje"
+   ],
+   "07": [
+    "Crno-bijelo"
+   ],
+   "08": [
+    "Krivulje"
+   ],
+   "09": [
+    "Okviri i",
+    "žig datuma"
+   ],
+   "10": [
+    "Pronađite",
+    "alat"
+   ]
+  },
+  "subs": {
+   "01": "Dajte svakoj fotografiji boje filma.",
+   "02": "Isti Lookovi koje volite u Aki Cam.",
+   "03": "Povucite po fotografiji. Udesno je više.",
+   "04": "Halation, curenje svjetla, prašina i još.",
+   "05": "Promijenite jednu boju, ostale ne dirajte.",
+   "06": "Uredite do devet fotografija odjednom.",
+   "07": "Šest crno-bijelih Lookova s pravom dubinom.",
+   "08": "Crtajte krivulju izravno na fotografiji.",
+   "09": "Dovršite fotografiju kao pravi otisak.",
+   "10": "Upišite „pretamno” i nađite rješenje."
+  }
+ },
+ "hu": {
+  "name": "Aki Studio: Fotószerkesztő",
+  "subtitle": "Vintage filterek és presetek",
+  "promo": "Újdonság a 2.0-ban: szerkesztés húzással a fotón. 74 filmes Look, 13 effekt, görbék, színkeverő, dátum és akár kilenc fotó együtt. Nincs hirdetés.",
+  "description": "Az Aki Studio fotószerkesztő iPhone-ra és iPadre, amely a film színeit adja a fotóinak. Válasszon egy filmes Lookot, formálja a fényt és a színt egyetlen tárcsával, és mentsen teljes felbontásban. Nincs hirdetés, nincs fiók, nincs követés.\n\n74 FILMES LOOK\nVintage, mozis, hétköznapi és fekete-fehér filmszűrők: アキ, リン, Film, Cinematic, Daily és B&W, valamint huszonnégy Look tavaszra, nyárra, őszre és télre. Minden Look magától igazodik a fotó fényéhez és színeihez. Állítsa be az erősségét, tegye előre a kedvenceit, és tartsa nyomva a fotót az eredeti megtekintéséhez.\n\nSZERKESZTÉS EGYETLEN TÁRCSÁVAL\nVálasszon egy eszközt, és húzza az ujját a fotón: jobbra több, balra kevesebb. Expozíció, Kontraszt, Csúcsfények, Árnyékok, Melegség, Árnyalat, Élénkség, Tisztaság, Páramentes, Élesítés, Zajcsökkentés és még több. Nem tudja, melyik eszközre van szüksége? Írja be, mit lát, például „túl sötét”, és a Keresés megmutatja, mi segít.\n\nSZÍNKORREKCIÓ\nRajzolja meg a tónusgörbét közvetlenül a fotón. Érintsen meg egy színt, és a Színkeverővel csak azt a színt módosítsa. Színezze az árnyékokat és a csúcsfényeket az Osztott színezéssel, vagy alakítsa a fotót fekete-fehérré, és állítsa be, milyen világos legyen az egyes színekből.\n\n13 FILM- ÉS LENCSEEFFEKT\nHalation, Mist, Fényszivárgás, Filmégés, Por és karcok, Infravörös, Halszem, Mozgáselmosás, Zoomelmosás, Színszegély, Anamorf csíkok, Csillagszűrő és Újságnyomat. Használjon egyszerre többet is. A Mozgáselmosás és a Zoomelmosás a témát élesen tudja tartani.\n\nKÖTEGELT SZERKESZTÉS\nSzerkesszen együtt legfeljebb kilenc fotót. Ugyanaz a szerkesztés kerül minden fotóra, miközben mindegyik megtartja a saját vágását, keretét és dátumát.\n\nKERETEK ÉS DÁTUMBÉLYEG\nAdjon a fotóhoz fehér vagy fekete szegélyt, instant keretet vagy dátumbélyeget a sarkába. Vágja népszerű képarányokra, állítsa egyenesbe a horizontot, és igazítsa ki a dőlő épületeket.\n\nRAW ÉS LUT\nNyisson meg támogatott RAW fotókat és 48 MP-es képeket a Fotókból vagy a Fájlokból. A Pro-val saját .cube LUT-okat importálhat. A fájl- és kamerakompatibilitás eltérő lehet.\n\nBASIC ÉS AKI STUDIO PRO\nA Basichez nem kell vásárolni: Daily és B&W Lookok, fény-, szín- és részletbeállítások, vágás, keretek, dátumbélyeg, valamint teljes felbontású, vízjel nélküli JPEG-exportálás.\nAz Aki Studio Pro hozzáadja mind a 74 Lookot, a Görbéket, a Színkeverőt, az Osztott színezést, a fekete-fehér keverőt, a perspektíva- és lencsekorrekciót, a vignettát, ragyogást és szemcsét, a 13 effektet, a kötegelt szerkesztést, a LUT- és .aki Look-importálást, valamint a PNG- és WebP-exportálást.\nA Pro Lookokat és eszközöket vásárlás előtt kipróbálhatja a saját fotóján. Mentéskor az Aki Studio a Prót kéri, vagy lehetővé teszi, hogy a Pro szerkesztések nélküli másolatot mentsen.\nA Pro Monthly előfizetés. A Pro Lifetime egyszeri vásárlás, amely nem minden országban érhető el. A díjat a vásárlás megerősítésekor terhelik az Apple-fiókjára. Az előfizetés automatikusan megújul, hacsak legalább 24 órával az aktuális időszak vége előtt nem mondja le, és a megújítás díját az időszak vége előtti 24 órán belül terhelik. Az előfizetést vásárlás után a Fiókbeállításokban kezelheti vagy mondhatja le. A Vásárlások visszaállítása az alkalmazásban érhető el.\n\nA FOTÓI AZ ÖNÉI MARADNAK\nA fotók és a szerkesztések az Ön eszközén kerülnek feldolgozásra. Az alkalmazás csak az Ön által kiválasztott fotókat nyitja meg, az eredetit soha nem módosítja, és nem gyűjt személyes adatokat.\n\nHasználati feltételek: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Fotó-",
+    "szerkesztő"
+   ],
+   "02": [
+    "74 filmes",
+    "Look"
+   ],
+   "03": [
+    "Húzd és",
+    "szerkeszd"
+   ],
+   "04": [
+    "Filmes",
+    "effektek"
+   ],
+   "05": [
+    "Szín-",
+    "keverő"
+   ],
+   "06": [
+    "Kötegelt",
+    "szerkesztés"
+   ],
+   "07": [
+    "Fekete-fehér"
+   ],
+   "08": [
+    "Görbék"
+   ],
+   "09": [
+    "Keret és",
+    "dátumbélyegző"
+   ],
+   "10": [
+    "Eszköz-",
+    "kereső"
+   ]
+  },
+  "subs": {
+   "01": "Adj minden fotónak filmes színeket.",
+   "02": "Ugyanazok, amiket az Aki Camben szeretsz.",
+   "03": "Csúsztass a fotón. Jobbra több.",
+   "04": "Halation, fényszivárgás, por és egyebek.",
+   "05": "Módosíts egy színt, a többi marad.",
+   "06": "Szerkessz akár kilenc fotót egyszerre.",
+   "07": "Hat fekete-fehér Look valódi mélységgel.",
+   "08": "Rajzold a görbét közvetlenül a fotóra.",
+   "09": "Fejezd be a fotót, mint egy papírképet.",
+   "10": "Írd be: „túl sötét”, és jön a megoldás."
+  }
+ },
+ "id": {
+  "name": "Aki Studio: Edit Foto",
+  "subtitle": "Filter Film & Vintage, Preset",
+  "promo": "Baru di 2.0: geser di foto untuk mengedit. 74 Look film, 13 efek, kurva, mixer warna, stempel tanggal, dan edit batch hingga sembilan foto. Tanpa iklan.",
+  "description": "Aki Studio adalah editor foto untuk iPhone dan iPad yang memberi foto Anda warna khas film. Pilih Look film, bentuk cahaya dan warna dengan satu dial, lalu simpan dalam resolusi penuh. Tanpa iklan, tanpa akun, tanpa pelacakan.\n\n74 LOOK FILM\nFilter film vintage, sinematik, harian, dan hitam putih: アキ, リン, Film, Cinematic, Daily, dan B&W, plus dua puluh empat Look untuk musim semi, panas, gugur, dan dingin. Setiap Look menyesuaikan diri dengan cahaya dan warna foto Anda. Atur kekuatannya, taruh favorit di urutan depan, dan tahan foto untuk melihat yang asli.\n\nEDIT DENGAN SATU DIAL\nPilih alat lalu geser di foto: ke kanan menambah, ke kiri mengurangi. Eksposur, kontras, highlight, shadow, kehangatan, tint, vibrance, kejernihan, dehaze, penajaman, pengurangan noise, dan lainnya. Tidak yakin alat mana yang diperlukan? Ketik yang Anda lihat, misalnya “terlalu gelap”, dan Cari menampilkan alat yang membantu.\n\nCOLOR GRADING\nGambar kurva nada langsung di foto Anda. Sentuh sebuah warna dan ubah hanya warna itu dengan Mixer Warna. Beri warna pada shadow dan highlight dengan Split Toning, atau jadikan foto hitam putih dan atur seberapa terang setiap warnanya.\n\n13 EFEK FILM DAN LENSA\nHalation, Mist, Kebocoran cahaya, Film burn, Debu & goresan, Inframerah, Fisheye, Blur gerak, Blur zoom, Pinggiran warna, Garis anamorfik, Filter bintang, dan Newsprint. Gunakan beberapa sekaligus. Blur gerak dan Blur zoom dapat menjaga subjek tetap tajam.\n\nEDIT BATCH\nEdit hingga sembilan foto sekaligus. Edit yang sama diterapkan pada setiap foto, sementara masing-masing tetap memiliki pangkasan, bingkai, dan tanggalnya sendiri.\n\nBINGKAI DAN STEMPEL TANGGAL\nTambahkan tepi putih atau hitam, bingkai instan, atau stempel tanggal di sudut foto. Pangkas ke bentuk yang umum, luruskan cakrawala, dan koreksi bangunan yang miring.\n\nRAW DAN LUT\nBuka foto RAW yang didukung dan gambar 48 MP dari Foto atau File. Impor LUT .cube milik Anda dengan Pro. Kompatibilitas file dan kamera bervariasi.\n\nBASIC DAN AKI STUDIO PRO\nBasic tidak memerlukan pembelian. Isinya Look Daily dan B&W, penyesuaian cahaya, warna, dan detail, Pangkas, Bingkai, stempel tanggal, serta ekspor JPEG resolusi penuh tanpa watermark.\nAki Studio Pro menambahkan semua 74 Look, Kurva, Mixer Warna, Split Toning, Mixer B&W, koreksi perspektif dan lensa, vinyet, cahaya highlight dan grain, 13 efek, edit batch, impor LUT dan Look .aki, serta ekspor PNG dan WebP.\nAnda bisa mencoba Look dan alat Pro di foto Anda sendiri sebelum membeli. Saat menyimpan, Aki Studio akan menawarkan Pro, atau membiarkan Anda menyimpan salinan tanpa edit Pro.\nPro Bulanan adalah langganan. Pro Seumur Hidup adalah pembelian sekali bayar yang tidak tersedia di semua negara. Pembayaran dibebankan ke Akun Apple Anda saat pembelian dikonfirmasi. Langganan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum periode berjalan berakhir, dan akun Anda ditagih untuk perpanjangan dalam 24 jam sebelum periode berakhir. Kelola atau batalkan di Pengaturan Akun setelah pembelian. Pulihkan Pembelian tersedia di dalam app.\n\nFOTO ANDA TETAP MILIK ANDA\nFoto dan hasil edit diproses di perangkat Anda. App hanya membuka foto yang Anda pilih, tidak pernah mengubah foto asli, dan tidak mengumpulkan data pribadi.\n\nKetentuan Penggunaan: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nKebijakan Privasi: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "Foto"
+   ],
+   "02": [
+    "74 Look",
+    "Film"
+   ],
+   "03": [
+    "Geser untuk",
+    "Edit"
+   ],
+   "04": [
+    "Efek",
+    "Film"
+   ],
+   "05": [
+    "Mixer",
+    "Warna"
+   ],
+   "06": [
+    "Edit",
+    "Batch"
+   ],
+   "07": [
+    "Hitam",
+    "Putih"
+   ],
+   "08": [
+    "Kurva",
+    "Nada"
+   ],
+   "09": [
+    "Bingkai &",
+    "Stempel Tanggal"
+   ],
+   "10": [
+    "Cari Alat",
+    "Apa Pun"
+   ]
+  },
+  "subs": {
+   "01": "Beri setiap foto warna khas film.",
+   "02": "Look favorit Anda dari Aki Cam.",
+   "03": "Geser di foto. Ke kanan makin kuat.",
+   "04": "Halation, kebocoran cahaya, debu, dan lagi.",
+   "05": "Ubah satu warna, biarkan yang lain.",
+   "06": "Edit hingga sembilan foto sekaligus.",
+   "07": "Enam Look monokrom yang terasa dalam.",
+   "08": "Gambar kurva langsung di foto Anda.",
+   "09": "Sempurnakan foto seperti hasil cetak.",
+   "10": "Ketik “terlalu gelap”, temukan solusinya."
+  }
+ },
+ "it": {
+  "name": "Aki Studio: Modifica foto",
+  "subtitle": "Filtri foto vintage e preset",
+  "promo": "Novità 2.0: trascina sulla foto per modificarla. 74 Look pellicola, 13 effetti, curve, mixer colore, data impressa e fino a nove foto in batch. Niente pubblicità.",
+  "description": "Aki Studio è un editor di foto per iPhone e iPad che dà alle tue foto i colori della pellicola. Scegli un Look pellicola, modella luce e colore con una sola ghiera e salva a piena risoluzione. Niente pubblicità, nessun account, nessun tracciamento.\n\n74 LOOK PELLICOLA\nFiltri pellicola vintage, cinematografici, quotidiani e in bianco e nero: アキ, リン, Film, Cinematic, Daily e B&W, più ventiquattro Look per primavera, estate, autunno e inverno. Ogni Look si adatta alla luce e al colore della tua foto. Regola l'intensità, metti per primi i tuoi preferiti e tieni premuta la foto per vedere l'originale.\n\nMODIFICA CON UNA SOLA GHIERA\nScegli uno strumento e trascina sulla foto: a destra aumenta, a sinistra diminuisce. Esposizione, contrasto, alte luci, ombre, calore, tinta, vividezza, chiarezza, Dehaze, nitidezza, riduzione del rumore e altro. Non sai quale strumento ti serve? Scrivi quello che vedi, per esempio “troppo scura”, e Trova ti mostra cosa può aiutare.\n\nCOLOR GRADING\nDisegna la curva di tono direttamente sulla foto. Tocca un colore e cambia solo quello con il Mixer colore. Colora ombre e alte luci con il Viraggio, oppure porta una foto in bianco e nero e decidi quanto chiaro diventa ogni colore.\n\n13 EFFETTI PELLICOLA E OBIETTIVO\nHalation, Mist, Perdite di luce, Film bruciato, Polvere e graffi, Infrarosso, Fisheye, Effetto mosso, Sfocatura zoom, Frange di colore, Strisce anamorfiche, Filtro stellare e Carta stampa. Usane diversi insieme. Effetto mosso e Sfocatura zoom possono mantenere nitido il soggetto.\n\nMODIFICHE IN BATCH\nModifica fino a nove foto insieme. La stessa modifica va su ogni foto, mentre ognuna conserva il proprio ritaglio, la propria cornice e la propria data.\n\nCORNICI E DATA IMPRESSA\nAggiungi un bordo bianco o nero, una cornice istantanea o la data impressa in un angolo della foto. Ritaglia nei formati più comuni, raddrizza l'orizzonte e correggi gli edifici inclinati.\n\nRAW E LUT\nApri le foto RAW supportate e le immagini da 48 MP da Foto o File. Con Pro importi i tuoi LUT .cube. La compatibilità di file e fotocamere varia.\n\nBASIC E AKI STUDIO PRO\nBasic non richiede alcun acquisto: Look Daily e B&W, regolazioni di luce, colore e dettaglio, ritaglio, cornici, data impressa ed esportazione JPEG a piena risoluzione senza filigrana.\nAki Studio Pro aggiunge tutti i 74 Look, Curve, Mixer colore, Viraggio, il Mixer B/N, la correzione di prospettiva e obiettivo, vignettatura, bagliore e grana, i 13 effetti, le modifiche in batch, l'importazione di LUT e Look .aki e l'esportazione PNG e WebP.\nPuoi provare i Look e gli strumenti Pro sulla tua foto prima di acquistare. Quando salvi, Aki Studio ti chiede Pro oppure ti permette di salvare una copia senza le modifiche Pro.\nPro Mensile è un abbonamento. Pro a vita è un acquisto singolo non offerto in tutti i paesi. Il pagamento viene addebitato al tuo Account Apple alla conferma dell'acquisto. L'abbonamento si rinnova automaticamente, a meno che non venga annullato almeno 24 ore prima della fine del periodo in corso, e il rinnovo viene addebitato sul tuo account nelle 24 ore precedenti la fine del periodo. Gestiscilo o annullalo nelle Impostazioni dell'Account dopo l'acquisto. In app è disponibile Ripristina acquisti.\n\nLE TUE FOTOGRAFIE RESTANO TUE\nFoto e modifiche vengono elaborate sul tuo dispositivo. L'app apre solo le foto che scegli, non modifica mai l'originale e non raccoglie dati personali.\n\nCondizioni d'uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "di foto"
+   ],
+   "02": [
+    "74 Look",
+    "pellicola"
+   ],
+   "03": [
+    "Trascina e",
+    "modifica"
+   ],
+   "04": [
+    "Effetti",
+    "pellicola"
+   ],
+   "05": [
+    "Mixer",
+    "colore"
+   ],
+   "06": [
+    "Modifiche",
+    "in batch"
+   ],
+   "07": [
+    "Bianco",
+    "e nero"
+   ],
+   "08": [
+    "Curve",
+    "di tono"
+   ],
+   "09": [
+    "Cornici e",
+    "data impressa"
+   ],
+   "10": [
+    "Trova ogni",
+    "strumento"
+   ]
+  },
+  "subs": {
+   "01": "Dai a ogni foto i colori della pellicola.",
+   "02": "Gli stessi Look che ami in Aki Cam.",
+   "03": "Scorri sulla foto. A destra aumenta.",
+   "04": "Halation, perdite di luce, polvere e altro.",
+   "05": "Cambia un colore e lascia stare gli altri.",
+   "06": "Modifica fino a nove foto insieme.",
+   "07": "Sei Look monocromatici di vera profondità.",
+   "08": "Disegna la curva direttamente sulla foto.",
+   "09": "Completa la foto come una vera stampa.",
+   "10": "Scrivi “troppo scura” e trovi il rimedio."
+  }
+ },
+ "ja": {
+  "name": "Aki Studio: 写真編集アプリ",
+  "subtitle": "フィルム風加工・色調補正・RAW現像",
+  "promo": "2.0の新機能: 写真をドラッグして編集。74種類のフィルムルック、13種類のエフェクト、トーンカーブ、カラーミキサー、日付スタンプ、最大9枚のバッチ編集。広告はありません。",
+  "description": "Aki Studioは、写真をフィルムの色に仕上げる、iPhoneとiPadのための写真編集アプリです。フィルムルックを選び、ひとつのダイヤルで光と色を整え、フル解像度で保存できます。広告なし、アカウント不要、トラッキングもありません。\n\n■ 74種類のフィルムルック\nヴィンテージ、シネマティック、日常使い、白黒のフィルム風フィルター。アキ、リン、Film、Cinematic、Daily、B&Wに加え、春・夏・秋・冬の24種類のルックがそろっています。どのルックも、写真の光と色に合わせて自動で調整されます。強さを調整したり、お気に入りを先頭に並べたり、写真を長押ししてオリジナルを確認したりできます。\n\n■ ひとつのダイヤルで編集\nツールを選んで、写真の上をドラッグ。右で強く、左で弱くなります。露出、コントラスト、ハイライト、シャドウ、色温度、ティント、自然な彩度、明瞭度、かすみの除去、シャープ、ノイズ軽減などを調整できます。どのツールを使えばいいか迷ったら、「暗すぎる」のように見たままを入力すると、「検索」が役立つツールを表示します。\n\n■ カラーグレーディング\n写真の上に直接トーンカーブを描けます。カラーミキサーでは、色に触れてその色だけを変えられます。スプリットトーンでシャドウとハイライトに色を付けたり、写真を白黒にして各色の明るさを決めたりできます。\n\n■ 13種類のフィルム／レンズエフェクト\nハレーション、ミスト、光漏れ、フィルムバーン、ダスト&スクラッチ、赤外線、魚眼、モーションブラー、ズームブラー、カラーフリンジ、アナモルフィックストリーク、クロスフィルター、新聞印刷。複数を重ねて使えます。モーションブラーとズームブラーは、被写体をくっきりと保つこともできます。\n\n■ バッチ編集\n最大9枚の写真をまとめて編集できます。同じ編集がすべての写真に適用され、トリミング、フレーム、日付は写真ごとに保たれます。\n\n■ フレームと日付スタンプ\nホワイトやブラックの縁、インスタントフレーム、写真の隅の日付スタンプを追加できます。よく使う比率へのトリミング、水平の調整、傾いた建物の補正もできます。\n\n■ RAWとLUT\n「写真」や「ファイル」から、対応しているRAW写真や4,800万画素の画像を開けます。Proでは、お手持ちの.cube LUTを読み込めます。ファイルやカメラの対応状況は、機種によって異なります。\n\n■ BASICとAKI STUDIO PRO\nBasicは購入不要です。DailyとB&Wのルック、光・色・ディテールの調整、トリミング、フレーム、日付スタンプに加え、透かしなしのフル解像度JPEG書き出しが含まれます。\nAki Studio Proでは、全74種類のルック、トーンカーブ、カラーミキサー、スプリットトーン、モノクロミキサー、遠近とレンズの補正、ビネット、ハイライトのグロー、粒子、13種類のエフェクト、バッチ編集、LUTと.aki Lookの読み込み、PNGとWebPの書き出しが加わります。\n購入前に、ご自身の写真でProのルックやツールをお試しいただけます。保存の際にはProの案内が表示されます。Proの編集を除いたコピーを保存することもできます。\nPro月額はサブスクリプションです。Pro買い切りは1回限りの購入で、国や地域によってはご利用いただけません。お支払いは、購入の確定時にApple Accountに請求されます。サブスクリプションは、現在の期間が終了する24時間前までに解約しない限り、自動的に更新されます。更新料金は、期間終了前の24時間以内に請求されます。購入後は、アカウント設定で管理または解約できます。購入の復元はアプリ内で行えます。\n\n■ あなたの写真は、あなたのもの\n写真と編集内容は、お使いのデバイス上で処理されます。アプリが開くのはあなたが選んだ写真だけで、オリジナルを変更することはなく、個人データも収集しません。\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "写真",
+    "編集"
+   ],
+   "02": [
+    "74種類の",
+    "フィルムルック"
+   ],
+   "03": [
+    "なぞって",
+    "編集"
+   ],
+   "04": [
+    "フィルム",
+    "エフェクト"
+   ],
+   "05": [
+    "カラー",
+    "ミキサー"
+   ],
+   "06": [
+    "バッチ",
+    "編集"
+   ],
+   "07": [
+    "モノクロ"
+   ],
+   "08": [
+    "トーンカーブ"
+   ],
+   "09": [
+    "フレームと",
+    "日付スタンプ"
+   ],
+   "10": [
+    "ツール",
+    "検索"
+   ]
+  },
+  "subs": {
+   "01": "どの写真も、フィルムの色に。",
+   "02": "Aki Camで人気のルックをそのまま。",
+   "03": "写真の上をスライド。右で強く。",
+   "04": "ハレーション、光漏れ、ダストなど。",
+   "05": "一色だけ変えて、他はそのまま。",
+   "06": "最大9枚をまとめて編集。",
+   "07": "奥行きのある6つのモノクロルック。",
+   "08": "写真の上に直接カーブを描く。",
+   "09": "仕上げは、プリントのように。",
+   "10": "「暗すぎる」と入力すれば解決。"
+  }
+ },
+ "ko": {
+  "name": "Aki Studio: 사진 편집",
+  "subtitle": "빈티지 필름 필터, 색감 보정, 프리셋",
+  "promo": "2.0 새 기능: 사진 위를 드래그해 편집하세요. 필름 룩 74개, 효과 13개, 커브, 컬러 믹서, 날짜 스탬프, 최대 9장 일괄 편집. 광고 없음.",
+  "description": "Aki Studio는 사진에 필름의 색감을 더해 주는 iPhone 및 iPad용 사진 편집기입니다. 필름 룩을 고르고, 다이얼 하나로 빛과 색을 다듬고, 최대 해상도로 저장하세요. 광고도, 계정도, 추적도 없습니다.\n\n74가지 필름 룩\n빈티지, 시네마틱, 일상, 흑백 필름 필터: アキ, リン, Film, Cinematic, Daily, B&W와 함께 봄, 여름, 가을, 겨울을 위한 룩 24개가 있습니다. 각 룩은 사진의 빛과 색에 맞게 스스로 조절됩니다. 강도를 설정하고, 즐겨 쓰는 룩을 맨 앞에 두고, 사진을 길게 눌러 원본을 확인하세요.\n\n다이얼 하나로 편집\n도구를 고르고 사진 위를 드래그하세요. 오른쪽은 더 강하게, 왼쪽은 더 약하게 적용됩니다. 노출, 대비, 하이라이트, 섀도, 색온도, 틴트, 생동감, 명료도, 안개 제거, 샤프닝, 노이즈 감소 등을 조절할 수 있습니다. 어떤 도구가 필요한지 모르겠다면 ‘너무 어두워’처럼 보이는 대로 입력하세요. ‘찾기’가 도움이 되는 도구를 보여 줍니다.\n\n색보정\n사진 위에 바로 커브를 그리세요. 컬러 믹서로 색을 터치해 그 색만 바꿀 수 있습니다. 스플릿 토닝으로 섀도와 하이라이트에 색을 입히거나, 사진을 흑백으로 바꾸고 각 색의 밝기를 정할 수도 있습니다.\n\n13가지 필름 및 렌즈 효과\n할레이션, 미스트, 빛샘, 필름 번, 먼지와 스크래치, 적외선, 어안, 모션 블러, 줌 블러, 컬러 프린지, 애너모픽 스트릭, 크로스 필터, 신문 인쇄. 여러 개를 함께 사용할 수 있습니다. 모션 블러와 줌 블러는 피사체를 선명하게 유지할 수 있습니다.\n\n일괄 편집\n최대 9장의 사진을 함께 편집하세요. 같은 편집이 모든 사진에 적용되고, 자르기, 프레임, 날짜는 사진마다 그대로 유지됩니다.\n\n프레임과 날짜 스탬프\n흰색 또는 블랙 테두리, 인스턴트 프레임, 사진 모서리의 날짜 스탬프를 추가하세요. 자주 쓰는 비율로 자르고, 수평을 맞추고, 기울어진 건물을 바로잡을 수 있습니다.\n\nRAW와 LUT\n사진 앱이나 파일 앱에서 지원되는 RAW 사진과 48MP 이미지를 열 수 있습니다. Pro에서는 나만의 .cube LUT를 가져올 수 있습니다. 파일 및 카메라 호환성은 기종에 따라 다릅니다.\n\nBASIC과 AKI STUDIO PRO\nBasic은 구입이 필요 없습니다. Daily와 B&W 룩, 빛·색·디테일 조정, 자르기, 프레임, 날짜 스탬프, 워터마크 없는 최대 해상도 JPEG 내보내기가 포함됩니다.\nAki Studio Pro에서는 룩 74개 전체, 커브, 컬러 믹서, 스플릿 토닝, 흑백 믹서, 원근 및 렌즈 보정, 비네트, 하이라이트 글로우, 그레인, 13가지 효과, 일괄 편집, LUT 및 .aki 룩 가져오기, PNG와 WebP 내보내기가 추가됩니다.\n구입하기 전에 내 사진으로 Pro 룩과 도구를 체험해 볼 수 있습니다. 저장할 때 Aki Studio가 Pro를 안내하며, Pro 편집을 제외한 사본을 저장할 수도 있습니다.\nPro 월간은 구독입니다. Pro 평생 이용권은 일회성 구입이며 일부 국가에서는 제공되지 않습니다. 결제 금액은 구입 확정 시 사용자의 Apple 계정으로 청구됩니다. 구독은 현재 기간이 끝나기 최소 24시간 전에 해지하지 않으면 자동으로 갱신되며, 갱신 요금은 기간이 끝나기 전 24시간 이내에 청구됩니다. 구입 후 계정 설정에서 관리하거나 해지할 수 있습니다. 앱에서 구입 복원을 이용할 수 있습니다.\n\n내 사진은 언제나 내 것\n사진과 편집 내용은 기기에서 처리됩니다. 앱은 사용자가 선택한 사진만 열고, 원본을 절대 변경하지 않으며, 개인정보를 수집하지 않습니다.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "사진",
+    "편집기"
+   ],
+   "02": [
+    "74가지",
+    "필름 룩"
+   ],
+   "03": [
+    "밀어서",
+    "편집"
+   ],
+   "04": [
+    "필름",
+    "효과"
+   ],
+   "05": [
+    "컬러",
+    "믹서"
+   ],
+   "06": [
+    "일괄",
+    "편집"
+   ],
+   "07": [
+    "흑백"
+   ],
+   "08": [
+    "톤 커브"
+   ],
+   "09": [
+    "프레임과",
+    "날짜 스탬프"
+   ],
+   "10": [
+    "도구",
+    "찾기"
+   ]
+  },
+  "subs": {
+   "01": "모든 사진에 필름의 색감을.",
+   "02": "Aki Cam에서 사랑받은 그 룩.",
+   "03": "사진 위를 미세요. 오른쪽은 더 강하게.",
+   "04": "할레이션, 빛샘, 먼지 등을 더하세요.",
+   "05": "한 색만 바꾸고 나머지는 그대로.",
+   "06": "사진 최대 9장을 한 번에 편집해요.",
+   "07": "깊이 있는 6가지 흑백 룩.",
+   "08": "사진 위에 바로 커브를 그리세요.",
+   "09": "인화한 사진처럼 마무리하세요.",
+   "10": "‘너무 어두워’를 입력해 해결하세요."
+  }
+ },
+ "ms": {
+  "name": "Aki Studio: Edit Gambar",
+  "subtitle": "Filter gambar vintage, preset",
+  "promo": "Baharu dalam 2.0: seret pada foto untuk menyunting. 74 Look filem, 13 kesan, lengkung, pencampur warna, cop tarikh dan suntingan hingga sembilan foto. Tiada iklan.",
+  "description": "Aki Studio ialah editor foto untuk iPhone dan iPad yang memberikan foto anda warna filem. Pilih Look filem, bentuk cahaya dan warna dengan satu dail, dan simpan dalam resolusi penuh. Tiada iklan, tiada akaun, tiada penjejakan.\n\n74 LOOK FILEM\nPenapis filem vintaj, sinematik, harian dan hitam putih: アキ, リン, Film, Cinematic, Daily dan B&W, serta dua puluh empat Look untuk musim bunga, panas, luruh dan sejuk. Setiap Look melaraskan dirinya mengikut cahaya dan warna foto anda. Tetapkan kekuatannya, letakkan kegemaran anda di hadapan, dan tahan foto untuk melihat yang asal.\n\nSUNTING DENGAN SATU DAIL\nPilih alat dan seret pada foto anda: ke kanan menambah, ke kiri mengurangkan. Pendedahan, kontras, serlahan, bayang, kehangatan, tint, vibrance, kejelasan, dehaze, penajaman, pengurangan hingar dan banyak lagi. Tidak pasti alat mana yang diperlukan? Taip apa yang anda lihat, seperti “terlalu gelap”, dan Cari menunjukkan alat yang membantu.\n\nGRED WARNA\nLukis lengkung ton terus pada foto anda. Sentuh satu warna dan ubah hanya warna itu dengan Pencampur Warna. Beri warna pada bayang dan serlahan dengan Split Toning, atau jadikan foto hitam putih dan tetapkan kecerahan setiap warna.\n\n13 KESAN FILEM DAN KANTA\nHalation, Mist, Light leaks, Film burn, Habuk & calar, Infrared, Fisheye, Motion blur, Zoom blur, Pinggir warna, Palang anamorfik, Star filter dan Newsprint. Gunakan beberapa serentak. Motion blur dan Zoom blur boleh mengekalkan subjek anda tajam.\n\nSUNTINGAN KELOMPOK\nSunting hingga sembilan foto serentak. Suntingan yang sama digunakan pada setiap foto, manakala setiap satu mengekalkan pangkasan, bingkai dan tarikhnya sendiri.\n\nBINGKAI DAN COP TARIKH\nTambah sempadan putih atau hitam, bingkai segera, atau cop tarikh di penjuru foto anda. Pangkas kepada bentuk lazim, luruskan ufuk dan betulkan bangunan yang condong.\n\nRAW DAN LUT\nBuka foto RAW yang disokong dan imej 48 MP daripada Foto atau Fail. Import LUT .cube anda sendiri dengan Pro. Keserasian fail dan kamera berbeza-beza.\n\nBASIC DAN AKI STUDIO PRO\nBasic tidak memerlukan pembelian. Ia merangkumi Look Daily dan B&W, pelarasan cahaya, warna dan perincian, Pangkas, Bingkai, cop tarikh, serta eksport JPEG resolusi penuh tanpa tera air.\nAki Studio Pro menambah semua 74 Look, Lengkung, Pencampur Warna, Split Toning, Mixer B&W, pembetulan perspektif dan kanta, vinyet, cahaya serlahan dan butiran, 13 kesan, suntingan kelompok, import LUT dan Look .aki, serta eksport PNG dan WebP.\nAnda boleh mencuba Look dan alat Pro pada foto anda sendiri sebelum membeli. Apabila anda menyimpan, Aki Studio meminta Pro, atau membenarkan anda menyimpan salinan tanpa suntingan Pro.\nPro Bulanan ialah langganan. Pro Seumur Hidup ialah pembelian sekali sahaja yang tidak ditawarkan di setiap negara. Bayaran dicaj pada Akaun Apple anda semasa pembelian disahkan. Langganan diperbaharui secara automatik melainkan dibatalkan sekurang-kurangnya 24 jam sebelum tempoh semasa berakhir, dan akaun anda dicaj untuk pembaharuan dalam masa 24 jam sebelum tempoh berakhir. Urus atau batalkan dalam Tetapan Akaun selepas pembelian. Pulihkan Pembelian tersedia dalam app.\n\nFOTO ANDA KEKAL MILIK ANDA\nFoto dan suntingan diproses pada peranti anda. App hanya membuka foto yang anda pilih, tidak sekali-kali mengubah foto asal anda, dan tidak mengumpul data peribadi.\n\nTerma Penggunaan: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDasar Privasi: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "Foto"
+   ],
+   "02": [
+    "74 Look",
+    "Film"
+   ],
+   "03": [
+    "Seret untuk",
+    "Sunting"
+   ],
+   "04": [
+    "Kesan",
+    "Filem"
+   ],
+   "05": [
+    "Pencampur",
+    "Warna"
+   ],
+   "06": [
+    "Suntingan",
+    "Kelompok"
+   ],
+   "07": [
+    "Hitam",
+    "Putih"
+   ],
+   "08": [
+    "Lengkung",
+    "Ton"
+   ],
+   "09": [
+    "Bingkai &",
+    "Cop Tarikh"
+   ],
+   "10": [
+    "Cari",
+    "Alat"
+   ]
+  },
+  "subs": {
+   "01": "Beri setiap foto warna filem.",
+   "02": "Look kegemaran anda daripada Aki Cam.",
+   "03": "Leret pada foto. Ke kanan lebih kuat.",
+   "04": "Halation, light leaks, habuk dan lagi.",
+   "05": "Ubah satu warna, yang lain kekal.",
+   "06": "Sunting hingga sembilan foto serentak.",
+   "07": "Enam Look monokrom yang penuh kedalaman.",
+   "08": "Lukis lengkung terus pada foto anda.",
+   "09": "Kemaskan foto anda seperti cetakan.",
+   "10": "Taip “terlalu gelap”, dapatkan baikinya."
+  }
+ },
+ "nl": {
+  "name": "Aki Studio: Foto-editor",
+  "subtitle": "Foto bewerken, vintage filters",
+  "promo": "Nieuw in 2.0: sleep over je foto om te bewerken. 74 filmlooks, 13 effecten, curven, kleurmixer, datumstempel en batchbewerking van max. negen foto's. Geen advertenties.",
+  "description": "Aki Studio is een foto-editor voor iPhone en iPad die je foto's de kleuren van film geeft. Kies een filmlook, vorm licht en kleur met één draaiknop en bewaar op volledige resolutie. Geen advertenties, geen account, geen tracking.\n\n74 FILMLOOKS\nVintage, filmische, alledaagse en zwart-wit filmfilters: アキ, リン, Film, Cinematic, Daily en B&W, plus vierentwintig Looks voor lente, zomer, herfst en winter. Elke Look past zich aan het licht en de kleur van je foto aan. Stel de sterkte in, zet je favorieten vooraan en houd de foto ingedrukt om het origineel te zien.\n\nBEWERKEN MET ÉÉN DRAAIKNOP\nKies een tool en sleep over je foto: naar rechts is meer, naar links is minder. Belichting, contrast, hoge lichten, schaduwen, warmte, tint, levendigheid, helderheid, nevel, verscherping, ruisreductie en meer. Weet je niet welke tool je nodig hebt? Typ wat je ziet, zoals ‘te donker’, en Zoek laat zien wat helpt.\n\nKLEURCORRECTIE\nTeken de curve direct op je foto. Raak een kleur aan en pas alleen die kleur aan met de Kleurmixer. Kleur schaduwen en hoge lichten met Split-toning, of maak een foto zwart-wit en bepaal hoe licht elke kleur wordt.\n\n13 FILM- EN LENSEFFECTEN\nHalation, Mist, Lichtlekken, Filmbrand, Stof en krassen, Infrarood, Fisheye, Bewegingsblur, Zoomblur, Kleurzomen, Anamorfe lichtstrepen, Sterfilter en Krantendruk. Gebruik er meerdere tegelijk. Bewegingsblur en Zoomblur kunnen je onderwerp scherp houden.\n\nBATCHBEWERKING\nBewerk tot negen foto's samen. Dezelfde bewerking gaat naar elke foto, terwijl elke foto zijn eigen uitsnede, kader en datum houdt.\n\nKADERS EN DATUMSTEMPEL\nVoeg een witte of zwarte rand, een instantkader of een datumstempel in de hoek van je foto toe. Snijd bij tot gangbare verhoudingen, zet de horizon recht en corrigeer scheve gebouwen.\n\nRAW EN LUT'S\nOpen ondersteunde RAW-foto's en beelden van 48 MP uit Foto's of Bestanden. Importeer je eigen .cube-LUT's met Pro. Bestands- en cameracompatibiliteit varieert.\n\nBASIC EN AKI STUDIO PRO\nBasic vereist geen aankoop: de Looks Daily en B&W, aanpassingen voor licht, kleur en detail, uitsnede, kaders, datumstempel en JPEG-export op volledige resolutie zonder watermerk.\nAki Studio Pro voegt alle 74 Looks toe, plus Curven, Kleurmixer, Split-toning, de zwart-witmixer, perspectief- en lenscorrectie, vignettering, gloed en korrel, de 13 effecten, batchbewerking, import van LUT's en .aki-Looks, en PNG- en WebP-export.\nProbeer Pro Looks en tools vóór aankoop op je eigen foto. Bij het bewaren vraagt Aki Studio om Pro, of laat het je een kopie bewaren zonder de Pro-bewerkingen.\nPro Maandelijks is een abonnement. Pro Levenslang is een eenmalige aankoop die niet in elk land wordt aangeboden. De betaling wordt in rekening gebracht op je Apple Account bij bevestiging van de aankoop. Een abonnement wordt automatisch verlengd, tenzij het minstens 24 uur vóór het einde van de huidige periode wordt opgezegd; de verlenging wordt binnen 24 uur vóór het einde van de periode op je account in rekening gebracht. Beheer of zeg het op in Accountinstellingen na de aankoop. Herstel aankopen is beschikbaar in de app.\n\nJE FOTO'S BLIJVEN VAN JOU\nFoto's en bewerkingen worden op je apparaat verwerkt. De app opent alleen de foto's die je kiest, wijzigt je origineel nooit en verzamelt geen persoonsgegevens.\n\nGebruiksvoorwaarden: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Foto-",
+    "editor"
+   ],
+   "02": [
+    "74",
+    "filmlooks"
+   ],
+   "03": [
+    "Sleep en",
+    "bewerk"
+   ],
+   "04": [
+    "Film-",
+    "effecten"
+   ],
+   "05": [
+    "Kleur-",
+    "mixer"
+   ],
+   "06": [
+    "Batch-",
+    "bewerking"
+   ],
+   "07": [
+    "Zwart-wit"
+   ],
+   "08": [
+    "Curven"
+   ],
+   "09": [
+    "Kaders en",
+    "datumstempel"
+   ],
+   "10": [
+    "Vind elke",
+    "tool"
+   ]
+  },
+  "subs": {
+   "01": "Geef elke foto de kleuren van film.",
+   "02": "Dezelfde Looks die je kent uit Aki Cam.",
+   "03": "Veeg over de foto. Naar rechts is meer.",
+   "04": "Halation, lichtlekken, stof en meer.",
+   "05": "Pas één kleur aan en laat de rest zo.",
+   "06": "Bewerk tot negen foto’s tegelijk.",
+   "07": "Zes zwart-wit Looks met echte diepte.",
+   "08": "Teken de curve direct op je foto.",
+   "09": "Maak je foto af als een echte afdruk.",
+   "10": "Typ ‘te donker’ en vind de oplossing."
+  }
+ },
+ "no": {
+  "name": "Aki Studio: Bilderedigering",
+  "subtitle": "Rediger bilder, filmfilter",
+  "promo": "Nytt i 2.0: dra på bildet for å redigere. 74 filmlooks, 13 effekter, kurver, fargemikser, datostempel og batch-redigering av opptil ni bilder. Ingen annonser.",
+  "description": "Aki Studio er en bilderedigerer for iPhone og iPad som gir bildene dine fargene fra film. Velg en filmlook, form lys og farge med ett hjul, og lagre i full oppløsning. Ingen annonser, ingen konto, ingen sporing.\n\n74 FILMLOOKS\nFilmfiltre i vintage, filmatisk, hverdagslig og svart-hvit stil: アキ, リン, Film, Cinematic, Daily og B&W, pluss tjuefire Looks for vår, sommer, høst og vinter. Hver Look tilpasser seg lyset og fargene i bildet ditt. Still inn styrken, legg favorittene først, og hold på bildet for å se originalen.\n\nREDIGER MED ETT HJUL\nVelg et verktøy og dra på bildet: mot høyre gir mer, mot venstre gir mindre. Eksponering, kontrast, høylys, skygger, varme, tint, livlighet, klarhet, fjern dis, skarphet, støyreduksjon og mer. Usikker på hvilket verktøy du trenger? Skriv det du ser, for eksempel «for mørkt», så viser Finn hva som hjelper.\n\nFARGEGRADERING\nTegn tonekurven rett på bildet. Berør en farge og endre bare den med Fargemikser. Tone skygger og høylys med Delt toning, eller gjør et bilde svart-hvitt og bestem hvor lys hver farge skal bli.\n\n13 FILM- OG LINSEEFFEKTER\nHalation, Mist, Lyslekkasjer, Film burn, Støv og riper, Infrared, Fisheye, Motion blur, Zoom blur, Fargekanter, Anamorfe lysstriper, Stjernefilter og Avistrykk. Bruk flere samtidig. Motion blur og Zoom blur kan holde motivet skarpt.\n\nBATCH-REDIGERING\nRediger opptil ni bilder sammen. Den samme redigeringen legges på alle bildene, mens hvert bilde beholder sin egen beskjæring, ramme og dato.\n\nRAMMER OG DATOSTEMPEL\nLegg til en hvit eller svart kant, en instant-ramme eller et datostempel i hjørnet av bildet. Beskjær til vanlige formater, rett opp horisonten og korriger skjeve bygninger.\n\nRAW OG LUT\nÅpne RAW-bilder som støttes og bilder på 48 MP fra Bilder eller Filer. Importer dine egne .cube-LUT-er med Pro. Fil- og kamerakompatibilitet varierer.\n\nBASIC OG AKI STUDIO PRO\nBasic krever ikke noe kjøp: Looks i Daily og B&W, justeringer av lys, farge og detaljer, beskjæring, rammer, datostempel og JPEG-eksport i full oppløsning uten vannmerke.\nAki Studio Pro legger til alle 74 Looks, Kurver, Fargemikser, Delt toning, svart-hvitt-mikseren, korrigering av perspektiv og linse, vignett, glød og korn, de 13 effektene, batch-redigering, import av LUT og .aki-Looks samt PNG- og WebP-eksport.\nDu kan prøve Pro-Looks og Pro-verktøy på ditt eget bilde før du kjøper. Når du lagrer, ber Aki Studio om Pro, eller lar deg lagre en kopi uten Pro-redigeringene.\nPro Månedlig er et abonnement. Pro Livstid er et engangskjøp som ikke tilbys i alle land. Betalingen belastes Apple-kontoen din når kjøpet bekreftes. Et abonnement fornyes automatisk med mindre det sies opp minst 24 timer før utgangen av den gjeldende perioden, og kontoen din belastes for fornyelsen senest 24 timer før perioden utløper. Administrer eller si det opp i innstillingene for Apple-kontoen din etter kjøpet. Gjenopprett kjøp er tilgjengelig i appen.\n\nBILDENE DINE FORBLIR DINE\nBilder og redigeringer behandles på enheten din. Appen åpner bare bildene du velger, endrer aldri originalen og samler ikke inn personopplysninger.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Foto-",
+    "redigering"
+   ],
+   "02": [
+    "74",
+    "filmlooks"
+   ],
+   "03": [
+    "Dra og",
+    "rediger"
+   ],
+   "04": [
+    "Film-",
+    "effekter"
+   ],
+   "05": [
+    "Farge-",
+    "mikser"
+   ],
+   "06": [
+    "Batch-",
+    "redigering"
+   ],
+   "07": [
+    "Svart-hvitt"
+   ],
+   "08": [
+    "Kurver"
+   ],
+   "09": [
+    "Rammer og",
+    "datostempel"
+   ],
+   "10": [
+    "Finn alle",
+    "verktøy"
+   ]
+  },
+  "subs": {
+   "01": "Gi hvert bilde fargene fra film.",
+   "02": "De samme Looks du liker i Aki Cam.",
+   "03": "Dra på bildet. Mot høyre gir mer.",
+   "04": "Halation, lyslekkasjer, støv og mer.",
+   "05": "Endre én farge og la resten være.",
+   "06": "Rediger opptil ni bilder samtidig.",
+   "07": "Seks svart-hvitt-Looks med ekte dybde.",
+   "08": "Tegn kurven rett på bildet ditt.",
+   "09": "Fullfør bildet som en papirkopi.",
+   "10": "Skriv «for mørkt» og finn løsningen."
+  }
+ },
+ "pl": {
+  "name": "Aki Studio: Edytor zdjęć",
+  "subtitle": "Edycja zdjęć, filtry vintage",
+  "promo": "Nowość w 2.0: edytuj, przeciągając po zdjęciu. 74 Looki filmowe, 13 efektów, krzywe, mikser kolorów, datownik i edycja do dziewięciu zdjęć naraz. Bez reklam.",
+  "description": "Aki Studio to edytor zdjęć na iPhone'a i iPada, który nadaje Twoim zdjęciom kolory filmu. Wybierz filmowy Look, kształtuj światło i kolor jednym pokrętłem i zapisuj w pełnej rozdzielczości. Bez reklam, bez konta, bez śledzenia.\n\n74 LOOKI FILMOWE\nFiltry filmowe w stylu vintage, kinowym, codziennym i czarno-białym: アキ, リン, Film, Cinematic, Daily i B&W oraz dwadzieścia cztery Looki na wiosnę, lato, jesień i zimę. Każdy Look sam dopasowuje się do światła i kolorów Twojego zdjęcia. Ustaw jego siłę, dodaj ulubione na początek i przytrzymaj zdjęcie, aby zobaczyć oryginał.\n\nEDYCJA JEDNYM POKRĘTŁEM\nWybierz narzędzie i przeciągnij palcem po zdjęciu: w prawo więcej, w lewo mniej. Ekspozycja, Kontrast, Światła, Cienie, Ciepło, Odcień, Jaskrawość, Wyrazistość, Usuń mgłę, Wyostrzanie, Redukcja szumów i nie tylko. Nie wiesz, którego narzędzia potrzebujesz? Napisz, co widzisz, na przykład „za ciemne”, a Szukaj pokaże, co pomoże.\n\nKOREKCJA KOLORÓW\nRysuj krzywą tonalną prosto na zdjęciu. Dotknij koloru i zmień tylko ten kolor w Mikserze kolorów. Zabarw cienie i światła za pomocą Tonowania albo zmień zdjęcie na czarno-białe i ustaw, jak jasny będzie każdy kolor.\n\n13 EFEKTÓW FILMU I OBIEKTYWU\nHalation, Mist, Przecieki światła, Film burn, Kurz i rysy, Podczerwień, Rybie oko, Rozmycie ruchu, Rozmycie zoomem, Barwne obwódki, Smugi anamorficzne, Filtr gwiazdkowy i Raster gazetowy. Używaj kilku naraz. Rozmycie ruchu i Rozmycie zoomem mogą zachować ostrość fotografowanego obiektu.\n\nEDYCJA WSADOWA\nEdytuj razem do dziewięciu zdjęć. Ta sama edycja trafia na każde zdjęcie, a każde zachowuje własny kadr, ramkę i datę.\n\nRAMKI I DATOWNIK\nDodaj białą lub czarną obwódkę, ramkę w stylu zdjęcia natychmiastowego albo datę w rogu zdjęcia. Kadruj do popularnych proporcji, prostuj horyzont i koryguj pochylone budynki.\n\nRAW I LUT\nOtwieraj obsługiwane zdjęcia RAW i obrazy 48 MP ze Zdjęć lub Plików. Z Pro zaimportujesz własne LUT-y .cube. Zgodność zależy od pliku i aparatu.\n\nBASIC I AKI STUDIO PRO\nBasic nie wymaga zakupu: Looki Daily i B&W, korekty światła, koloru i detali, kadrowanie, ramki, datownik oraz eksport JPEG w pełnej rozdzielczości bez znaku wodnego.\nAki Studio Pro dodaje wszystkie 74 Looki, Krzywe, Mikser kolorów, Tonowanie, mikser czerni i bieli, korekcję perspektywy i obiektywu, winietę, poświatę i ziarno, 13 efektów, edycję wsadową, import LUT i Looków .aki oraz eksport PNG i WebP.\nLooki i narzędzia Pro możesz wypróbować na własnym zdjęciu przed zakupem. Przy zapisywaniu Aki Studio poprosi o Pro albo pozwoli zapisać kopię bez edycji Pro.\nPro Monthly to subskrypcja. Pro Lifetime to zakup jednorazowy, niedostępny w każdym kraju. Płatność jest pobierana z Twojego konta Apple po potwierdzeniu zakupu. Subskrypcja odnawia się automatycznie, chyba że anulujesz ją co najmniej 24 godziny przed końcem bieżącego okresu, a opłata za odnowienie jest pobierana w ciągu 24 godzin przed końcem okresu. Po zakupie subskrypcją zarządzasz i anulujesz ją w ustawieniach konta. Przywracanie zakupów jest dostępne w aplikacji.\n\nTWOJE ZDJĘCIA POZOSTAJĄ TWOJE\nZdjęcia i edycje są przetwarzane na Twoim urządzeniu. Aplikacja otwiera tylko wybrane przez Ciebie zdjęcia, nigdy nie zmienia oryginału i nie zbiera danych osobowych.\n\nWarunki użytkowania: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Edytor",
+    "zdjęć"
+   ],
+   "02": [
+    "74 Looki",
+    "analogowe"
+   ],
+   "03": [
+    "Przeciągnij",
+    "i edytuj"
+   ],
+   "04": [
+    "Efekty",
+    "filmowe"
+   ],
+   "05": [
+    "Mikser",
+    "kolorów"
+   ],
+   "06": [
+    "Edycja",
+    "wsadowa"
+   ],
+   "07": [
+    "Czerń",
+    "i biel"
+   ],
+   "08": [
+    "Krzywe"
+   ],
+   "09": [
+    "Ramki",
+    "i datownik"
+   ],
+   "10": [
+    "Znajdź",
+    "narzędzie"
+   ]
+  },
+  "subs": {
+   "01": "Nadaj każdemu zdjęciu kolory kliszy.",
+   "02": "Te same Looki, które lubisz w Aki Cam.",
+   "03": "Przesuń po zdjęciu. W prawo to więcej.",
+   "04": "Halation, przecieki światła, kurz i więcej.",
+   "05": "Zmień jeden kolor, a resztę zostaw.",
+   "06": "Edytuj do dziewięciu zdjęć naraz.",
+   "07": "Sześć monochromatycznych Looków z głębią.",
+   "08": "Rysuj krzywą prosto na zdjęciu.",
+   "09": "Wykończ zdjęcie jak prawdziwą odbitkę.",
+   "10": "Wpisz „za ciemne” i znajdź rozwiązanie."
+  }
+ },
+ "pt-br": {
+  "name": "Aki Studio: Editor de Fotos",
+  "subtitle": "Editar fotos, filtro vintage",
+  "promo": "Novo no 2.0: deslize na foto para editar. 74 Looks de filme, 13 efeitos, curvas, mixer de cores, carimbo de data e lote de até nove fotos. Sem anúncios.",
+  "description": "O Aki Studio é um editor de fotos para iPhone e iPad que dá às suas fotos as cores do filme. Escolha um Look de filme, molde a luz e a cor com um único dial e salve em resolução total. Sem anúncios, sem conta, sem rastreamento.\n\n74 LOOKS DE FILME\nFiltros de filme vintage, cinematográficos, para o dia a dia e em preto e branco: アキ, リン, Film, Cinematic, Daily e B&W, além de vinte e quatro Looks para primavera, verão, outono e inverno. Cada Look se ajusta à luz e à cor da sua foto. Defina a intensidade, coloque seus favoritos primeiro e toque e segure a foto para ver o original.\n\nEDITE COM UM ÚNICO DIAL\nEscolha uma ferramenta e deslize na foto: para a direita é mais, para a esquerda é menos. Exposição, contraste, realces, sombras, calor, tinta, vibração, clareza, névoa, nitidez, redução de ruído e mais. Não sabe de qual ferramenta precisa? Digite o que você vê, como “muito escura”, e o Buscar mostra o que ajuda.\n\nCORREÇÃO DE COR\nDesenhe a curva de tom direto na sua foto. Toque em uma cor e mude só essa cor com o Mixer de cores. Tinja sombras e realces com a Tonalização dividida, ou deixe uma foto em preto e branco e defina o quanto cada cor fica clara.\n\n13 EFEITOS DE FILME E DE LENTE\nHalation, Mist, Vazamentos de luz, Queima de filme, Poeira e riscos, Infravermelho, Fisheye, Desfoque de movimento, Desfoque zoom, Franjas de cor, Reflexos anamórficos, Filtro estrela e Jornal. Use vários de uma vez. Desfoque de movimento e Desfoque zoom podem manter o assunto nítido.\n\nEDIÇÃO EM LOTE\nEdite até nove fotos juntas. A mesma edição vai para todas as fotos, e cada uma mantém o próprio corte, moldura e data.\n\nMOLDURAS E CARIMBO DE DATA\nAdicione uma borda branca ou preta, uma moldura de foto instantânea ou um carimbo de data no canto da foto. Corte nos formatos mais comuns, endireite o horizonte e corrija prédios inclinados.\n\nRAW E LUTS\nAbra fotos RAW compatíveis e imagens de 48 MP de Fotos ou de Arquivos. Com o Pro, importe suas próprias LUTs .cube. A compatibilidade de arquivos e câmeras varia.\n\nBASIC E AKI STUDIO PRO\nO Basic não exige nenhuma compra: Looks Daily e B&W, ajustes de luz, cor e detalhe, corte, molduras, carimbo de data e exportação em JPEG em resolução total, sem marca d'água.\nO Aki Studio Pro adiciona todos os 74 Looks, Curvas, Mixer de cores, Tonalização dividida, o Mixer P&B, correção de perspectiva e de lente, vinheta, brilho e grão, os 13 efeitos, edição em lote, importação de LUTs e Looks .aki, e exportação em PNG e WebP.\nVocê pode testar os Looks e as ferramentas Pro na sua própria foto antes de comprar. Ao salvar, o Aki Studio pede o Pro ou deixa você salvar uma cópia sem as edições Pro.\nPro Mensal é uma assinatura. Pro Vitalício é uma compra única que não é oferecida em todos os países. O pagamento é cobrado na sua Conta Apple na confirmação da compra. A assinatura é renovada automaticamente, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual, e a renovação é cobrada nas 24 horas anteriores ao fim do período. Gerencie ou cancele nos Ajustes da conta após a compra. Restaurar Compras está disponível no app.\n\nSUAS FOTOGRAFIAS CONTINUAM SUAS\nAs fotos e as edições são processadas no seu dispositivo. O app abre apenas as fotos que você escolhe, nunca altera o original e não coleta dados pessoais.\n\nTermos de Uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de Privacidade: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "de fotos"
+   ],
+   "02": [
+    "74 Looks",
+    "de filme"
+   ],
+   "03": [
+    "Arraste e",
+    "edite"
+   ],
+   "04": [
+    "Efeitos",
+    "de filme"
+   ],
+   "05": [
+    "Mixer",
+    "de cores"
+   ],
+   "06": [
+    "Edição",
+    "em lote"
+   ],
+   "07": [
+    "Preto",
+    "e branco"
+   ],
+   "08": [
+    "Curvas",
+    "de tom"
+   ],
+   "09": [
+    "Molduras e",
+    "carimbo de data"
+   ],
+   "10": [
+    "Ache qualquer",
+    "ajuste"
+   ]
+  },
+  "subs": {
+   "01": "Dê a cada foto as cores do filme.",
+   "02": "Os mesmos Looks que você ama no Aki Cam.",
+   "03": "Deslize na foto. Para a direita é mais.",
+   "04": "Halation, vazamentos de luz, poeira e mais.",
+   "05": "Mude uma cor e deixe o resto como está.",
+   "06": "Edite até nove fotos de uma vez.",
+   "07": "Seis Looks monocromáticos com profundidade.",
+   "08": "Desenhe a curva direto na sua foto.",
+   "09": "Finalize sua foto como uma cópia impressa.",
+   "10": "Digite “muito escura” e veja a solução."
+  }
+ },
+ "pt-pt": {
+  "name": "Aki Studio: Editor de Fotos",
+  "subtitle": "Editar fotos, filtros vintage",
+  "promo": "Novo na 2.0: arraste sobre a foto para editar. 74 Looks de película, 13 efeitos, curvas, misturador de cor, carimbo de data e edição em lote até nove fotos. Sem anúncios.",
+  "description": "O Aki Studio é um editor de fotografia para iPhone e iPad que dá às suas fotografias a cor da película. Escolha um Look de película, modele a luz e a cor com um só seletor e guarde em resolução total. Sem anúncios, sem conta, sem rastreio.\n\n74 LOOKS DE PELÍCULA\nFiltros de película vintage, cinematográficos, do dia a dia e a preto e branco: アキ, リン, Film, Cinematic, Daily e B&W, além de vinte e quatro Looks para a primavera, o verão, o outono e o inverno. Cada Look adapta-se à luz e à cor da sua fotografia. Defina a intensidade, coloque os favoritos em primeiro lugar e mantenha o dedo na fotografia para ver o original.\n\nEDITE COM UM SÓ SELETOR\nEscolha uma ferramenta e arraste sobre a fotografia: para a direita é mais, para a esquerda é menos. Exposição, contraste, realces, sombras, calor, tinta, vibração, clareza, antinévoa, nitidez, redução de ruído e muito mais. Não sabe de que ferramenta precisa? Escreva o que vê, como «muito escura», e Buscar mostra o que ajuda.\n\nGRADAÇÃO DE COR\nDesenhe a curva de tom diretamente na fotografia. Toque numa cor e altere apenas essa cor com o Misturador de cor. Dê tonalidade às sombras e aos realces com a Divisão de tons, ou passe uma fotografia a preto e branco e defina a claridade de cada cor.\n\n13 EFEITOS DE PELÍCULA E DE LENTE\nHalation, Mist, Fugas de luz, Película ardida, Pó e riscos, Infravermelho, Fisheye, Desfoque de movimento, Desfoque de zoom, Franjas de cor, Riscos anamórficos, Filtro estrela e Papel de jornal. Use vários ao mesmo tempo. O desfoque de movimento e o de zoom podem manter o motivo nítido.\n\nEDIÇÃO EM LOTE\nEdite até nove fotografias em conjunto. A mesma edição é aplicada a todas, e cada uma mantém o seu próprio recorte, moldura e data.\n\nMOLDURAS E CARIMBO DE DATA\nAdicione um contorno branco ou preto, uma moldura instantânea ou um carimbo de data no canto da fotografia. Recorte em formatos comuns, endireite o horizonte e corrija edifícios inclinados.\n\nRAW E LUT\nAbra fotografias RAW suportadas e imagens de 48 MP a partir de Fotografias ou Ficheiros. Com o Pro, importe os seus próprios LUT .cube. A compatibilidade de ficheiros e câmaras varia.\n\nBASIC E AKI STUDIO PRO\nO Basic não requer qualquer compra: os Looks Daily e B&W, ajustes de luz, cor e detalhe, recorte, molduras, carimbo de data e exportação JPEG em resolução total sem marca de água.\nO Aki Studio Pro acrescenta todos os 74 Looks, Curvas, Misturador de cor, Divisão de tons, o misturador de preto e branco, correção de perspetiva e de lente, vinheta, brilho e grão, os 13 efeitos, edição em lote, importação de LUT e de Looks .aki, e exportação PNG e WebP.\nExperimente Looks e ferramentas Pro na sua fotografia antes de comprar. Ao guardar, o Aki Studio pede o Pro ou permite-lhe guardar uma cópia sem as edições Pro.\nO Pro Mensal é uma subscrição. O Pro Vitalício é uma compra única que não é disponibilizada em todos os países. O pagamento é cobrado na sua Conta Apple na confirmação da compra. A subscrição renova automaticamente, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual, e a sua conta é cobrada pela renovação nas 24 horas anteriores ao fim do período. Gira-a ou cancele-a nas Definições da Conta após a compra. A opção Restaurar Compras está disponível na app.\n\nAS SUAS FOTOGRAFIAS CONTINUAM SUAS\nAs fotografias e as edições são processadas no seu dispositivo. A app abre apenas as fotografias que escolher, nunca altera o original e não recolhe dados pessoais.\n\nTermos de Utilização: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de Privacidade: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "de fotos"
+   ],
+   "02": [
+    "74 Looks",
+    "de película"
+   ],
+   "03": [
+    "Arraste",
+    "e edite"
+   ],
+   "04": [
+    "Efeitos",
+    "de película"
+   ],
+   "05": [
+    "Misturador",
+    "de cor"
+   ],
+   "06": [
+    "Edição",
+    "em lote"
+   ],
+   "07": [
+    "Preto",
+    "e branco"
+   ],
+   "08": [
+    "Curvas",
+    "de tom"
+   ],
+   "09": [
+    "Molduras e",
+    "carimbo de data"
+   ],
+   "10": [
+    "Encontre",
+    "tudo"
+   ]
+  },
+  "subs": {
+   "01": "Dê a cada foto a cor da película.",
+   "02": "Os Looks que adora na Aki Cam.",
+   "03": "Deslize na foto. Para a direita é mais.",
+   "04": "Halation, fugas de luz, pó e muito mais.",
+   "05": "Mude uma cor e deixe as outras iguais.",
+   "06": "Edite até nove fotos de uma só vez.",
+   "07": "Seis Looks monocromáticos com profundidade.",
+   "08": "Desenhe a curva diretamente na foto.",
+   "09": "Termine a foto como uma impressão.",
+   "10": "Escreva «muito escura» e veja a solução."
+  }
+ },
+ "ro": {
+  "name": "Aki Studio: Editor foto",
+  "subtitle": "Editare poze, filtre vintage",
+  "promo": "Nou în 2.0: trage pe fotografie ca s-o editezi. 74 de Look-uri de film, 13 efecte, curbe, mixer de culori, data și editare a până la nouă fotografii. Fără reclame.",
+  "description": "Aki Studio este un editor foto pentru iPhone și iPad care dă fotografiilor tale culorile filmului. Alege un Look de film, modelează lumina și culoarea cu un singur cadran și salvează la rezoluție completă. Fără reclame, fără cont, fără urmărire.\n\n74 DE LOOK-URI DE FILM\nFiltre de film vintage, cinematografice, de zi cu zi și alb-negru: アキ, リン, Film, Cinematic, Daily și B&W, plus douăzeci și patru de Look-uri pentru primăvară, vară, toamnă și iarnă. Fiecare Look se adaptează singur la lumina și culorile fotografiei tale. Reglează intensitatea, pune favoritele primele și ține apăsat pe fotografie pentru a vedea originalul.\n\nEDITEAZĂ CU UN SINGUR CADRAN\nAlege o unealtă și trage pe fotografie: la dreapta mai mult, la stânga mai puțin. Expunere, Contrast, Lumini, Umbre, Căldură, Tentă, Vibranță, Claritate, Dehaze, Claritate fină, Reducerea zgomotului și altele. Nu știi ce unealtă îți trebuie? Scrie ce vezi, de exemplu „prea întunecată”, iar Caută îți arată ce ajută.\n\nGRADARE DE CULOARE\nDesenează curba tonală direct pe fotografie. Atinge o culoare și schimbă doar acea culoare cu Mixer de culori. Colorează umbrele și luminile cu Split Toning sau transformă fotografia în alb-negru și stabilește cât de deschisă devine fiecare culoare.\n\n13 EFECTE DE FILM ȘI DE OBIECTIV\nHalation, Mist, Scurgeri de lumină, Film ars, Praf și zgârieturi, Infraroșu, Fisheye, Estompare mișcare, Estompare zoom, Franjuri de culoare, Dungi anamorfice, Filtru stea și Hârtie de ziar. Folosește mai multe deodată. Estompare mișcare și Estompare zoom pot păstra subiectul clar.\n\nEDITARE ÎN LOT\nEditează împreună până la nouă fotografii. Aceeași editare se aplică fiecăreia, iar fiecare își păstrează propria decupare, propriul cadru și propria dată.\n\nCADRE ȘI ȘTAMPILĂ CU DATA\nAdaugă un chenar alb sau negru, un cadru de fotografie instant sau o ștampilă cu data în colțul fotografiei. Decupează în formate uzuale, îndreaptă orizontul și corectează clădirile înclinate.\n\nRAW ȘI LUT-URI\nDeschide fotografii RAW acceptate și imagini de 48 MP din Fotografii sau Fișiere. Cu Pro, importă propriile LUT-uri .cube. Compatibilitatea fișierelor și a camerelor variază.\n\nBASIC ȘI AKI STUDIO PRO\nBasic nu necesită nicio achiziție: Look-urile Daily și B&W, ajustări de lumină, culoare și detalii, decupare, cadre, ștampilă cu data și export JPEG la rezoluție completă, fără filigran.\nAki Studio Pro adaugă toate cele 74 de Look-uri, Curbe, Mixer de culori, Split Toning, mixerul alb-negru, corecția perspectivei și a obiectivului, vigneta, strălucirea și granulația, cele 13 efecte, editarea în lot, importul de LUT-uri și Look-uri .aki și exportul PNG și WebP.\nÎncearcă Look-urile și uneltele Pro pe fotografia ta înainte de a cumpăra. La salvare, Aki Studio îți cere Pro sau îți permite să salvezi o copie fără editările Pro.\nPro Monthly este un abonament. Pro Lifetime este o achiziție unică ce nu este oferită în toate țările. Plata se debitează din Contul tău Apple la confirmarea achiziției. Un abonament se reînnoiește automat, cu excepția cazului în care este anulat cu cel puțin 24 de ore înainte de sfârșitul perioadei curente, iar contul tău este taxat pentru reînnoire în cele 24 de ore dinaintea sfârșitului perioadei. Gestionează-l sau anulează-l în Setările contului după achiziție. Restabilește achizițiile este disponibil în aplicație.\n\nFOTOGRAFIILE TALE RĂMÂN ALE TALE\nFotografiile și editările sunt procesate pe dispozitivul tău. Aplicația deschide doar fotografiile pe care le alegi, nu modifică niciodată originalul și nu colectează date personale.\n\nTermeni de utilizare: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "foto"
+   ],
+   "02": [
+    "74 Look-uri",
+    "de film"
+   ],
+   "03": [
+    "Trage și",
+    "editează"
+   ],
+   "04": [
+    "Efecte",
+    "de film"
+   ],
+   "05": [
+    "Mixer de",
+    "culori"
+   ],
+   "06": [
+    "Editare",
+    "în lot"
+   ],
+   "07": [
+    "Alb-negru"
+   ],
+   "08": [
+    "Curbe",
+    "de ton"
+   ],
+   "09": [
+    "Cadre și",
+    "ștampilă"
+   ],
+   "10": [
+    "Găsești",
+    "orice"
+   ]
+  },
+  "subs": {
+   "01": "Dă fiecărei fotografii culoarea filmului.",
+   "02": "Look-urile pe care le iubești în Aki Cam.",
+   "03": "Glisează pe poză. La dreapta e mai mult.",
+   "04": "Halation, scurgeri de lumină, praf și altele.",
+   "05": "Schimbă o culoare și las-o pe rest.",
+   "06": "Editează până la nouă fotografii odată.",
+   "07": "Șase Look-uri monocrome cu adâncime.",
+   "08": "Desenează curba direct pe fotografie.",
+   "09": "Finisează poza cu ramă și dată.",
+   "10": "Scrie „prea întunecată” și repari poza."
+  }
+ },
+ "ru": {
+  "name": "Aki Studio: Фоторедактор",
+  "subtitle": "Обработка фото, ретро-фильтры",
+  "promo": "Новое в 2.0: правьте фото, проводя по нему пальцем. 74 плёночных фильтра, 13 эффектов, кривые, микшер цвета, дата и правка до девяти фото вместе. Без рекламы.",
+  "description": "Aki Studio — фоторедактор для iPhone и iPad, который придаёт вашим фото цвета плёнки. Выберите плёночный фильтр, управляйте светом и цветом одним диском и сохраняйте в полном разрешении. Без рекламы, без учётной записи, без слежки.\n\n74 ПЛЁНОЧНЫХ ФИЛЬТРА\nВинтажные, кинематографичные, повседневные и чёрно-белые плёночные фильтры: アキ, リン, Film, Cinematic, Daily и B&W, а также двадцать четыре фильтра для весны, лета, осени и зимы. Каждый фильтр сам подстраивается под свет и цвет вашего фото. Задайте его силу, поставьте любимые в начало и удерживайте фото, чтобы увидеть оригинал.\n\nПРАВКА ОДНИМ ДИСКОМ\nВыберите инструмент и проведите по фото: вправо — больше, влево — меньше. Экспозиция, Контраст, Света, Тени, Теплота, Оттенок, Красочность, Чёткость, Антидымка, Резкость, Шумоподавление и другое. Не знаете, какой инструмент нужен? Напишите, что видите, например «слишком темно», и «Найти» покажет, что поможет.\n\nЦВЕТОКОРРЕКЦИЯ\nРисуйте тоновую кривую прямо на фото. Коснитесь цвета и измените только его с помощью инструмента «Микшер цвета». Окрасьте тени и света через «Тонирование» или сделайте фото чёрно-белым и задайте, насколько светлым станет каждый цвет.\n\n13 ЭФФЕКТОВ ПЛЁНКИ И ОПТИКИ\nОреол, Дымка, Засветки, Прожог плёнки, Пыль и царапины, Инфракрасный, Рыбий глаз, Размытие движения, Размытие зума, Цветная кайма, Анаморфные полосы, Звёздный фильтр и Газетный растр. Используйте несколько сразу. Размытие движения и зума может сохранять объект съёмки резким.\n\nПАКЕТНАЯ ОБРАБОТКА\nРедактируйте до девяти фото вместе. Одна и та же правка применяется к каждому, а кадрирование, рамка и дата у каждого свои.\n\nРАМКИ И ДАТА НА ФОТО\nДобавьте белую или чёрную кайму, рамку как у моментального снимка или штамп даты в углу фото. Кадрируйте под популярные форматы, выравнивайте горизонт и исправляйте наклонённые здания.\n\nRAW И LUT\nОткрывайте поддерживаемые RAW и снимки на 48 Мп из «Фото» или «Файлов». С Pro можно импортировать свои LUT .cube. Совместимость зависит от файла и камеры.\n\nBASIC И AKI STUDIO PRO\nBasic не требует покупки: фильтры Daily и B&W, настройки света, цвета и деталей, кадрирование, рамки, штамп даты и экспорт в JPEG в полном разрешении без водяного знака.\nAki Studio Pro добавляет все 74 фильтра, Кривые, Микшер цвета, Тонирование, чёрно-белый микшер, коррекцию перспективы и оптики, виньетку, свечение и зерно, 13 эффектов, пакетную обработку, импорт LUT и фильтров .aki и экспорт в PNG и WebP.\nФильтры и инструменты Pro можно опробовать на своём фото до покупки. При сохранении Aki Studio предложит оформить Pro или сохранить копию без правок Pro.\nPro Monthly — это подписка. Pro Lifetime — разовая покупка, доступная не во всех странах. Оплата списывается с вашей учётной записи Apple при подтверждении покупки. Подписка продлевается автоматически, если не отменить её минимум за 24 часа до конца текущего периода, и плата за продление списывается с вашей учётной записи в течение 24 часов до окончания периода. Управлять подпиской и отменить её можно в настройках учётной записи после покупки. «Восстановить покупки» есть в приложении.\n\nВАШИ ФОТОГРАФИИ ОСТАЮТСЯ ВАШИМИ\nФото и правки обрабатываются на вашем устройстве. Приложение открывает только выбранные вами фото, никогда не меняет оригинал и не собирает личные данные.\n\nУсловия использования: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Фото-",
+    "редактор"
+   ],
+   "02": [
+    "74 плёночных",
+    "фильтра"
+   ],
+   "03": [
+    "Тяните и",
+    "меняйте"
+   ],
+   "04": [
+    "Плёночные",
+    "эффекты"
+   ],
+   "05": [
+    "Микшер",
+    "цвета"
+   ],
+   "06": [
+    "Пакетная",
+    "обработка"
+   ],
+   "07": [
+    "Чёрно-белое"
+   ],
+   "08": [
+    "Кривые",
+    "тона"
+   ],
+   "09": [
+    "Рамки и",
+    "штамп даты"
+   ],
+   "10": [
+    "Найдётся",
+    "всё"
+   ]
+  },
+  "subs": {
+   "01": "Придайте каждому фото цвет плёнки.",
+   "02": "Любимые фильтры из Aki Cam.",
+   "03": "Ведите по фото. Вправо — сильнее.",
+   "04": "Ореол, засветки, пыль и не только.",
+   "05": "Меняйте один цвет, не трогая остальные.",
+   "06": "До девяти фото одновременно.",
+   "07": "Шесть монохромных фильтров с глубиной.",
+   "08": "Рисуйте кривую прямо на фото.",
+   "09": "Завершите фото как настоящий отпечаток.",
+   "10": "Напишите «слишком темно» — и готово."
+  }
+ },
+ "sk": {
+  "name": "Aki Studio: Editor fotiek",
+  "subtitle": "Úprava fotiek, vintage filtre",
+  "promo": "Novinka v 2.0: upravujte ťahaním po fotke. 74 filmových Lookov, 13 efektov, krivky, miešanie farieb, dátum a dávkové úpravy až deviatich fotiek. Bez reklám.",
+  "description": "Aki Studio je editor fotiek pre iPhone a iPad, ktorý vašim fotkám dáva farby filmu. Vyberte filmový Look, tvarujte svetlo a farbu jedným otočným ovládačom a ukladajte v plnom rozlíšení. Bez reklám, bez účtu, bez sledovania.\n\n74 FILMOVÝCH LOOKOV\nVintage, filmové, každodenné a čiernobiele filmové filtre: アキ, リン, Film, Cinematic, Daily a B&W a k nim dvadsaťštyri Lookov pre jar, leto, jeseň a zimu. Každý Look sa sám prispôsobí svetlu a farbám vašej fotky. Nastavte jeho silu, dajte obľúbené na začiatok a podržaním fotky zobrazíte originál.\n\nÚPRAVY JEDNÝM OVLÁDAČOM\nVyberte nástroj a ťahajte po fotke: doprava viac, doľava menej. Expozícia, Kontrast, Svetlá, Tiene, Teplota, Nádych, Živosť, Čírosť, Odhmlenie, Doostrenie, Redukcia šumu a ďalšie. Neviete, ktorý nástroj potrebujete? Napíšte, čo vidíte, napríklad „príliš tmavé“, a Hľadať ukáže, čo pomôže.\n\nFAREBNÉ LADENIE\nKreslite tónovú krivku priamo na fotke. Dotknite sa farby a pomocou Miešania farieb zmeňte len ju. Zafarbite tiene a svetlá pomocou Deleného tónovania, alebo urobte fotku čiernobielou a nastavte, aká svetlá bude každá farba.\n\n13 FILMOVÝCH A OBJEKTÍVOVÝCH EFEKTOV\nHalation, Mist, Úniky svetla, Prepálený film, Prach a škrabance, Infračervený, Rybie oko, Rozmazanie pohybom, Rozmazanie zoomom, Farebné lemovanie, Anamorfné pruhy, Hviezdicový filter a Novinová tlač. Použite ich niekoľko naraz. Rozmazanie pohybom a zoomom môže nechať váš motív ostrý.\n\nDÁVKOVÉ ÚPRAVY\nUpravujte až deväť fotiek spolu. Rovnaká úprava sa použije na všetky, pričom si každá zachová vlastný orez, rám a dátum.\n\nRÁMY A DÁTUMOVÁ PEČIATKA\nPridajte biely alebo čierny okraj, rám ako pri okamžitej fotke alebo dátumovú pečiatku do rohu snímky. Orežte do bežných formátov, vyrovnajte horizont a opravte naklonené budovy.\n\nRAW A LUT\nOtvárajte podporované fotografie RAW a snímky s 48 MP z Fotiek alebo Súborov. S Pro importujte vlastné LUT .cube. Kompatibilita súborov a fotoaparátov sa líši.\n\nZÁKLADNÁ VERZIA A AKI STUDIO PRO\nZákladná verzia nevyžaduje žiadny nákup: Looky Daily a B&W, úpravy svetla, farieb a detailov, orez, rámy, dátumová pečiatka a export JPEG v plnom rozlíšení bez vodoznaku.\nAki Studio Pro pridáva všetkých 74 Lookov, Krivky, Miešanie farieb, Delené tónovanie, miešač čiernobielej, korekciu perspektívy a objektívu, vinetáciu, žiaru a zrno, 13 efektov, dávkové úpravy, import LUT a Lookov .aki a export PNG a WebP.\nPro Looky a nástroje si môžete pred nákupom vyskúšať na vlastnej fotke. Pri ukladaní vás Aki Studio požiada o Pro, alebo vám umožní uložiť kópiu bez úprav Pro.\nPro Monthly je predplatné. Pro Lifetime je jednorazový nákup, ktorý sa neponúka vo všetkých krajinách. Platba sa účtuje na váš účet Apple pri potvrdení nákupu. Predplatné sa automaticky obnovuje, ak ho nezrušíte aspoň 24 hodín pred koncom aktuálneho obdobia, a obnovenie sa účtuje počas 24 hodín pred koncom obdobia. Predplatné môžete po nákupe spravovať alebo zrušiť v Nastaveniach účtu. V aplikácii je dostupná funkcia Obnoviť nákupy.\n\nVAŠE FOTOGRAFIE ZOSTÁVAJÚ VAŠE\nFotky a úpravy sa spracúvajú vo vašom zariadení. Aplikácia otvára len fotky, ktoré vyberiete, váš originál nikdy nemení a nezhromažďuje osobné údaje.\n\nPodmienky použitia: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany súkromia: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "fotiek"
+   ],
+   "02": [
+    "74 filmových",
+    "Lookov"
+   ],
+   "03": [
+    "Ťahaj",
+    "a uprav"
+   ],
+   "04": [
+    "Filmové",
+    "efekty"
+   ],
+   "05": [
+    "Miešanie",
+    "farieb"
+   ],
+   "06": [
+    "Hromadné",
+    "úpravy"
+   ],
+   "07": [
+    "Čierna",
+    "a biela"
+   ],
+   "08": [
+    "Krivky",
+    "tónov"
+   ],
+   "09": [
+    "Rámy a",
+    "pečiatka dátumu"
+   ],
+   "10": [
+    "Nájdite",
+    "všetko"
+   ]
+  },
+  "subs": {
+   "01": "Dajte každej fotke farby filmu.",
+   "02": "Looky, ktoré máte radi z Aki Cam.",
+   "03": "Posúvajte po fotke. Doprava je viac.",
+   "04": "Halation, úniky svetla, prach a ďalšie.",
+   "05": "Zmeňte jednu farbu, ostatné nechajte.",
+   "06": "Upravte až deväť fotiek naraz.",
+   "07": "Šesť čiernobielych Lookov s hĺbkou.",
+   "08": "Kreslite krivku priamo na fotke.",
+   "09": "Dokončite fotku ako z fotolabu.",
+   "10": "Napíšte „príliš tmavé“ a opravte to."
+  }
+ },
+ "sv": {
+  "name": "Aki Studio: Fotoredigerare",
+  "subtitle": "Redigera foto, vintage filter",
+  "promo": "Nytt i 2.0: dra på fotot för att redigera. 74 filmlooks, 13 effekter, kurvor, färgmixer, datumstämpel och gruppredigering av upp till nio foton. Inga annonser.",
+  "description": "Aki Studio är en fotoredigerare för iPhone och iPad som ger dina foton filmens färger. Välj en filmlook, forma ljus och färg med en enda ratt och spara i full upplösning. Inga annonser, inget konto, ingen spårning.\n\n74 FILMLOOKS\nFilmfilter i vintage-, filmisk, vardaglig och svartvit stil: アキ, リン, Film, Cinematic, Daily och B&W, plus tjugofyra Looks för vår, sommar, höst och vinter. Varje Look anpassar sig efter fotots ljus och färger. Ställ in styrkan, lägg dina favoriter först och håll på fotot för att se originalet.\n\nREDIGERA MED EN RATT\nVälj ett verktyg och dra på fotot: åt höger blir det mer, åt vänster mindre. Exponering, kontrast, högdagrar, skuggor, värme, färgton, livfullhet, klarhet, dimma bort, skärpa, brusreducering och mer. Vet du inte vilket verktyg du behöver? Skriv vad du ser, till exempel ”för mörkt”, så visar Sök vad som hjälper.\n\nFÄRGSÄTTNING\nRita tonkurvan direkt på fotot. Rör vid en färg och ändra bara den med Färgmixer. Tona skuggor och högdagrar med Delad toning, eller gör fotot svartvitt och bestäm hur ljus varje färg blir.\n\n13 FILM- OCH LINSEFFEKTER\nHalation, Dimma, Ljusläckor, Filmbränning, Damm och repor, Infrarött, Fisheye, Rörelseoskärpa, Zoomoskärpa, Färgfransar, Anamorfa ljusstrimmor, Stjärnfilter och Tidningstryck. Använd flera samtidigt. Rörelseoskärpa och Zoomoskärpa kan hålla motivet skarpt.\n\nGRUPPREDIGERING\nRedigera upp till nio foton tillsammans. Samma redigering läggs på alla foton, medan varje foto behåller sin egen beskärning, ram och datum.\n\nRAMAR OCH DATUMSTÄMPEL\nLägg till en vit eller svart kant, en instantram eller en datumstämpel i hörnet av fotot. Beskär till vanliga format, räta upp horisonten och korrigera lutande byggnader.\n\nRAW OCH LUT\nÖppna RAW-foton som stöds och bilder på 48 MP från Bilder eller Filer. Importera dina egna .cube-LUT:ar med Pro. Kompatibilitet med filer och kameror varierar.\n\nBASIC OCH AKI STUDIO PRO\nBasic kräver inget köp: Looks i Daily och B&W, justeringar av ljus, färg och detaljer, beskärning, ramar, datumstämpel och JPEG-export i full upplösning utan vattenstämpel.\nAki Studio Pro lägger till alla 74 Looks, Kurvor, Färgmixer, Delad toning, den svartvita mixern, korrigering av perspektiv och lins, vinjettering, glöd och korn, de 13 effekterna, gruppredigering, import av LUT och .aki-Looks samt export till PNG och WebP.\nDu kan prova Pro-Looks och Pro-verktyg på ditt eget foto innan du köper. När du sparar frågar Aki Studio efter Pro, eller låter dig spara en kopia utan Pro-redigeringarna.\nPro Månadsvis är en prenumeration. Pro Livstid är ett engångsköp som inte erbjuds i alla länder. Betalningen debiteras ditt Apple-konto när köpet bekräftas. En prenumeration förnyas automatiskt om den inte sägs upp minst 24 timmar före slutet av den pågående perioden, och ditt konto debiteras för förnyelsen inom 24 timmar före periodens slut. Hantera eller avsluta den i inställningarna för ditt Apple-konto efter köpet. Återställ köp finns i appen.\n\nDINA FOTON FÖRBLIR DINA\nFoton och redigeringar bearbetas på din enhet. Appen öppnar bara de foton du väljer, ändrar aldrig originalet och samlar inte in personuppgifter.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Foto-",
+    "redigerare"
+   ],
+   "02": [
+    "74",
+    "filmlooks"
+   ],
+   "03": [
+    "Dra och",
+    "redigera"
+   ],
+   "04": [
+    "Film-",
+    "effekter"
+   ],
+   "05": [
+    "Färgmixer"
+   ],
+   "06": [
+    "Redigera",
+    "i grupp"
+   ],
+   "07": [
+    "Svartvitt"
+   ],
+   "08": [
+    "Ton-",
+    "kurvor"
+   ],
+   "09": [
+    "Ramar och",
+    "datumstämpel"
+   ],
+   "10": [
+    "Hitta alla",
+    "verktyg"
+   ]
+  },
+  "subs": {
+   "01": "Ge varje bild filmens färger.",
+   "02": "Samma Looks som du gillar i Aki Cam.",
+   "03": "Dra på bilden. Åt höger blir det mer.",
+   "04": "Halation, ljusläckor, damm och mer.",
+   "05": "Ändra en färg och lämna resten i fred.",
+   "06": "Redigera upp till nio bilder samtidigt.",
+   "07": "Sex svartvita Looks med riktigt djup.",
+   "08": "Rita kurvan direkt på bilden.",
+   "09": "Gör bilden klar som en papperskopia.",
+   "10": "Skriv ”för mörkt” och få rätt lösning."
+  }
+ },
+ "th": {
+  "name": "Aki Studio: แต่งรูป แต่งภาพ",
+  "subtitle": "ฟิลเตอร์ฟิล์ม วินเทจ ปรับโทนสี",
+  "promo": "ใหม่ใน 2.0: ลากบนรูปเพื่อแต่งได้เลย ลุคฟิล์ม 74 แบบ เอฟเฟกต์ 13 แบบ เส้นโค้ง ตัวผสมสี ตราวันที่ และแต่งพร้อมกันได้สูงสุดเก้ารูป ไม่มีโฆษณา",
+  "description": "Aki Studio คือแอปแต่งรูปสำหรับ iPhone และ iPad ที่เติมสีแบบฟิล์มให้รูปของคุณ เลือกลุคฟิล์ม ปรับแสงและสีด้วยแป้นหมุนเดียว แล้วบันทึกที่ความละเอียดเต็ม ไม่มีโฆษณา ไม่ต้องใช้บัญชี ไม่ติดตาม\n\nลุคฟิล์ม 74 แบบ\nฟิลเตอร์ฟิล์มสไตล์วินเทจ ภาพยนตร์ ชีวิตประจำวัน และขาวดำ: アキ, リン, Film, Cinematic, Daily และ B&W พร้อมอีกยี่สิบสี่ลุคสำหรับฤดูใบไม้ผลิ ฤดูร้อน ฤดูใบไม้ร่วง และฤดูหนาว แต่ละลุคปรับตัวเองตามแสงและสีของรูป ตั้งความเข้มได้ จัดลุคโปรดไว้หน้าสุด และแตะรูปค้างไว้เพื่อดูต้นฉบับ\n\nแก้ไขด้วยแป้นหมุนเดียว\nเลือกเครื่องมือแล้วลากบนรูป: ไปทางขวาคือเพิ่ม ไปทางซ้ายคือลด ปรับได้ทั้งแสง คอนทราสต์ ไฮไลต์ เงา ความอุ่น ทินต์ ความสดของสี ความชัดเจน ลดหมอก เพิ่มความคม ลดสัญญาณรบกวน และอีกมาก ไม่แน่ใจว่าต้องใช้เครื่องมือไหน? พิมพ์สิ่งที่คุณเห็น เช่น “มืดเกินไป” แล้ว “ค้นหา” จะแสดงเครื่องมือที่ช่วยได้\n\nปรับสี\nวาดเส้นโค้งโทนสีบนรูปได้เลย แตะสีใดสีหนึ่งแล้วเปลี่ยนเฉพาะสีนั้นด้วยตัวผสมสี ใส่สีให้เงาและไฮไลต์ด้วยแยกโทนสี หรือเปลี่ยนรูปเป็นขาวดำแล้วกำหนดความสว่างของแต่ละสี\n\nเอฟเฟกต์ฟิล์มและเลนส์ 13 แบบ\nฮาเลชัน มิสต์ แสงรั่ว ฟิล์มไหม้ ฝุ่นและรอยขีดข่วน อินฟราเรด ฟิชอาย โมชันเบลอ ซูมเบลอ ขอบสีเหลื่อม แสงแฟลร์อะนามอร์ฟิก ฟิลเตอร์ดาว และหนังสือพิมพ์ ใช้หลายแบบพร้อมกันได้ โมชันเบลอและซูมเบลอสามารถคงความคมชัดของตัวแบบไว้ได้\n\nแต่งหลายรูป\nแต่งพร้อมกันได้สูงสุดเก้ารูป การแก้ไขเดียวกันจะใช้กับทุกรูป โดยแต่ละรูปยังคงการครอบตัด กรอบ และวันที่ของตัวเอง\n\nกรอบและตราวันที่\nเพิ่มขอบสีขาวหรือดำ กรอบอินสแตนต์ หรือตราวันที่ที่มุมรูป ครอบตัดเป็นสัดส่วนที่ใช้บ่อย ปรับเส้นขอบฟ้าให้ตรง และแก้อาคารที่ดูเอียง\n\nRAW และ LUT\nเปิดภาพ RAW ที่รองรับและภาพ 48 MP จากรูปภาพหรือไฟล์ นำเข้า .cube LUT ของคุณเองด้วย Pro ความเข้ากันได้ของไฟล์และกล้องอาจแตกต่างกัน\n\nBASIC และ AKI STUDIO PRO\nBasic ไม่ต้องซื้อ มีลุค Daily และ B&W การปรับแสง สี และรายละเอียด ครอบตัด กรอบ ตราวันที่ และการส่งออก JPEG ความละเอียดเต็มโดยไม่มีลายน้ำ\nAki Studio Pro เพิ่มทั้ง 74 ลุค เส้นโค้ง ตัวผสมสี แยกโทนสี ตัวผสมขาวดำ การแก้เปอร์สเปกทีฟและเลนส์ ขอบมืด แสงเรืองไฮไลต์และเกรน เอฟเฟกต์ 13 แบบ การแต่งหลายรูป การนำเข้า LUT และลุค .aki และการส่งออก PNG และ WebP\nคุณลองใช้ลุคและเครื่องมือ Pro กับรูปของคุณเองก่อนซื้อได้ เมื่อบันทึก Aki Studio จะขอให้ใช้ Pro หรือให้คุณบันทึกสำเนาโดยไม่มีการแก้ไข Pro\nPro รายเดือนเป็นการสมัครสมาชิก Pro ตลอดชีพเป็นการซื้อครั้งเดียวและไม่มีในทุกประเทศ จะเรียกเก็บเงินจากบัญชี Apple ของคุณเมื่อยืนยันการซื้อ การสมัครสมาชิกจะต่ออายุอัตโนมัติ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบปัจจุบัน และบัญชีของคุณจะถูกเรียกเก็บค่าต่ออายุภายใน 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ในการตั้งค่าบัญชี Apple หลังการซื้อ มี \"กู้คืนการซื้อ\" ให้ใช้ในแอป\n\nภาพถ่ายของคุณยังเป็นของคุณ\nรูปภาพและการแก้ไขประมวลผลบนอุปกรณ์ของคุณ แอปจะเปิดเฉพาะรูปที่คุณเลือก ไม่เปลี่ยนแปลงต้นฉบับของคุณ และไม่เก็บข้อมูลส่วนบุคคล\n\nข้อกำหนดการใช้งาน: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nนโยบายความเป็นส่วนตัว: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "แอป",
+    "แต่งรูป"
+   ],
+   "02": [
+    "74 ลุค",
+    "ฟิล์ม"
+   ],
+   "03": [
+    "ลากเพื่อ",
+    "ปรับ"
+   ],
+   "04": [
+    "เอฟเฟกต์",
+    "ฟิล์ม"
+   ],
+   "05": [
+    "ตัว",
+    "ผสมสี"
+   ],
+   "06": [
+    "แต่ง",
+    "หลายรูป"
+   ],
+   "07": [
+    "ขาวดำ"
+   ],
+   "08": [
+    "เส้นโค้ง",
+    "โทนสี"
+   ],
+   "09": [
+    "กรอบ และ",
+    "ตราวันที่"
+   ],
+   "10": [
+    "ค้นหา",
+    "ทุกเครื่องมือ"
+   ]
+  },
+  "subs": {
+   "01": "เติมสีแบบฟิล์มให้ทุกรูป",
+   "02": "ลุคที่คุณชอบจาก Aki Cam",
+   "03": "เลื่อนบนรูป ไปทางขวาคือเพิ่ม",
+   "04": "ใส่ฮาเลชัน แสงรั่ว ฝุ่น และอีกมาก",
+   "05": "เปลี่ยนสีเดียว สีอื่นยังเหมือนเดิม",
+   "06": "แต่งพร้อมกันได้สูงสุดเก้ารูป",
+   "07": "ลุคโมโนโครม 6 แบบ มีมิติสมจริง",
+   "08": "วาดเส้นโค้งบนรูปได้เลย",
+   "09": "เก็บงานให้เหมือนรูปที่อัดมา",
+   "10": "พิมพ์ “มืดเกินไป” แล้วแก้ได้ตรงจุด"
+  }
+ },
+ "tr": {
+  "name": "Aki Studio: Fotoğraf Editörü",
+  "subtitle": "Fotoğraf düzenleme, filtre",
+  "promo": "2.0'da yeni: düzenlemek için fotoğrafta sürükleyin. 74 film Look'u, 13 efekt, eğriler, renk karıştırıcı, tarih damgası, 9 fotoğrafa kadar toplu düzenleme. Reklam yok.",
+  "description": "Aki Studio, iPhone ve iPad için fotoğraflarınıza film rengi veren bir fotoğraf düzenleyicidir. Bir film Look'u seçin, ışığı ve rengi tek bir kadranla şekillendirin ve tam çözünürlükte kaydedin. Reklam yok, hesap yok, izleme yok.\n\n74 FİLM LOOK'U\nVintage, sinematik, gündelik ve siyah beyaz film filtreleri: アキ, リン, Film, Cinematic, Daily ve B&W, ayrıca ilkbahar, yaz, sonbahar ve kış için yirmi dört Look. Her Look, fotoğrafınızın ışığına ve rengine göre kendini ayarlar. Gücünü belirleyin, favorilerinizi öne alın ve orijinali görmek için fotoğrafa basılı tutun.\n\nTEK KADRANLA DÜZENLEYİN\nBir araç seçin ve fotoğrafın üzerinde sürükleyin: sağa artırır, sola azaltır. Pozlama, kontrast, parlak alanlar, gölgeler, sıcaklık, tint, canlılık, netlik, pus azaltma, keskinleştirme, gürültü azaltma ve daha fazlası. Hangi aracın gerektiğinden emin değil misiniz? Gördüğünüzü yazın, örneğin “çok karanlık”; Bul neyin işe yarayacağını gösterir.\n\nRENK DERECELENDİRME\nTon eğrisini doğrudan fotoğrafın üzerine çizin. Bir renge dokunun ve Renk Karıştırıcı ile yalnızca o rengi değiştirin. Bölünmüş Tonlama ile gölgeleri ve parlak alanları renklendirin ya da fotoğrafı siyah beyaza çevirip her rengin ne kadar açık olacağını belirleyin.\n\n13 FİLM VE LENS EFEKTİ\nHalation, Mist, Işık sızıntıları, Film yanığı, Toz ve çizikler, Kızılötesi, Balık gözü, Hareketli bulanık, Zoom bulanık, Renk sapması, Anamorfik ışık çizgileri, Yıldız filtresi ve Gazete kâğıdı. Birkaçını birlikte kullanın. Hareketli bulanık ve Zoom bulanık, konunuzu net tutabilir.\n\nTOPLU DÜZENLEME\nEn fazla dokuz fotoğrafı birlikte düzenleyin. Aynı düzenleme her fotoğrafa uygulanır; her biri kendi kırpmasını, çerçevesini ve tarihini korur.\n\nÇERÇEVELER VE TARİH DAMGASI\nFotoğrafınıza beyaz veya siyah kenarlık, instant çerçeve ya da köşeye tarih damgası ekleyin. Yaygın oranlarda kırpın, ufku düzeltin ve eğik binaları doğrultun.\n\nRAW VE LUT\nFotoğraflar'dan veya Dosyalar'dan desteklenen RAW fotoğrafları ve 48 MP görüntüleri açın. Pro ile kendi .cube LUT'larınızı içe aktarın. Dosya ve kamera uyumluluğu değişir.\n\nTEMEL VE AKI STUDIO PRO\nTemel için satın alma gerekmez: Daily ve B&W Look'ları, ışık, renk ve ayrıntı ayarları, kırpma, çerçeveler, tarih damgası ve filigransız, tam çözünürlüklü JPEG dışa aktarma.\nAki Studio Pro; 74 Look'un tamamını, Eğriler, Renk Karıştırıcı, Bölünmüş Tonlama, siyah beyaz karıştırıcı, perspektif ve lens düzeltme, vinyet, ışıma ve gren, 13 efekt, toplu düzenleme, LUT ve .aki Look içe aktarma, ayrıca PNG ve WebP dışa aktarma ekler.\nSatın almadan önce Pro Look'ları ve araçlarını kendi fotoğrafınızda deneyebilirsiniz. Kaydederken Aki Studio sizden Pro ister ya da Pro düzenlemeler olmadan bir kopya kaydetmenize izin verir.\nPro Aylık bir aboneliktir. Pro Ömür Boyu, her ülkede sunulmayan tek seferlik bir satın alımdır. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir. Abonelik, geçerli dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir ve hesabınızdan yenileme ücreti dönemin bitiminden önceki 24 saat içinde tahsil edilir. Aboneliği satın aldıktan sonra Apple Hesabı ayarlarından yönetin veya iptal edin. Satın Alımları Geri Yükle uygulamada bulunur.\n\nFOTOĞRAFLARINIZ SİZİN KALIR\nFotoğraflar ve düzenlemeler cihazınızda işlenir. Uygulama yalnızca seçtiğiniz fotoğrafları açar, orijinalinizi asla değiştirmez ve kişisel veri toplamaz.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Fotoğraf",
+    "düzenleyici"
+   ],
+   "02": [
+    "74 film",
+    "Look’u"
+   ],
+   "03": [
+    "Sürükle,",
+    "düzenle"
+   ],
+   "04": [
+    "Film",
+    "efektleri"
+   ],
+   "05": [
+    "Renk",
+    "Karıştırıcı"
+   ],
+   "06": [
+    "Toplu",
+    "düzenleme"
+   ],
+   "07": [
+    "Siyah",
+    "beyaz"
+   ],
+   "08": [
+    "Ton",
+    "eğrileri"
+   ],
+   "09": [
+    "Çerçeve ve",
+    "tarih damgası"
+   ],
+   "10": [
+    "Her aracı",
+    "bulun"
+   ]
+  },
+  "subs": {
+   "01": "Her fotoğrafa film rengi verin.",
+   "02": "Aki Cam’de sevdiğiniz Look’lar.",
+   "03": "Fotoğrafta kaydırın. Sağa gidince artar.",
+   "04": "Halation, ışık sızıntısı, toz ve dahası.",
+   "05": "Tek rengi değiştirin, diğerleri kalsın.",
+   "06": "Aynı anda dokuz fotoğrafa kadar düzenleyin.",
+   "07": "Derinliği olan altı monokrom Look.",
+   "08": "Eğriyi doğrudan fotoğrafa çizin.",
+   "09": "Fotoğrafınızı baskı gibi tamamlayın.",
+   "10": "“çok karanlık” yazın, çözümü bulun."
+  }
+ },
+ "uk": {
+  "name": "Aki Studio: Фоторедактор",
+  "subtitle": "Обробка фото, вінтаж-фільтри",
+  "promo": "Нове у 2.0: редагуйте, проводячи по фото. 74 плівкові стилі, 13 ефектів, криві, мікшер кольору, дата й правка до дев’яти фото разом. Без реклами.",
+  "description": "Aki Studio — фоторедактор для iPhone та iPad, який надає вашим фото кольорів плівки. Виберіть плівковий стиль, керуйте світлом і кольором одним диском і зберігайте в повній роздільності. Без реклами, без облікового запису, без стеження.\n\n74 ПЛІВКОВІ СТИЛІ\nВінтажні, кінематографічні, повсякденні та чорно-білі плівкові фільтри: アキ, リン, Film, Cinematic, Daily і B&W, а також двадцять чотири стилі для весни, літа, осені й зими. Кожен стиль сам підлаштовується під світло й колір вашого фото. Задайте його силу, поставте улюблені на початок і утримуйте фото, щоб побачити оригінал.\n\nПРАВКА ОДНИМ ДИСКОМ\nВиберіть інструмент і проведіть по фото: праворуч — більше, ліворуч — менше. Експозиція, Контраст, Світлі ділянки, Тіні, Теплота, Відтінок, Соковитість, Чіткість, Антисмуга, Різкість, Шумозаглушення та інше. Не знаєте, який інструмент потрібен? Напишіть, що бачите, наприклад «занадто темно», і «Знайти» покаже, що допоможе.\n\nКОЛІРНА КОРЕКЦІЯ\nМалюйте тонову криву прямо на фото. Торкніться кольору й змініть лише його за допомогою інструмента «Мікшер кольору». Забарвте тіні та світлі ділянки через «Тонування» або зробіть фото чорно-білим і задайте, наскільки світлим стане кожен колір.\n\n13 ЕФЕКТІВ ПЛІВКИ Й ОПТИКИ\nГалація, Серпанок, Засвітки, Опік плівки, Пил і подряпини, Інфрачервоний, Риб’яче око, Розмиття руху, Розмиття зумом, Колірна кайма, Анаморфні смуги, Зоряний фільтр і Газетний растр. Використовуйте кілька одразу. Розмиття руху й зуму може зберігати об’єкт зйомки різким.\n\nПАКЕТНА ОБРОБКА\nРедагуйте до дев’яти фото разом. Та сама правка застосовується до кожного, а кадрування, рамка й дата в кожного свої.\n\nРАМКИ Й ДАТА НА ФОТО\nДодайте білу або чорну облямівку, рамку як у миттєвого знімка чи штамп дати в кутку фото. Кадруйте під популярні формати, вирівнюйте горизонт і виправляйте нахилені будівлі.\n\nRAW І LUT\nВідкривайте підтримувані RAW і знімки на 48 Мп із «Фото» або «Файлів». З Pro можна імпортувати власні LUT .cube. Сумісність залежить від файлу й камери.\n\nBASIC І AKI STUDIO PRO\nBasic не потребує покупки: стилі Daily і B&W, налаштування світла, кольору й деталей, кадрування, рамки, штамп дати та експорт у JPEG у повній роздільності без водяного знака.\nAki Studio Pro додає всі 74 стилі, Криві, Мікшер кольору, Тонування, чорно-білий мікшер, корекцію перспективи й оптики, віньєтку, сяйво та зерно, 13 ефектів, пакетну обробку, імпорт LUT і стилів .aki та експорт у PNG і WebP.\nСтилі й інструменти Pro можна випробувати на власному фото до покупки. Під час збереження Aki Studio запропонує оформити Pro або зберегти копію без правок Pro.\nPro Monthly — це підписка. Pro Lifetime — одноразова покупка, доступна не в усіх країнах. Оплата стягується з вашого облікового запису Apple під час підтвердження покупки. Підписка поновлюється автоматично, якщо її не скасувати щонайменше за 24 години до кінця поточного періоду, і плата за поновлення стягується з облікового запису протягом 24 годин до завершення періоду. Після покупки керувати підпискою й скасувати її можна в параметрах облікового запису. «Відновити покупки» є в застосунку.\n\nВАШІ ФОТОГРАФІЇ ЗАЛИШАЮТЬСЯ ВАШИМИ\nФото й правки обробляються на вашому пристрої. Застосунок відкриває лише вибрані вами фото, ніколи не змінює оригінал і не збирає особисті дані.\n\nУмови використання: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Фото-",
+    "редактор"
+   ],
+   "02": [
+    "74 плівкові",
+    "стилі"
+   ],
+   "03": [
+    "Тягніть і",
+    "змінюйте"
+   ],
+   "04": [
+    "Плівкові",
+    "ефекти"
+   ],
+   "05": [
+    "Мікшер",
+    "кольору"
+   ],
+   "06": [
+    "Пакетна",
+    "обробка"
+   ],
+   "07": [
+    "Чорно-біле"
+   ],
+   "08": [
+    "Криві",
+    "тону"
+   ],
+   "09": [
+    "Рамки й",
+    "штамп дати"
+   ],
+   "10": [
+    "Знайдеться",
+    "все"
+   ]
+  },
+  "subs": {
+   "01": "Додайте кожному фото колір плівки.",
+   "02": "Улюблені стилі з Aki Cam.",
+   "03": "Ведіть по фото. Праворуч — сильніше.",
+   "04": "Галація, засвітки, пил та інше.",
+   "05": "Змініть один колір, не чіпаючи інші.",
+   "06": "До дев’яти фото одночасно.",
+   "07": "Шість монохромних стилів із глибиною.",
+   "08": "Малюйте криву прямо на фото.",
+   "09": "Завершіть фото, як справжній відбиток.",
+   "10": "Напишіть «занадто темно» — і готово."
+  }
+ },
+ "vi": {
+  "name": "Aki Studio: Chỉnh sửa ảnh",
+  "subtitle": "Filter film, bộ lọc ảnh cổ",
+  "promo": "Mới ở bản 2.0: kéo trên ảnh để chỉnh. 74 Look phim, 13 hiệu ứng, đường cong, bộ trộn màu, dấu ngày và chỉnh hàng loạt đến chín ảnh. Không quảng cáo.",
+  "description": "Aki Studio là ứng dụng chỉnh sửa ảnh cho iPhone và iPad, mang màu phim đến cho ảnh của bạn. Chọn một Look phim, tạo hình ánh sáng và màu sắc chỉ với một núm xoay, rồi lưu ở độ phân giải đầy đủ. Không quảng cáo, không tài khoản, không theo dõi.\n\n74 LOOK PHIM\nBộ lọc phim cổ điển, điện ảnh, hằng ngày và đen trắng: アキ, リン, Film, Cinematic, Daily và B&W, cùng hai mươi bốn Look cho mùa xuân, mùa hè, mùa thu và mùa đông. Mỗi Look tự điều chỉnh theo ánh sáng và màu sắc của ảnh. Đặt cường độ, đưa Look yêu thích lên đầu và giữ vào ảnh để xem bản gốc.\n\nCHỈNH SỬA VỚI MỘT NÚM XOAY\nChọn công cụ rồi kéo trên ảnh: sang phải là tăng, sang trái là giảm. Phơi sáng, tương phản, vùng sáng, vùng tối, độ ấm, sắc thái, độ rực màu, độ rõ nét, khử mù, làm nét, giảm nhiễu và hơn nữa. Không chắc cần công cụ nào? Gõ điều bạn thấy, chẳng hạn “tối quá”, và Tìm sẽ hiện những công cụ giúp được.\n\nCHỈNH MÀU\nVẽ đường cong ngay trên ảnh. Chạm vào một màu và chỉ đổi màu đó bằng Bộ trộn màu. Phủ màu cho vùng tối và vùng sáng bằng Chia tông màu, hoặc chuyển ảnh sang đen trắng và đặt độ sáng cho từng màu.\n\n13 HIỆU ỨNG PHIM VÀ ỐNG KÍNH\nHalation, Mist, Lọt sáng, Cháy phim, Bụi & vết xước, Hồng ngoại, Mắt cá, Mờ chuyển động, Mờ zoom, Viền màu, Vệt sáng anamorphic, Bộ lọc sao và Giấy báo. Dùng nhiều hiệu ứng cùng lúc. Mờ chuyển động và Mờ zoom có thể giữ chủ thể sắc nét.\n\nCHỈNH HÀNG LOẠT\nChỉnh đến chín ảnh cùng một lúc. Cùng một chỉnh sửa được áp dụng cho mọi ảnh, còn mỗi ảnh giữ phần cắt, khung và ngày riêng.\n\nKHUNG VÀ DẤU NGÀY\nThêm viền trắng hoặc đen, khung lấy liền hoặc dấu ngày ở góc ảnh. Cắt theo các tỷ lệ thông dụng, chỉnh thẳng đường chân trời và sửa các tòa nhà bị nghiêng.\n\nRAW VÀ LUT\nMở ảnh RAW được hỗ trợ và ảnh 48 MP từ Ảnh hoặc Tệp. Với Pro, nhập LUT .cube của riêng bạn. Khả năng tương thích tệp và máy ảnh có thể khác nhau.\n\nBASIC VÀ AKI STUDIO PRO\nBasic không cần mua. Gói gồm các Look Daily và B&W, chỉnh ánh sáng, màu sắc và chi tiết, Cắt, Khung, dấu ngày, cùng xuất JPEG độ phân giải đầy đủ không có hình mờ.\nAki Studio Pro bổ sung cả 74 Look, Đường cong, Bộ trộn màu, Chia tông màu, Trộn đen trắng, chỉnh phối cảnh và ống kính, tối viền, quầng vùng sáng và hạt phim, 13 hiệu ứng, chỉnh hàng loạt, nhập LUT và Look .aki, cùng xuất PNG và WebP.\nBạn có thể thử các Look và công cụ Pro trên ảnh của chính mình trước khi mua. Khi lưu, Aki Studio sẽ đề nghị Pro, hoặc cho phép bạn lưu một bản sao không có các chỉnh sửa Pro.\nPro Hàng tháng là gói đăng ký. Pro Trọn đời là gói mua một lần và không có ở mọi quốc gia. Khoản thanh toán được tính vào Tài khoản Apple của bạn khi xác nhận mua. Gói đăng ký tự động gia hạn trừ khi bị hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại, và tài khoản của bạn bị tính phí gia hạn trong vòng 24 giờ trước khi kỳ kết thúc. Quản lý hoặc hủy trong Cài đặt Tài khoản Apple sau khi mua. Có thể dùng Khôi phục giao dịch mua trong ứng dụng.\n\nẢNH CỦA BẠN VẪN LÀ CỦA BẠN\nẢnh và các chỉnh sửa được xử lý trên thiết bị của bạn. Ứng dụng chỉ mở những ảnh bạn chọn, không bao giờ thay đổi bản gốc và không thu thập dữ liệu cá nhân.\n\nĐiều khoản sử dụng: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nChính sách quyền riêng tư: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Chỉnh",
+    "sửa ảnh"
+   ],
+   "02": [
+    "74 Look",
+    "màu phim"
+   ],
+   "03": [
+    "Kéo để",
+    "chỉnh"
+   ],
+   "04": [
+    "Hiệu ứng",
+    "phim"
+   ],
+   "05": [
+    "Bộ trộn",
+    "màu"
+   ],
+   "06": [
+    "Chỉnh",
+    "hàng loạt"
+   ],
+   "07": [
+    "Đen",
+    "trắng"
+   ],
+   "08": [
+    "Đường",
+    "cong"
+   ],
+   "09": [
+    "Khung &",
+    "dấu ngày"
+   ],
+   "10": [
+    "Tìm mọi",
+    "công cụ"
+   ]
+  },
+  "subs": {
+   "01": "Mang màu phim đến mọi bức ảnh.",
+   "02": "Những Look bạn yêu thích ở Aki Cam.",
+   "03": "Vuốt trên ảnh. Sang phải là tăng.",
+   "04": "Thêm Halation, lọt sáng, bụi và hơn nữa.",
+   "05": "Đổi một màu, giữ nguyên các màu khác.",
+   "06": "Chỉnh đến chín ảnh cùng một lúc.",
+   "07": "Sáu Look đơn sắc có chiều sâu.",
+   "08": "Vẽ đường cong ngay trên ảnh của bạn.",
+   "09": "Hoàn thiện ảnh như một tấm in.",
+   "10": "Gõ “tối quá” để có cách sửa phù hợp."
+  }
+ },
+ "zh-hans": {
+  "name": "Aki Studio: 照片编辑与修图",
+  "subtitle": "胶片滤镜、复古调色、批量修图",
+  "promo": "2.0 全新功能：在照片上拖动即可修图。74 款胶片风格、13 种特效、曲线、颜色混合器、日期戳，最多九张照片批量编辑。无广告。",
+  "description": "Aki Studio 是适用于 iPhone 和 iPad 的照片编辑器，让你的照片拥有胶片的色彩。选一款胶片风格，用一个转盘塑造光影与色彩，再以完整分辨率存储。无广告，无需账户，无追踪。\n\n74 款胶片风格\n复古、电影感、日常和黑白胶片滤镜：アキ、リン、Film、Cinematic、Daily 和 B&W，另有春、夏、秋、冬二十四款风格。每款风格都会根据照片的光线和色彩自动调整。你可以设置强度，把喜欢的风格排在前面，按住照片即可查看原片。\n\n一个转盘完成编辑\n选择工具，在照片上拖动：向右增强，向左减弱。曝光、对比度、高光、阴影、色温、色调、自然饱和度、清晰度、去朦胧、锐化、降噪等等。不确定该用哪个工具？输入你看到的问题，例如“太暗”，“查找”会显示能帮上忙的工具。\n\n调色\n直接在照片上画出曲线。用颜色混合器触摸某种颜色，只改变这一种颜色。用分离色调为阴影和高光着色，或将照片转为黑白，并设定每种颜色呈现的明暗。\n\n13 种胶片与镜头特效\n光晕、柔雾、漏光、胶片灼烧、灰尘与划痕、红外、鱼眼、动态模糊、变焦模糊、色边、变形光条、星芒镜和报纸网点。可以同时使用多种。动态模糊和变焦模糊可以让主体保持清晰。\n\n批量编辑\n最多同时编辑九张照片。同样的编辑应用到每张照片，每张照片各自保留裁剪、边框和日期。\n\n边框与日期戳\n添加白色或黑色边框、即影边框，或在照片角落加上日期戳。裁剪为常用比例、拉直地平线、校正倾斜的建筑。\n\nRAW 与 LUT\n从“照片”或“文件”打开受支持的 RAW 照片和 4800 万像素图像。使用 Pro 可导入你自己的 .cube LUT。文件与相机的兼容性因机型而异。\n\nBASIC 与 AKI STUDIO PRO\nBasic 无需购买。它包含 Daily 和 B&W 风格、光线、颜色与细节调整、裁剪、边框、日期戳，还支持无水印的完整分辨率 JPEG 导出。\nAki Studio Pro 新增全部 74 款风格、曲线、颜色混合器、分离色调、黑白混合器、透视与镜头校正、晕影、高光辉光和颗粒、13 种特效、批量编辑、LUT 与 .aki 风格导入，以及 PNG 和 WebP 导出。\n购买前，你可以先用自己的照片试用 Pro 风格和工具。存储时，Aki Studio 会提示你获取 Pro，也可以让你存储一份不含 Pro 编辑的副本。\nPro 月度是订阅项目。Pro 终身版为一次性购买，并非所有国家和地区都提供。款项将在确认购买时，从你的 Apple 账户中扣除。订阅会自动续期，除非在当前订阅期结束前至少 24 小时取消；续期费用将在订阅期结束前 24 小时内收取。购买后，你可以在“账户设置”中管理或取消订阅。App 内提供“恢复购买”。\n\n你的照片，始终属于你\n照片和编辑均在你的设备上处理。App 只会打开你选择的照片，绝不改动原图，也不收集个人数据。\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "照片",
+    "编辑器"
+   ],
+   "02": [
+    "74 款",
+    "胶片风格"
+   ],
+   "03": [
+    "拖动",
+    "即修图"
+   ],
+   "04": [
+    "胶片",
+    "特效"
+   ],
+   "05": [
+    "颜色",
+    "混合器"
+   ],
+   "06": [
+    "批量",
+    "修图"
+   ],
+   "07": [
+    "黑白"
+   ],
+   "08": [
+    "色调",
+    "曲线"
+   ],
+   "09": [
+    "边框与",
+    "日期戳"
+   ],
+   "10": [
+    "工具",
+    "一搜即得"
+   ]
+  },
+  "subs": {
+   "01": "给每张照片胶片的色彩。",
+   "02": "你在 Aki Cam 喜爱的那些风格。",
+   "03": "在照片上滑动，向右更强。",
+   "04": "添加光晕、漏光、灰尘等效果。",
+   "05": "只改一种颜色，其他保持不变。",
+   "06": "一次最多编辑九张照片。",
+   "07": "六款有层次感的黑白风格。",
+   "08": "直接在照片上画出曲线。",
+   "09": "像冲印照片一样完成作品。",
+   "10": "输入“太暗”，找到合适的解决办法。"
+  }
+ },
+ "zh-hant": {
+  "name": "Aki Studio: 照片編輯與修圖",
+  "subtitle": "底片濾鏡、復古調色、批次修圖",
+  "promo": "2.0 全新登場：在照片上拖曳即可修圖。74 款底片風格、13 種效果、曲線、色彩混合器、日期戳，最多九張照片批次編輯。無廣告。",
+  "description": "Aki Studio 是適用於 iPhone 和 iPad 的照片編輯器，讓你的照片擁有底片的色彩。選一款底片風格，用一個轉盤塑造光影與色彩，再以完整解析度儲存。無廣告、無需帳號、無追蹤。\n\n74 款底片風格\n復古、電影感、日常和黑白底片濾鏡：アキ、リン、Film、Cinematic、Daily 和 B&W，另有春、夏、秋、冬二十四款風格。每款風格都會依照照片的光線與色彩自動調整。你可以設定強度，把喜愛的風格排在前面，按住照片即可查看原始照片。\n\n一個轉盤完成編輯\n選擇工具，在照片上拖曳：向右增強，向左減弱。曝光度、對比、亮部、陰影、色溫、色調、自然飽和度、清晰度、去朦朧、銳利化、降噪等等。不確定該用哪個工具？輸入你看到的問題，例如「太暗」，「尋找」就會顯示能幫上忙的工具。\n\n調色\n直接在照片上畫出曲線。用色彩混合器觸碰某種顏色，只改變那一種顏色。用分離色調為陰影和亮部上色，或將照片轉為黑白，並設定每種顏色呈現的明暗。\n\n13 種底片與鏡頭效果\n光暈、柔霧、漏光、底片燒灼、灰塵與刮痕、紅外線、魚眼、動態模糊、變焦模糊、色邊、變形光條、星芒鏡和報紙網點。可同時使用多種。動態模糊和變焦模糊可讓主體保持清晰。\n\n批次編輯\n最多同時編輯九張照片。相同的編輯套用到每張照片，每張照片各自保留裁切、邊框和日期。\n\n邊框與日期戳\n加上白色或黑色邊框、拍立得邊框，或在照片角落加上日期戳。裁切成常用比例、拉直地平線、校正傾斜的建築物。\n\nRAW 與 LUT\n從「照片」或「檔案」開啟支援的 RAW 照片和 48 MP 影像。使用 Pro 可匯入你自己的 .cube LUT。檔案與相機相容性可能有所不同。\n\nBASIC 與 AKI STUDIO PRO\nBasic 無需購買。內含 Daily 和 B&W 風格、光線、色彩與細節調整、裁切、邊框、日期戳，以及無浮水印的完整解析度 JPEG 匯出。\nAki Studio Pro 加入全部 74 款風格、曲線、色彩混合器、分離色調、黑白混合器、透視與鏡頭校正、暗角、亮部光暈和顆粒、13 種效果、批次編輯、LUT 與 .aki 風格匯入，以及 PNG 和 WebP 匯出。\n購買前，你可以先用自己的照片試用 Pro 風格與工具。儲存時，Aki Studio 會提示你使用 Pro，或讓你儲存不含 Pro 編輯的副本。\nPro 每月為訂閱項目。Pro 終身版為一次性購買，並非所有國家或地區皆提供。款項會在確認購買時，從你的 Apple 帳號扣款。訂閱會自動續訂，除非在目前訂閱期結束前至少 24 小時取消；續訂費用會在目前訂閱期結束前 24 小時內從你的帳號扣款。購買後，可在「Apple 帳號設定」中管理或取消訂閱。App 內提供「回復購買項目」。\n\n你的照片，始終屬於你\n照片和編輯內容皆在你的裝置上處理。App 只會開啟你選擇的照片，絕不更動原始照片，也不會收集個人資料。\n\n使用條款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策：https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "照片",
+    "編輯器"
+   ],
+   "02": [
+    "74 款",
+    "底片風格"
+   ],
+   "03": [
+    "拖曳",
+    "即修圖"
+   ],
+   "04": [
+    "底片",
+    "特效"
+   ],
+   "05": [
+    "色彩",
+    "混合器"
+   ],
+   "06": [
+    "批次",
+    "修圖"
+   ],
+   "07": [
+    "黑白"
+   ],
+   "08": [
+    "色調",
+    "曲線"
+   ],
+   "09": [
+    "邊框與",
+    "日期戳"
+   ],
+   "10": [
+    "工具",
+    "一搜就到"
+   ]
+  },
+  "subs": {
+   "01": "給每張照片底片的色彩。",
+   "02": "你在 Aki Cam 喜愛的那些風格。",
+   "03": "在照片上滑動，向右更強。",
+   "04": "加入光暈、漏光、灰塵等效果。",
+   "05": "只改一種顏色，其他保持不變。",
+   "06": "一次最多編輯九張照片。",
+   "07": "六款有層次感的黑白風格。",
+   "08": "直接在照片上畫出曲線。",
+   "09": "像沖印照片一樣完成作品。",
+   "10": "輸入「太暗」，找到合適的解決方法。"
+  }
+ },
+ "es-mx": {
+  "name": "Aki Studio: Editor de fotos",
+  "subtitle": "Editar fotos, filtros vintage",
+  "promo": "Nuevo en 2.0: desliza sobre tu foto para editarla. 74 Looks de película, 13 efectos, curvas, mezclador de color, sello de fecha y lotes de 9 fotos. Sin anuncios.",
+  "description": "Aki Studio es un editor de fotos para iPhone y iPad que da a tus fotos el color de la película. Elige un Look de película, da forma a la luz y al color con una sola rueda y guarda en resolución completa. Sin anuncios, sin cuenta, sin rastreo.\n\n74 LOOKS DE PELÍCULA\nFiltros de película vintage, cinematográficos, para el día a día y en blanco y negro: アキ, リン, Film, Cinematic, Daily y B&W, además de veinticuatro Looks para primavera, verano, otoño e invierno. Cada Look se ajusta a la luz y el color de tu foto. Elige su intensidad, pon primero tus favoritos y mantén presionada la foto para ver el original.\n\nEDITA CON UNA SOLA RUEDA\nElige una herramienta y desliza sobre tu foto: a la derecha es más; a la izquierda, menos. Exposición, contraste, altas luces, sombras, calidez, matiz, vibranza, claridad, neblina, nitidez, reducción de ruido y más. ¿No sabes qué herramienta necesitas? Escribe lo que ves, por ejemplo “muy oscura”, y Buscar te muestra lo que ayuda.\n\nGRADACIÓN DE COLOR\nDibuja la curva de tono sobre la propia foto. Toca un color y cambia solo ese color con el Mezclador de color. Tiñe las sombras y las altas luces con Virado dividido, o pasa una foto a blanco y negro y decide lo claro que queda cada color.\n\n13 EFECTOS DE PELÍCULA Y OBJETIVO\nHalación, Mist, Fugas de luz, Quemado, Polvo y rayones, Infrarrojo, Ojo de pez, Blur de movimiento, Blur de zoom, Bordes de color, Destellos anamórficos, Filtro estrella y Papel prensa. Usa varios a la vez. El Blur de movimiento y el Blur de zoom pueden mantener nítido tu sujeto.\n\nEDICIÓN POR LOTES\nEdita hasta nueve fotos juntas. La misma edición se aplica a cada foto, y cada una conserva su propio recorte, marco y fecha.\n\nMARCOS Y SELLO DE FECHA\nAgrega un borde blanco o negro, un marco de foto instantánea o un sello de fecha en una esquina de tu foto. Recorta a las proporciones habituales, endereza el horizonte y corrige los edificios inclinados.\n\nRAW Y LUT\nAbre fotos RAW compatibles e imágenes de 48 MP desde Fotos o Archivos. Importa tus propios LUT .cube con Pro. La compatibilidad de archivos y cámaras varía.\n\nBASIC Y AKI STUDIO PRO\nBasic no requiere ninguna compra: Looks Daily y B&W, ajustes de luz, color y detalle, recorte, marcos, sello de fecha y exportación a JPEG en resolución completa sin marca de agua.\nAki Studio Pro agrega los 74 Looks, Curvas, Mezclador de color, Virado dividido, el Mezclador B/N, la corrección de perspectiva y de objetivo, viñeteado, resplandor y grano, los 13 efectos, edición por lotes, importación de LUT y Looks .aki, y exportación a PNG y WebP.\nPuedes probar los Looks y herramientas Pro con tu propia foto antes de comprar. Al guardar, Aki Studio te pide Pro o te deja guardar una copia sin las ediciones Pro.\nPro Mensual es una suscripción. Pro Lifetime es una compra única que no se ofrece en todos los países. El pago se carga a tu cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente a menos que se cancele al menos 24 horas antes del final del periodo actual, y se cobra la renovación en las 24 horas previas al final del periodo. Adminístrala o cancélala en la configuración de la cuenta después de la compra. Restaurar compras está disponible en la app.\n\nTUS FOTOGRAFÍAS SIGUEN SIENDO TUYAS\nLas fotos y las ediciones se procesan en tu dispositivo. La app solo abre las fotos que eliges, nunca cambia tu original y no recopila datos personales.\n\nCondiciones de uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Editor",
+    "de fotos"
+   ],
+   "02": [
+    "74 Looks",
+    "de película"
+   ],
+   "03": [
+    "Desliza",
+    "y edita"
+   ],
+   "04": [
+    "Efectos",
+    "de película"
+   ],
+   "05": [
+    "Mezclador",
+    "de color"
+   ],
+   "06": [
+    "Edición",
+    "por lotes"
+   ],
+   "07": [
+    "Blanco",
+    "y negro"
+   ],
+   "08": [
+    "Curvas",
+    "de tono"
+   ],
+   "09": [
+    "Marcos y",
+    "sello de fecha"
+   ],
+   "10": [
+    "Busca tu",
+    "herramienta"
+   ]
+  },
+  "subs": {
+   "01": "Dale a cada foto color de película.",
+   "02": "Los mismos Looks que te gustan en Aki Cam.",
+   "03": "Desliza sobre la foto. A la derecha, más.",
+   "04": "Halación, fugas de luz, polvo y más.",
+   "05": "Cambia un color y deja el resto igual.",
+   "06": "Edita hasta nueve fotos a la vez.",
+   "07": "Seis Looks monocromos con mucha profundidad.",
+   "08": "Dibuja la curva sobre la propia foto.",
+   "09": "Termina tu foto como una impresión.",
+   "10": "Escribe “muy oscura” y halla la solución."
+  }
+ },
+ "fr-ca": {
+  "name": "Aki Studio: Retouche photo",
+  "subtitle": "Filtres vintage et argentiques",
+  "promo": "Nouveauté 2.0 : glissez sur la photo pour la retoucher. 74 Looks argentiques, 13 effets, courbes, mixeur de couleurs, date incrustée, lots de 9 photos. Sans pub.",
+  "description": "Aki Studio est un éditeur photo pour iPhone et iPad qui donne à vos photos les couleurs de l'argentique. Choisissez un Look argentique, sculptez lumière et couleurs avec une seule molette et enregistrez en pleine résolution. Aucune publicité, aucun compte, aucun suivi.\n\n74 LOOKS ARGENTIQUES\nDes filtres argentiques vintage, cinéma, quotidiens et noir et blanc : アキ, リン, Film, Cinematic, Daily et B&W, plus vingt-quatre Looks pour le printemps, l'été, l'automne et l'hiver. Chaque Look s'ajuste à la lumière et aux couleurs de votre photo. Réglez son intensité, placez vos favoris en premier et maintenez la photo pour voir l'original.\n\nRETOUCHEZ AVEC UNE SEULE MOLETTE\nChoisissez un outil et glissez sur votre photo : à droite, c'est plus ; à gauche, c'est moins. Exposition, contraste, hautes lumières, ombres, chaleur, teinte, vibrance, clarté, anti-voile, netteté, réduction du bruit et plus encore. Vous ne savez pas quel outil choisir ? Écrivez ce que vous voyez, par exemple « trop sombre », et Chercher vous montre ce qui peut aider.\n\nÉTALONNAGE DES COULEURS\nDessinez la courbe de tonalité directement sur votre photo. Touchez une couleur et ne modifiez qu'elle avec le Mixeur de couleurs. Teintez les ombres et les hautes lumières avec Virage partiel, ou passez une photo en noir et blanc et réglez la clarté de chaque couleur.\n\n13 EFFETS DE PELLICULE ET D'OBJECTIF\nHalation, Brume, Fuites de lumière, Brûlure film, Poussière et rayures, Infrarouge, Fisheye, Flou de mouvement, Flou de zoom, Franges colorées, Traînées anamorphiques, Filtre étoile et Papier journal. Utilisez-en plusieurs à la fois. Les flous de mouvement et de zoom peuvent garder votre sujet net.\n\nRETOUCHE PAR LOT\nRetouchez jusqu'à neuf photos ensemble. La même retouche s'applique à chaque photo, et chacune garde son recadrage, son cadre et sa date.\n\nCADRES ET DATE INCRUSTÉE\nAjoutez une bordure blanche ou noire, un cadre instantané ou une date incrustée dans un coin de votre photo. Recadrez aux formats courants, redressez l'horizon et corrigez les bâtiments qui penchent.\n\nRAW ET LUT\nOuvrez les photos RAW prises en charge et les images de 48 Mpx depuis Photos ou Fichiers. Importez vos propres LUT .cube avec Pro. La compatibilité des fichiers et des appareils photo varie.\n\nBASIQUE ET AKI STUDIO PRO\nBasique ne nécessite aucun achat : les Looks Daily et B&W, les réglages de lumière, de couleur et de détail, le recadrage, les cadres, la date incrustée et l'export JPEG pleine résolution sans filigrane.\nAki Studio Pro ajoute les 74 Looks, Courbes, Mixeur de couleurs, Virage partiel, le Mixeur N&B, la correction de perspective et d'objectif, le vignettage, la lueur et le grain, les 13 effets, la retouche par lot, l'import de LUT et de Looks .aki, et l'export PNG et WebP.\nEssayez les Looks et outils Pro sur votre propre photo avant d'acheter. Au moment d'enregistrer, Aki Studio propose Pro ou vous laisse enregistrer une copie sans les retouches Pro.\nPro Mensuel est un abonnement. Pro à vie est un achat unique, non proposé dans tous les pays. Le paiement est débité de votre compte Apple à la confirmation de l'achat. Un abonnement se renouvelle automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours ; le renouvellement est débité dans les 24 heures précédant la fin de la période. Gérez ou annulez-le dans les réglages du compte après l'achat. Restaurer les achats est disponible dans l'app.\n\nVOS PHOTOGRAPHIES VOUS APPARTIENNENT\nLes photos et les retouches sont traitées sur votre appareil. L'app n'ouvre que les photos que vous choisissez, ne modifie jamais votre original et ne collecte aucune donnée personnelle.\n\nConditions d'utilisation : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité : https://akiaruki.github.io/aki-studio/privacy.html",
+  "heads": {
+   "01": [
+    "Éditeur",
+    "photo"
+   ],
+   "02": [
+    "74 Looks",
+    "argentiques"
+   ],
+   "03": [
+    "Glissez,",
+    "retouchez"
+   ],
+   "04": [
+    "Effets",
+    "argentiques"
+   ],
+   "05": [
+    "Mixeur de",
+    "couleurs"
+   ],
+   "06": [
+    "Retouche",
+    "par lot"
+   ],
+   "07": [
+    "Noir et",
+    "blanc"
+   ],
+   "08": [
+    "Courbes de",
+    "tonalité"
+   ],
+   "09": [
+    "Cadres et",
+    "date incrustée"
+   ],
+   "10": [
+    "Trouvez",
+    "chaque outil"
+   ]
+  },
+  "subs": {
+   "01": "Des couleurs argentiques pour chaque photo.",
+   "02": "Les mêmes Looks que vous aimez dans Aki Cam.",
+   "03": "Glissez sur la photo. À droite, c’est plus.",
+   "04": "Halation, fuites de lumière, poussière, etc.",
+   "05": "Changez une couleur sans toucher aux autres.",
+   "06": "Retouchez jusqu’à neuf photos à la fois.",
+   "07": "Six Looks monochromes d’une vraie profondeur.",
+   "08": "Dessinez la courbe directement sur la photo.",
+   "09": "La touche finale, comme sur un tirage.",
+   "10": "Tapez « trop sombre » et trouvez la solution."
+  }
+ }
+}
