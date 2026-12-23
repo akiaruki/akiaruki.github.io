@@ -10,7 +10,13 @@ addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 24), { 
 
 /* the windows: one is open; until someone chooses, they take turns */
 let at = 0, mine = false, seen = true, left = 0;
-function show(i) { at = i; left = 0; worlds.forEach((w, k) => { const on = k === i; w.classList.toggle('open', on); $('.tap', w).setAttribute('aria-expanded', String(on)); }); }
+function show(i) { at = i; left = 0; worlds.forEach((w, k) => { const on = k === i; w.classList.toggle('open', on); $('.tap', w).setAttribute('aria-expanded', String(on)); }); alive(worlds[i]); }
+/* Oyasumi's scenes start to move when its window opens (silent pictures, loaded only then) */
+function alive(w) {
+  if (w.dataset.w !== 'oyasumi' || w.dataset.live || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
+  w.dataset.live = '1';
+  w.querySelectorAll('img[src*="/scene-"]').forEach((m) => { const n = new Image(); n.onload = () => { m.src = n.src; }; n.src = m.getAttribute('src').replace('/scene-', '/live-'); });
+}
 worlds.forEach((w, i) => { $('.tap', w).onclick = () => { mine = true; show(i); }; });
 let x0 = null; row.addEventListener('pointerdown', (e) => { x0 = e.pointerType === 'touch' ? e.clientX : null; }); row.addEventListener('pointerup', (e) => { if (x0 !== null && Math.abs(e.clientX - x0) > 60) { mine = true; show((at + (e.clientX < x0 ? 1 : worlds.length - 1)) % worlds.length); } x0 = null; });
 new IntersectionObserver((es) => { seen = es[0].isIntersecting; }, { threshold: .4 }).observe(row);

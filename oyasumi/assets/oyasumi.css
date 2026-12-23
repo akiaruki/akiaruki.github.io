@@ -187,6 +187,34 @@ h2{font:600 clamp(30px,6vw,44px)/1.1 var(--display);letter-spacing:-.03em;text-w
 .credits li{padding:14px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line)}
 .credits b{display:block;color:var(--cream);font-weight:600}
 
+/* ---------- the first screen fills the window; nothing of the next section shows ---------- */
+.soon{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;font:600 17px/1 var(--display);letter-spacing:-.01em;color:var(--night);background:var(--gold)}
+.phone.main{background:var(--night-2) url(scene-distant-fireworks.webp) center/100% 100%;image-rendering:pixelated}
+.land .top{height:66px;padding-top:10px}
+.land .hero{display:grid;height:calc(100vh - 66px);height:calc(100svh - 66px);min-height:620px;padding:clamp(14px,3svh,40px) 0 clamp(18px,4svh,48px)}
+.land .hero>.wrap{height:100%;min-height:0}
+.land .phone{container-type:inline-size}
+@container (max-width:205px){.chip{left:8px;right:8px;bottom:9px;padding:7px 10px;font-size:12px;justify-content:center}.chip .heart{display:none}}
+@media (max-width:1099.9px){
+  .land .hero-grid{grid-template-rows:auto minmax(0,1fr);gap:clamp(18px,3.4svh,44px)}
+  .land h1{font-size:clamp(36px,min(10vw,6.4svh),68px);margin-top:12px}
+  .land .lead{margin-top:12px;font-size:clamp(16px,2.2vw,19px);line-height:1.5}.land .cta{margin-top:18px;gap:10px}
+  .land .trio{height:100%;max-height:560px;align-items:center;min-height:0}
+  .land .phone{width:auto;height:100%;aspect-ratio:216/444;border-radius:26px}.land .phone.side{height:86%;margin-top:0}
+  .land .phone img{width:100%;height:100%}
+}
+@media (min-width:1100px){.land .hero-grid{align-content:center}}
+@media (max-width:1099.9px) and (max-height:700px){.land .hero{min-height:540px}.land .hero .eyebrow{display:none}.land h1{margin-top:4px}}
+@container (max-width:150px){.chip svg{display:none}.chip{font-size:11px;padding:6px 4px}}
+@media (min-width:1360px) and (min-height:800px){
+  .land .phone{width:270px;height:555px}.land .phone img{width:100%;height:100%}
+  .land .hero-grid,.land .top{max-width:1320px}.land h1{font-size:62px}.land .lead{font-size:20px}
+}
+@media (min-width:1700px) and (min-height:980px){
+  .land .phone{width:324px;height:666px;border-radius:36px}
+  .land .hero-grid,.land .top{max-width:1600px}.land h1{font-size:78px}.land .lead{font-size:22px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .stars::before,.stars::after{animation:none}

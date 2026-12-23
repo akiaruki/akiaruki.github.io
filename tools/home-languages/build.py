@@ -4,7 +4,7 @@ Aki Gazette is off this page until its update after Christmas 2026 (owner, 23 De
 The portfolio is not part of this page (owner, 23 Dec 2026). No version numbers. Usage: python tools/home-languages/build.py"""
 import html, json, os, re
 
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); SITE = "https://akiaruki.github.io"; DATE = "2026-12-24"; V = "20261224d"; GAZETTE = False
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); SITE = "https://akiaruki.github.io"; DATE = "2026-12-24"; V = "20261224e"; GAZETTE = False
 load = lambda p: json.load(open(os.path.join(HERE, p), encoding="utf-8"))
 T, C, D, HL = load("text.json"), load("../aki-camera-languages/text.json"), load("../aki-studio-languages/text.json"), load("../aki-studio-languages/headline.json")
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"], "no": ["no", "nb"], "zh-hans": ["zh-Hans", "zh-CN", "zh-SG"], "zh-hant": ["zh-Hant", "zh-TW", "zh-HK"]}
