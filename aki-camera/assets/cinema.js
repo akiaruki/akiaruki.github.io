@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-// Aki Cam 3.3.1. Independent scene and guided tour clocks.
+// Independent scene and guided tour clocks.
 const one = s => document.querySelector(s);
 const nav = one('.top'), menu = one('.menu'), cover = one('.opening');
 const prefs = matchMedia('(prefers-reduced-motion: reduce)');
@@ -21,10 +21,10 @@ addEventListener('scroll',scroll,{passive:true}); scroll();
 const page = window.AKI_PAGE;                      // a page in another language brings its own names
 const path = (document.documentElement.dataset.base||'')+'assets/cam331/';
 const scenes = [
-  ['kyoto','Kyoto, Japan','黄金 Kogane','Your first frame.','Choose a Look and see its color before you shoot. The guide in 3.3.1 introduces each control in turn.'],
+  ['kyoto','Kyoto, Japan','黄金 Kogane','Your first frame.','Choose a Look and see its color before you shoot. The camera guide introduces each control in turn.'],
   ['fuji','Fujiyoshida, Japan','Golden grids','Frame it your way.','Pick from nine composition guides. With Adjustable, hold a grid line and drag it to fit the scene.'],
   ['train','Kamakura, Japan','Handy ’96','Roll the tape.','Switch to Video and choose a camcorder. Ten sets pair retro color with a recording light, counter and tape sound.'],
-  ['stars','Okinawa, Japan','Astro guide','Stay after dark.','Use the sky guide to find the Milky Way. Pro can stack stars or trace their trails. Version 3.3.1 brings Astro to every rear lens.']
+  ['stars','Okinawa, Japan','Astro guide','Stay after dark.','Use the sky guide to find the Milky Way. Pro can stack stars or trace their trails. Astro works on every rear lens.']
 ];
 if (page) page.scenes.forEach(([place,name],i) => { scenes[i][1]=place; scenes[i][2]=name; });
 const selector = [...document.querySelectorAll('.picker button')], cycle = one('.cycle');

@@ -62,7 +62,7 @@ def page(slug):
     looks_word = t["Looks"]; note = f'<p class="note">{e(x["note_sketch"])}</p>'
     icon = grab(EN, '<svg viewBox="0 0 24 24" width="18" height="18"', "</svg>")
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": d["name"], "alternateName": "Aki Cam", "operatingSystem": "iOS", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Camera",
-          "url": canon, "inLanguage": LANG.get(slug, slug), "installUrl": "https://apps.apple.com/app/id6825324464", "image": f"{SITE}/aki-camera/assets/cam331/cover.jpg", "description": d["promo"],
+          "url": canon, "inLanguage": LANG.get(slug, slug), "installUrl": "https://apps.apple.com/app/id6825324464", "image": f"{SITE}/aki-camera/assets/share.jpg", "description": d["promo"],
           "featureList": [d["looks"], d["camcorder"], d["astro"], d["lens"]], "author": {"@type": "Organization", "name": "Aki", "url": f"{SITE}/aki-camera/"}}
     cfg = {"scenes": [[place("Kyoto"), "黄金 Kogane"], [place("Fujiyoshida"), t["Grid"]], [place("Kamakura"), "Handy ’96"], [place("Okinawa"), "Astro"]],
            "stage": [[looks_word, "雪明り Yukiakari"], ["Astro", ""], [t["Camcorder"], "Handy ’96"], [looks_word, "アキ 黄金 Kogane"]], "pause": t["Pause"], "play": t["Play"], "menu": x["menu"], "close": t["Close"]}
@@ -229,7 +229,7 @@ def page(slug):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(d["promo"])}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE}/aki-camera/assets/cam331/cover.jpg">
+<meta property="og:image" content="{SITE}/aki-camera/assets/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">

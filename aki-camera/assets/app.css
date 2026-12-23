@@ -349,7 +349,7 @@ section{position:relative}
 }
 @media print{.top,.skip,.stage{display:none}}
 
-/* Aki Cam 3.3.1 • opening sequence */
+/* opening sequence */
 @font-face{font-family:"Cormorant";src:url(fonts/cormorant-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
 :root{--bar:76px;--sec:clamp(74px,7.6vw,125px);--edge:max(6vw, (100vw - 1440px)/2);--amber:#ffd091;--amber-soft:#ffc78714;--amber-line:#ffc78745;--max:1360px;--ink:#fffdf8;--ink-2:#c1bfbb;--ink-3:#a5a29e;--bg:#0b0b0c;--display:"Inter Display","Inter",sans-serif}
 .top{padding-inline:var(--edge);background:transparent;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .35s,box-shadow .35s;justify-content:space-between;gap:12px}
