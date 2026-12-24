@@ -4,7 +4,7 @@ Aki Gazette is off this page until its update after Christmas 2026 (owner, 23 De
 The portfolio is not part of this page (owner, 23 Dec 2026). No version numbers. Usage: python tools/home-languages/build.py"""
 import html, json, os, re
 
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); SITE = "https://akiaruki.github.io"; DATE = "2026-12-24"; V = "20261224g"; GAZETTE = False
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); SITE = "https://akiaruki.github.io"; DATE = "2026-12-24"; V = "20261224h"; GAZETTE = False
 load = lambda p: json.load(open(os.path.join(HERE, p), encoding="utf-8"))
 T, C, D, HL = load("text.json"), load("../aki-camera-languages/text.json"), load("../aki-studio-languages/text.json"), load("../aki-studio-languages/headline.json")
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"], "no": ["no", "nb"], "zh-hans": ["zh-Hans", "zh-CN", "zh-SG"], "zh-hant": ["zh-Hant", "zh-TW", "zh-HK"]}
@@ -51,7 +51,7 @@ def page(s):
          ("gazette", "Aki Gazette", "/aki-gazette/", "/aki-gazette/app-icon.png", t["gh"], t["gp"], badge(6820899142, "Aki Gazette"),
           '<div class="bg sheets" aria-hidden="true"><img src="/aki-gazette/composition-cover-480.webp" width="480" height="600" loading="lazy" alt=""><img src="/aki-gazette/composition-quiet-480.webp" width="480" height="600" loading="lazy" alt=""><img src="/aki-gazette/composition-angular-480.webp" width="480" height="600" loading="lazy" alt=""></div>',
           '<div class="ph device"><img src="/shared/home/gazette.webp" width="600" height="1304" loading="lazy" alt="Aki Gazette, iPhone"></div>'),
-         ("oyasumi", "Oyasumi", "/oyasumi/", "/oyasumi/assets/app-icon.webp?v=1", t["oh"], t["op"], "",     # not on the App Store yet: no badge
+         ("oyasumi", "Oyasumi", "/oyasumi/", "/oyasumi/assets/app-icon.webp?v=2", t["oh"], t["op"], "",     # not on the App Store yet: no badge
           '<img class="bg px" src="/oyasumi/assets/scene-lakeside.webp?v=1" width="640" height="275" loading="lazy" alt="">',
           '<div class="ph scenes" aria-hidden="true"><img src="/oyasumi/assets/scene-city-rain.webp?v=2" width="216" height="444" loading="lazy" alt=""><img src="/oyasumi/assets/scene-distant-fireworks.webp?v=2" width="216" height="444" loading="lazy" alt=""><img src="/oyasumi/assets/scene-ocean-waves.webp?v=2" width="216" height="444" loading="lazy" alt=""></div>')]
     if not GAZETTE: W = [w for w in W if w[0] != "gazette"]
