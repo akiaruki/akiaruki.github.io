@@ -199,8 +199,8 @@ h2{font:600 clamp(30px,6vw,44px)/1.1 var(--display);letter-spacing:-.03em;text-w
 .more:hover{text-decoration-color:var(--gold)}
 
 /* ---------- closing ---------- */
-.close{position:relative;padding:clamp(90px,14vw,190px) 0;text-align:center;isolation:isolate}
-.close::before{content:"";position:absolute;inset:0;z-index:-1;image-rendering:pixelated;background:linear-gradient(var(--night),rgba(21,16,33,.5) 45%,var(--night)),url(scene-ocean-waves.webp?v=2) 50% 33%/cover}
+.close{position:relative;padding:clamp(132px,16vw,300px) 0 clamp(350px,46vw,640px);text-align:center;isolation:isolate}
+.close::before{content:"";position:absolute;inset:0;z-index:-1;image-rendering:pixelated;background:linear-gradient(var(--night),rgba(21,16,33,.62) 16%,rgba(21,16,33,.46) 48%,rgba(21,16,33,.06) 72%,rgba(21,16,33,.1) 88%,var(--night)),url(live-lakeside.webp?v=1) 50% 50%/cover}
 .close .soon{margin-top:0;color:var(--night)}
 .close .cta{align-items:center}
 .close .icon{display:block;width:96px;height:96px;margin:0 auto 24px;border-radius:22px;box-shadow:0 0 0 1px var(--line-2),0 24px 60px -20px rgba(140,104,214,.6)}
@@ -265,6 +265,7 @@ h2{font:600 clamp(30px,6vw,44px)/1.1 var(--display);letter-spacing:-.03em;text-w
   @keyframes rise{from{opacity:0;transform:translateY(36px)}}
 }}
 @media (prefers-reduced-motion:reduce){
+  .close::before{background-image:linear-gradient(var(--night),rgba(21,16,33,.62) 16%,rgba(21,16,33,.46) 48%,rgba(21,16,33,.06) 72%,rgba(21,16,33,.1) 88%,var(--night)),url(scene-lakeside.webp?v=1)}
   .cat.pet,.cat.pet i{animation-duration:.01s}
   html{scroll-behavior:auto}
   .stars::before,.stars::after{animation:none}
