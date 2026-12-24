@@ -48,7 +48,7 @@
 .world .bg.px{width:max(100%,72vw);object-position:50% 40%}
 [data-w=oyasumi]::before{background:linear-gradient(90deg,#160f29f2 20%,#160f29b8 60%,#160f2973)}
 .scenes{display:flex;align-items:center;gap:1.4cqw}
-.world .ph.scenes{height:min(62cqh,33cqw);right:4cqw}[data-w=oyasumi] .say{width:min(500px,38cqw)}[data-w=oyasumi] h2{font-size:clamp(38px,min(5.4cqw,9cqh),80px)}
+.world .ph.scenes{height:min(68cqh,38cqw);right:4cqw}[data-w=oyasumi] .bg.px{object-position:50% 31%}[data-w=oyasumi] .say{width:min(500px,38cqw)}[data-w=oyasumi] h2{font-size:clamp(38px,min(5.4cqw,9cqh),80px)}
 .scenes img{height:74%;width:auto;border-radius:22px;box-shadow:0 0 0 1px #fff3}.scenes img:nth-child(2){height:92%}
 .world.open .ph.scenes{transform:translate3d(0,-50%,0)}
 .plate{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 40px;padding:clamp(18px,2.6vh,28px) var(--edge) clamp(20px,3vh,32px);background:#0b0b0c}
