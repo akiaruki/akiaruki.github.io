@@ -24,7 +24,7 @@
     main.style.backgroundImage = 'none'; glow.src = set[1].still;
     $('.now b', main).textContent = set[1].name;
     const box = $('.presets', main); box.classList.toggle('one', set[1].presets.length < 2);
-    box.replaceChildren(...(set[1].presets.length < 2 ? ['Tick volume'] : set[1].presets).map((n, k) => { const s = document.createElement('span'); s.textContent = n; if (k === 1) s.className = 'on'; return s; }));
+    box.replaceChildren(...(set[1].presets.length < 2 ? [] : set[1].presets).map((n, k) => { const s = document.createElement('span'); s.textContent = n; if (k === 1) s.className = 'on'; return s; }));
     at = next; trio.classList.remove('swap'); busy = false;
   }
   const plan = () => { clearInterval(timer); if (playing && seen && !document.hidden) timer = setInterval(() => go(1), 8000); };

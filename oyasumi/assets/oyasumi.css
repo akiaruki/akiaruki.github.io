@@ -99,7 +99,7 @@ h1{font:600 clamp(40px,10.5vw,68px)/1.04 var(--display);letter-spacing:-.035em;m
 .now span{display:flex;align-items:center;gap:2cqw}.now b{font-weight:600;transition:opacity .3s}.now span svg{color:var(--gold);width:5cqw;height:5cqw}.now>svg{width:6cqw;height:6cqw}
 .presets{display:flex;height:10.5cqw;padding:.7cqw;border-radius:99px;font-size:4.2cqw;line-height:1;color:var(--ink-2);background:rgba(255,250,244,.1);box-shadow:inset 0 0 0 1px rgba(255,250,244,.14)}
 .presets span{flex:1;display:grid;place-items:center;border-radius:99px;transition:opacity .3s}
-.presets .on,.presets.one span{color:var(--cream);background:rgba(255,250,244,.2);box-shadow:inset 0 0 0 1px rgba(255,250,244,.2)}
+.presets.one{visibility:hidden}.presets .on{color:var(--cream);background:rgba(255,250,244,.2);box-shadow:inset 0 0 0 1px rgba(255,250,244,.2)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:17cqw;margin-top:3cqw!important;padding:0 4cqw;border-radius:99px;background:rgba(255,250,244,.13);box-shadow:inset 0 0 0 1px rgba(255,250,244,.18),inset 0 1px 0 rgba(255,250,244,.2)}
 .bar i{display:grid;place-items:center;width:11cqw}.bar i svg,.bar button svg{width:5.6cqw;height:5.6cqw}
 .bar button{position:relative;display:grid;place-items:center;width:14cqw;height:14cqw;padding:0;border:0;border-radius:50%;color:var(--cream);background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
