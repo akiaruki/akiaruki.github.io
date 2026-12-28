@@ -4,7 +4,7 @@ Usage: python tools/aki-camera-languages/build.py"""
 import html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
-SITE = "https://akiaruki.github.io"
+SITE = "https://akiaruki.github.io"; DATE = "2026-12-28"
 T = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))
 # hreflang values each page answers to
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"],
@@ -99,10 +99,11 @@ def page(slug):
     <div class="looks-grid" data-reveal>
       {finder}
       <div class="look-panel">
-        <label class="fade-control">{e(t["Fade"])} <input type="range" id="fade" aria-label="{e(t["Fade"])}" aria-valuetext="20%" min="0" max="100" value="20"><output for="fade">20%</output></label>
+        <label class="fade-control">{e(t["Fade"])} <input type="range" id="fade" aria-label="{e(t["Fade"])}" aria-valuetext="10%" min="0" max="100" value="10"><output for="fade">10%</output></label>
         <h3 class="vh">{e(x["choose_look"])}</h3>
         {tabs}
         {lists}<p class="look-desc" id="look-desc" hidden></p>
+        <p class="note">{e(" · ".join(d["adjust"]))}</p>
       </div>
     </div>
     <div class="sub" data-reveal><h3>{e(x["h_season"])}</h3></div>
@@ -175,11 +176,11 @@ def page(slug):
   <div class="wrap">
     <div class="head center" data-reveal>
       <h2>{head(x["h_plans"], True)}</h2>
-      <p class="lede">{e(d["plans_lede"])}</p>
+      <p class="lede">{e(d["plans_lede"])} {e(d["gift"])}</p>
     </div>
     <div class="plans" data-reveal>
       <div class="card plan"><h3>{e(d["basic"])}</h3><p>{e(d["plan_basic"])}</p></div>
-      <div class="card plan plan-pro"><h3>Aki Cam Pro {pro}</h3><p>{e(d["plan_pro"])}</p></div>
+      <div class="card plan plan-pro"><h3>Aki Cam Pro {pro}</h3><p>{e(d["plan_pro"])}</p><p>{e(d["buy"])}</p></div>
     </div>
     <div class="info" data-reveal>
       <div class="card"><h3>{e(ptitle)}</h3><p>{e(pbody[:1].upper() + pbody[1:])}</p></div>
@@ -262,9 +263,9 @@ for s in T: page(s)
 js = {s: [T[s]["text"]["view_in"], T[s]["terms"]["Close"], LANG.get(s, s)] for s in T}; js["en"] = ["View in English", "Close", "en"]
 lib = read("shared/languages.src.js"); write("shared/languages.js", "/* Written by tools/aki-camera-languages/build.py from languages.src.js. */\n" + once(lib, "/*LANGS*/{}", json.dumps(js, ensure_ascii=False, separators=(",", ":"))))
 sm = read("sitemap.xml"); sm = re.sub(r"\n  <url><loc>[^<]*/[a-z-]+/aki-camera/</loc>.*?</url>", "", sm)
-sm = once(sm, "\n</urlset>", "".join(f"\n  <url><loc>{SITE}{url(s)}</loc><lastmod>2026-12-22</lastmod></url>" for s in ORDER[1:]) + "\n</urlset>"); sm = re.sub(r"\n\s*\n", "\n", sm); write("sitemap.xml", sm)
+sm = once(sm, "\n</urlset>", "".join(f"\n  <url><loc>{SITE}{url(s)}</loc><lastmod>{DATE}</lastmod></url>" for s in ORDER[1:]) + "\n</urlset>"); sm = re.sub(r"\n\s*\n", "\n", sm); write("sitemap.xml", sm)
 # ---- the main address links every language ---------------------------------------------------------------
 home = read("index.html"); links = "".join(f'<li><a href="{url(s)}" lang="{LANG.get(s, s)}" hreflang="{LANG.get(s, s)}" data-lang="{s}">{e("English" if s == "en" else T[s]["text"]["autonym"])}</a></li>' for s in ORDER)
 write("index.html", re.sub(r"<!-- cam-languages -->.*?<!-- /cam-languages -->", lambda m: f'<!-- cam-languages --><ul class="cam-languages">{links}</ul><!-- /cam-languages -->', home, flags=re.S))
-if f"<loc>{SITE}/</loc>" not in sm: write("sitemap.xml", once(sm, "/sitemap/0.9\">\n", f"/sitemap/0.9\">\n  <url><loc>{SITE}/</loc><lastmod>2026-12-22</lastmod></url>\n"))
+if f"<loc>{SITE}/</loc>" not in sm: write("sitemap.xml", once(sm, "/sitemap/0.9\">\n", f"/sitemap/0.9\">\n  <url><loc>{SITE}/</loc><lastmod>{DATE}</lastmod></url>\n"))
 print(len(T), "pages")

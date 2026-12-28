@@ -2,7 +2,7 @@
 import json, os, sys
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "..", "..", "aki-camera", "assets", "l10n")
-ORDER = ["01-film-camera", "04-shoot-the-stars", "02-vhs-camcorder", "09-manual-pro-tools", "05-74-film-looks", "08-black-and-white", "06-golden-grids", "03-retro-date-stamp", "10-fisheye", "07-panorama"]
+ORDER = ["01-film-camera", "04-shoot-the-stars", "02-vhs-camcorder", "09-manual-pro-tools", "05-86-film-looks", "08-black-and-white", "06-golden-grids", "03-retro-date-stamp", "10-fisheye", "07-panorama"]
 total = 0
 for slug, t in json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8")).items():
     os.makedirs(os.path.join(OUT, slug), exist_ok=True)

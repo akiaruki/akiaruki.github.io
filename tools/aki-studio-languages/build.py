@@ -4,7 +4,7 @@ Usage: python tools/aki-studio-languages/build.py [folder to write into, default
 import html, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); OUT = sys.argv[1] if len(sys.argv) > 1 else ROOT
-SITE = "https://akiaruki.github.io"; DATE = "2026-12-24"; VERSION = "20261224"
+SITE = "https://akiaruki.github.io"; DATE = "2026-12-28"; VERSION = "20261228"
 D = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))                      # slug -> name, subtitle, promo, description, heads, subs
 W = json.load(open(os.path.join(HERE, "words.json"), encoding="utf-8")); HL = json.load(open(os.path.join(HERE, "headline.json"), encoding="utf-8"))
 C = json.load(open(os.path.join(HERE, "..", "aki-camera-languages", "text.json"), encoding="utf-8"))
@@ -46,6 +46,8 @@ LOOKS = [("Aki", "アキ", "aki", "kiyomizu", [("名残", "Nagori"), ("胡桃", 
          ("Ryn", "リン", "rin", "lane", [("霧", "Kiri"), ("潮", "Shio"), ("琥珀", "Kohaku"), ("古色", "Koshoku"), ("銀", "Gin"), ("藤", "Fuji"), ("紅", "Kurenai"), ("蒼", "Ao"), ("黄", "Ki"), ("橙", "Daidai"), ("曙", "Akebono")]),
          ("Film", "Film", "film", "", [("", n) for n in "Prism Highland Silk Pressroom Cornerstore Studio Luster Carmine Silverglass Trueprint".split()]),
          ("Cinematic", "Cinematic", "cinematic", "", [("", n) for n in "Rosette Neon Copper Harvest Cobalt Terminal Twilight Vermilion Badlands Steel".split()]),
+         ("Dark", "Dark", "dark", "", [("", n) for n in "Burgundy Espresso Olive Emerald Navy Onyx".split()]),
+         ("Pastel", "Pastel", "pastel", "", [("", n) for n in "Sakura Marigold Daffodil Clover Bluebell Lavender".split()]),
          ("B&W", "B&W", "bw", "", [("", n) for n in "Chalk Silver Noir Mono Platinum Ivory".split()]),
          ("Daily", "Daily", "daily", "", [("", n) for n in "Daymark Brightside Terracotta Breeze Verdant".split()]),
          ("Spring", "Spring", "spring", "", [("花明り", "Hanaakari"), ("花曇", "Hanagumori"), ("麗か", "Uraraka"), ("春雨", "Harusame"), ("菜の花", "Nanohana"), ("朧夜", "Oboroyo")]),
@@ -61,11 +63,11 @@ CURVES = [('soft', 'M0 100C8.3 93.3 16.7 88.2 25.0 80.0C33.3 71.8 41.7 58.1 50.0
 CREDITS = [("Ryn", None, "Yellow flower"), ("Ajaykumar Kannan", "https://unsplash.com/photos/a-majestic-torii-gate-stands-against-the-night-sky-uzeKRa6BhME", "Miyajima"), ("Bean JP", None, "Blossoms and daffodils"), ("Cotton116", None, "Bare trees in snow"), ("Cuvii", "https://unsplash.com/photos/wroMM17jKVk", "Otaru"), ("Felix Kühn", None, "Tokyo in the rain"), ("Fumiaki Hayashi", None, "Shrine at night"), ("Gije Cho", None, "Kyoto lane"), ("Kevin Charit", "https://unsplash.com/photos/a-view-of-a-snow-covered-mountain-through-the-trees-Yer1vA_pygo", "Mount Fuji"),
            ("Lam N", None, "Kiyomizu, Kyoto"), ("Mak_ jp", None, "Evening sun"), ("Merve Katmerlikaya", "https://www.pexels.com/photo/back-view-of-a-person-sitting-on-a-bench-in-front-of-the-sea-20285396/", "Bench by the sea"), ("Nguyen Khiem", "https://unsplash.com/photos/iCTD8IAl39Y", "Kyoto"), ("Only BoA", "https://unsplash.com/photos/-JBnjx4ISNQ", "Streetcar in snow"), ("Patrick Nguyen", "https://unsplash.com/photos/a-river-running-through-a-lush-green-forest-VGrdP0lBXnM", "Arashiyama"), ("PHANUPHONG PAOTHONG", None, "Tokyo"), ("Soichiro Ito", "https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-ryJE9g01Uvs", "Rice terraces"), ("Yosuke Ota", "https://unsplash.com/photos/a-field-of-sunflowers-with-a-blue-sky-in-the-background-MoLHa0jVx7U", "Sunflowers")]
 FAQ = [("What is Aki Studio?", "A photo editor for iPhone and iPad with film Looks, light and color tools, tone curves, a color mixer, film and lens effects, frames, a date stamp and batch editing."),
-       ("Do I need to pay to use it?", "No. Basic needs no purchase: the Daily and B&W Looks, light, color and detail adjustments, crop, frames, the date stamp, and full-resolution JPEG export with no watermark. Aki Studio Pro adds everything else."),
+       ("Do I need to pay to use it?", "No. Basic needs no purchase: the Daily and B&W Looks, every editing tool, crop, frames, the date stamp, LUT import, and full-resolution JPEG, PNG and WebP export with no watermark. Aki Studio Pro adds all 86 Looks, the 13 effects and batch editing."),
        ("Can I edit many photos at once?", "Yes. With Pro you can edit up to nine photos together. The same edit goes on every photo, while each keeps its own crop, frame and date."),
        ("Does it open RAW photos?", "Yes, supported RAW photos and 48 MP images from Photos or Files. File and camera compatibility varies."),
        ("Are my photos uploaded?", "No. Photos and edits are processed on your device. There are no ads, no account and no tracking, and your original is never changed."),
-       ("Are these the same Looks as in Aki Cam?", "Yes. All 74 Looks are in both apps, so a photo edited in Aki Studio can match one taken with Aki Cam."),
+       ("Are these the same Looks as in Aki Cam?", "Yes. All 86 Looks are in both apps, so a photo edited in Aki Studio can match one taken with Aki Cam."),
        ("Are the pictures on this page made with the app?", "They are existing photographs, edited on a computer for this page with Aki Studio’s Looks and effects and a preview of its tools. Results in the app depend on your photo.")]
 file_of = lambda n: re.sub("[^a-z]", "", n.lower().replace("ū", "u"))
 A = "/aki-studio/assets/s/"
@@ -162,7 +164,7 @@ def page(slug):
 </section>
 
 <section class="factband"><div class="wrap"><ul>
-  <li><b>74</b><span>{T_("Looks")}</span></li><li><b>13</b><span>{T_("Effects")}</span></li><li><b>9</b><span>{H["06"][1]}</span></li><li><b>0</b><span>{T_("No ads, no tracking")}</span></li>
+  <li><b>86</b><span>{T_("Looks")}</span></li><li><b>13</b><span>{T_("Effects")}</span></li><li><b>9</b><span>{H["06"][1]}</span></li><li><b>0</b><span>{T_("No ads, no tracking")}</span></li>
 </ul></div></section>
 
 <section class="sec" id="looks" aria-labelledby="looks-title">
@@ -236,7 +238,7 @@ def page(slug):
 </section>
 
 <section class="mono" id="mono" aria-labelledby="mono-title">
-  <div class="slices">{"".join(f'<figure><img src="{A}looks/{n.lower()}.webp" width="880" height="1100" loading="lazy" decoding="async" alt="{n}, {H["07"][1]}"><figcaption>{n}</figcaption></figure>' for _, n in LOOKS[4][4])}</div>
+  <div class="slices">{"".join(f'<figure><img src="{A}looks/{n.lower()}.webp" width="880" height="1100" loading="lazy" decoding="async" alt="{n}, {H["07"][1]}"><figcaption>{n}</figcaption></figure>' for _, n in next(l[4] for l in LOOKS if l[0] == "B&W"))}</div>
   <div class="mono-copy" data-reveal><h2 id="mono-title">{H["07"][0]}</h2><p class="lede">{sub["07"]}</p></div>
 </section>
 
@@ -294,7 +296,7 @@ def page(slug):
     assert not re.search(r"\b[1-9]\.\d(\.\d)?\b", re.sub(r"<(script|svg|style)[^>]*>.*?</\1>|<[^>]+>", " ", out, flags=re.S)), slug
     write(url(slug).strip("/") + "/index.html", out)
 
-EN_DESC = 'Edit photos on iPhone and iPad with 74 vintage, cinematic and black-and-white film filters, RAW and LUT support, curves, a color mixer, date stamp and batch color grading. No ads, no tracking.'
+EN_DESC = 'Edit photos on iPhone and iPad with 86 vintage, cinematic and black-and-white film filters, RAW and LUT support, curves, a color mixer, date stamp and batch color grading. No ads, no tracking.'
 EN_GALLERY = "Ten ways to *finish a photo.*"; EN_PLANS = "Start with Basic. *Go further with Pro.*"
 
 for s in ORDER: page(s)

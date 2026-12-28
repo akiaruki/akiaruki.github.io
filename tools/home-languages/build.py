@@ -4,15 +4,15 @@ Aki Gazette is off this page until its update after Christmas 2026 (owner, 23 De
 The portfolio is not part of this page (owner, 23 Dec 2026). No version numbers. Usage: python tools/home-languages/build.py"""
 import html, json, os, re
 
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); SITE = "https://akiaruki.github.io"; DATE = "2026-12-24"; V = "20261224h"; GAZETTE = False
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); SITE = "https://akiaruki.github.io"; DATE = "2026-12-28"; V = "20261228"; GAZETTE = False
 load = lambda p: json.load(open(os.path.join(HERE, p), encoding="utf-8"))
 T, C, D, HL = load("text.json"), load("../aki-camera-languages/text.json"), load("../aki-studio-languages/text.json"), load("../aki-studio-languages/headline.json")
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"], "no": ["no", "nb"], "zh-hans": ["zh-Hans", "zh-CN", "zh-SG"], "zh-hant": ["zh-Hant", "zh-TW", "zh-HK"]}
 LANG = {"es-mx": "es-419", "fr-ca": "fr-CA", "pt-br": "pt-BR", "pt-pt": "pt-PT", "zh-hans": "zh-Hans", "zh-hant": "zh-Hant", "no": "nb"}
 WEST = {"en", "ca", "da", "de", "es", "es-mx", "fi", "fr", "fr-ca", "id", "it", "ms", "nl", "no", "pt-br", "pt-pt", "sv"}; UPRIGHT = {"ja", "ko", "zh-hans", "zh-hant", "th", "hi", "vi"}
 EN = {"skip": "Skip to content", "download": "Download", "contact": "Contact", "language": "Language", "menu": "Menu", "autonym": "English"}
-EN_CAM = "A film camera with 74 film looks, vintage VHS camcorders and a guide to the night sky, all live in your viewfinder."
-EN_STUDIO = "A photo editor for iPhone and iPad. Drag on your photo to edit it, with 74 film Looks, 13 effects and batch editing."
+EN_CAM = "A film camera with 86 film looks, vintage VHS camcorders and a guide to the night sky, all live in your viewfinder."
+EN_STUDIO = "A photo editor for iPhone and iPad. Drag on your photo to edit it, with 86 film Looks, 13 effects and batch editing."
 EN_TITLE = "Aki: Film Camera, Photo Editor and Creative Apps for iPhone"
 EN_DESC = "Creative apps for iPhone: Aki Cam, a film camera with VHS camcorders and astrophotography, Aki Studio, a photo editor with film Looks, and Oyasumi, cozy sleep sounds."
 e = lambda s: html.escape(s, quote=True); ui = lambda s: EN if s == "en" else C[s]["text"]; code = lambda s: LANG.get(s, s)
@@ -23,7 +23,7 @@ def star(s):
 plain = lambda s: s.replace("*", "")
 sentence = lambda s: (re.match(r"(.+?(?:[。।]|\.(?=\s|$)))", s) or [s, s])[1]
 GLOBE = '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><ellipse cx="12" cy="12" rx="4" ry="9"/></svg>'
-ROWS = [[("aki", 8), ("spring", 6), ("film", 10)], [("rin", 11), ("winter", 6), ("cinematic", 10)], [("autumn", 6), ("summer", 6), ("bw", 6)]]
+ROWS = [[("aki", 8), ("spring", 6), ("film", 10)], [("rin", 11), ("winter", 6), ("cinematic", 10)], [("autumn", 6), ("summer", 6), ("dark", 6), ("pastel", 6), ("bw", 6)]]
 def ribbon(names):
     one = "".join(f'<i style="--n:{n};--r:url(/aki-studio/assets/s/looks/row-{c}.webp);--k:{k}"></i>' for c, n in names for k in range(n)); return f"<div>{one}{one}</div>"
 def links(app, key, cls):
