@@ -356,7 +356,7 @@ h1 em,h2 em{font:italic 600 1.18em/.81 Cormorant,Georgia,serif;letter-spacing:-.
 .port.wide4{width:100%;aspect-ratio:4/3;max-height:74svh}
 .port.tall{height:min(76svh,800px);aspect-ratio:3/4;max-width:100%}
 .port.icon{width:clamp(116px,19svh,176px);aspect-ratio:1;border-radius:22.5%}
-.port.full{position:absolute!important;inset:0;align-self:stretch!important;width:100vw;height:100%;left:50%;margin-left:-50vw;border-radius:0;z-index:-1}
+.pin>.port.full{grid-area:auto;position:absolute;inset:0;align-self:stretch;justify-self:auto;width:100vw;height:100%;left:50%;margin-left:-50vw;border-radius:0;z-index:-1}
 /* what sits on the picture waits until the drop has arrived */
 .port>:not(.still):not(.fade-layer):not(.pro-stack),.port .pro-stack{transition:opacity .45s}
 .js.glass .stop:not(.on) .port>:not(.still):not(.fade-layer){opacity:0;transition-duration:.12s}
