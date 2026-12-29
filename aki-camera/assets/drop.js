@@ -197,7 +197,26 @@ ping.addEventListener('pointerenter', () => { if (!navigator.connection?.saveDat
 
 /* ---------- pictures that change by themselves, and the row the drop rolls under ---------- */
 const reel = $('[data-reel]'); if (reel && !still.matches) { const list = reel.dataset.reel.split(' ').map((s) => (/^\//.test(s) ? s : base + s)), sec = reel.closest('[data-stop]'); let n = 0; setInterval(() => { if (sec.classList.contains('on') && !document.hidden) { const i = new Image(); i.onload = () => { reel.src = list[n]; }; n = (n + 1) % list.length; i.src = list[n]; } }, 4600); }
-const roll = stops.find((s) => s.el.dataset.roll); if (roll) { const rail = $('.rail', roll.el), track = $('.track', roll.el); roll.shift = () => { const m = rail.scrollWidth - rail.clientWidth; return m > 0 ? (rail.scrollLeft / m - .5) * (track.clientWidth - (roll.rect ? roll.rect.w : 0)) : 0; }; rail.addEventListener('scroll', once, { passive: true }); }
+const roll = stops.find((s) => s.el.dataset.roll); if (roll) {
+  const rail = $('.rail', roll.el), track = $('.track', roll.el), figs = $$('figure', rail), span = () => rail.scrollWidth - rail.clientWidth, bar = document.createElement('input');
+  roll.shift = () => { const m = span(); return m > 0 ? (rail.scrollLeft / m - .5) * (track.clientWidth - (roll.rect ? roll.rect.w : 0)) : 0; };
+  // the drop is the handle of a real slider: mouse, finger and arrow keys
+  bar.type = 'range'; bar.min = 0; bar.max = 1000; bar.step = 1; bar.className = 'roller'; bar.setAttribute('aria-label', rail.getAttribute('aria-label')); track.append(bar);
+  const mid = (f) => f.offsetLeft + f.offsetWidth / 2 - rail.clientWidth / 2, close = () => figs.reduce((a, f) => (Math.abs(mid(f) - rail.scrollLeft) < Math.abs(mid(a) - rail.scrollLeft) ? f : a), figs[0]);
+  let held = 0, back = 0; const free = () => { clearTimeout(back); rail.classList.add('held'); };
+  const land = (f) => { const x = Math.max(0, Math.min(span(), mid(f))); rail.scrollTo({ left: x, behavior: still.matches ? 'auto' : 'smooth' }); clearTimeout(back); back = setTimeout(() => { if (!held) rail.classList.remove('held'); }, 620); };
+  const tell = () => { if (held !== 1) bar.value = Math.round(rail.scrollLeft / Math.max(1, span()) * 1000); const c = $('figcaption', close()); if (c) bar.setAttribute('aria-valuetext', [...c.childNodes].map((n) => n.textContent.trim()).filter(Boolean).join(', ')); once(); };
+  rail.addEventListener('scroll', tell, { passive: true });
+  bar.addEventListener('pointerdown', () => { held = 1; free(); }); bar.addEventListener('input', () => { free(); rail.scrollLeft = bar.value / 1000 * span(); once(); });
+  const drop1 = () => { if (held === 1) { held = 0; land(close()); } }; for (const e of ['pointerup', 'pointercancel', 'change']) bar.addEventListener(e, drop1);
+  bar.addEventListener('keydown', (e) => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (!d) return; e.preventDefault(); free(); land(figs[Math.max(0, Math.min(figs.length - 1, figs.indexOf(close()) + d))]); });
+  // with a mouse the photographs themselves can be pulled, or clicked to bring one to the middle
+  let x0 = 0, l0 = 0, moved = 0, vx = 0, px0 = 0, t0 = 0;
+  rail.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button) return; held = 2; x0 = px0 = e.clientX; l0 = rail.scrollLeft; moved = 0; vx = 0; t0 = e.timeStamp; free(); rail.setPointerCapture(e.pointerId); });
+  rail.addEventListener('pointermove', (e) => { if (held !== 2) return; const dt = Math.max(1, e.timeStamp - t0); vx = vx * .7 + (px0 - e.clientX) / dt * .3; px0 = e.clientX; t0 = e.timeStamp; moved = Math.max(moved, Math.abs(e.clientX - x0)); rail.scrollLeft = l0 + x0 - e.clientX; });
+  const let_go = (e) => { if (held !== 2) return; held = 0; if (moved < 6) { const f = figs.find((f) => { const r = f.getBoundingClientRect(); return e.clientX >= r.left && e.clientX <= r.right; }); land(f || close()); } else { const x = rail.scrollLeft + vx * 190; land(figs.reduce((a, f) => (Math.abs(mid(f) - x) < Math.abs(mid(a) - x) ? f : a), figs[0])); } };
+  rail.addEventListener('pointerup', let_go); rail.addEventListener('pointercancel', let_go); rail.addEventListener('dragstart', (e) => e.preventDefault()); tell();
+}
 
 addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') { tx = (e.clientX / innerWidth - .5) * 2; ty = -(e.clientY / innerHeight - .5) * 2; } }, { passive: true });
 addEventListener('scroll', () => { top.classList.toggle('away', scrollY < vh * .5); top.classList.toggle('solid', scrollY > (stops[1] ? stops[1].b + 60 : 0)); if (state === 'film' && scrollY > vh * .6) rest(); once(); }, { passive: true });
