@@ -6,7 +6,6 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const root = document.documentElement;
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-const idle = (fn) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 1200 }) : setTimeout(fn, 200));
 
 function near(el, fn, margin = '400px') {
   if (!el) return;
@@ -26,8 +25,6 @@ function imageReady(img) {
   return new Promise((res, rej) => { img.addEventListener('load', res, { once: true }); img.addEventListener('error', rej, { once: true }); });
 }
 function loadImage(src, srcset, sizes) { const i = new Image(); i.decoding = 'async'; if (srcset) { i.sizes = sizes || '100vw'; i.srcset = srcset; } i.src = src; return imageReady(i).then(() => i); }
-function webgl2() { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } }
-
 /* ---------- reveal ---------- */
 (() => {
   const els = $$('[data-reveal]');
@@ -49,45 +46,15 @@ function webgl2() { try { return !!document.createElement('canvas').getContext('
   for (const id of map.keys()) { const s = document.getElementById(id); if (s) io.observe(s); }
 })();
 
-/* ---------- the 3D stage (WebGL, loaded after first paint; still posters without it) ---------- */
-(() => {
-  const canvas = $('#stage'); if (!canvas || reduced || location.protocol === 'file:') return;
-  const conn = navigator.connection;
-  if (conn && conn.saveData) return;
-  const start = () => idle(() => {
-    if (!webgl2()) return;
-    import('./stage.js?v=20261222').then((m) => m.initStage({
-      canvas, root,
-      slots: [
-        { el: $('[data-slot="astro"]'), screens: [1], yaw: 0.36, pitch: 0.06, roll: 0.03, sway: -0.5, section: $('#update'), stars: true },
-        { el: $('[data-slot="get"]'), screens: [3, 0, 2, 1], yaw: 0, pitch: -0.42, roll: 0, sway: 0.5, cards: 'get' },
-      ].filter((s) => s.el),
-    })).catch(() => root.classList.remove('gl'));
-  });
-  near($('#update'), start, '600px');
-})();
-
-/* ---------- pointer tilt for framed pictures ---------- */
-if (finePointer && !reduced) {
-  $$('.tilt').forEach((el) => {
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      el.classList.add('live');
-      el.style.setProperty('--ry', (x * 5).toFixed(2) + 'deg'); el.style.setProperty('--rx', (-y * 4).toFixed(2) + 'deg');
-    });
-    el.addEventListener('pointerleave', () => { el.classList.remove('live'); el.style.setProperty('--ry', '0deg'); el.style.setProperty('--rx', '0deg'); });
-  });
-}
-
 /* ---------- Looks viewfinder ---------- */
 (() => {
   const finder = $('#finder'); if (!finder) return;
-  const base = $('.base', finder), faded = $('.fade-layer', finder), wipe = $('.wipe', finder);
+  const base = $('.base', finder), faded = $('.fade-layer', finder);
   const col = $('#look-col'), name = $('#look-name'), desc = $('#look-desc');
   const list = $('#look-list'), tabs = $('#look-tabs'), fade = $('#fade');
   let token = 0;
   fade.addEventListener('input', () => {
-    faded.style.opacity = String(fade.value / 100);
+    faded.style.setProperty('--fade', fade.value / 100);
     fade.nextElementSibling.value = fade.value + '%';
     fade.setAttribute('aria-valuetext', fade.value + '%');
   });
@@ -99,10 +66,6 @@ if (finePointer && !reduced) {
       if (my !== token) return;
       base.src = src; faded.src = end; base.alt = alt;
       col.textContent = btn.dataset.col; name.textContent = btn.dataset.name; desc.textContent = btn.dataset.desc; desc.hidden = !btn.dataset.desc;
-      if (!reduced && wipe.animate) {
-        wipe.getAnimations().forEach(a => a.cancel());
-        wipe.animate([{left:'0%',opacity:1},{left:'100%',opacity:0}], {duration:480,easing:'ease-out'});
-      }
     } catch {
       if (my === token && !window.AKI_PAGE) desc.textContent = 'Preview unavailable. Tap the Look to retry.';
     }
@@ -175,11 +138,11 @@ near($('#vhs'), () => {
   sets.addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     press(sets, b); const my = ++token, base = b.dataset.img;
-    const src = `${base}-960.webp`, srcset = `${base}-640.webp 640w, ${base}-960.webp 960w`;
-    loadImage(src, srcset, img.sizes).then(() => {
+    const src = `${base}-960.webp`;
+    loadImage(src).then(() => {
       if (my !== token) return;
       hud.dataset.font = b.dataset.font; hud.dataset.tone = b.dataset.tone || ''; date.textContent = DATES[b.dataset.date];
-      img.srcset = srcset; img.src = src; img.alt = b.dataset.alt;
+      img.src = src; img.alt = b.dataset.alt;
     }).catch(() => {});
   });
 });
@@ -197,24 +160,14 @@ near($('#vhs'), () => {
 
 /* ---------- lens effects ---------- */
 near($('#lens-fx-wrap'), () => {
-  const box = $('#lens-fx-wrap'), top = $('.fx-top', box), ui = $('#lens-chips'), sub = $('#lens-sub'), label = $('#lens-name');
+  const box = $('#lens-fx-wrap'), img = $('.still', box), plain = img.getAttribute('src'), ui = $('#lens-chips'), sub = $('#lens-sub'), label = $('#lens-name');
   const pressed = (g) => $('button[aria-pressed="true"]', g);
-  let token = 0, fade = null;
-  // Each effect is a prepared picture laid over the photograph and faded in. "None" shows the photograph alone.
+  let token = 0;
+  // Each effect is a prepared picture; the glass ripples from one to the next. "None" shows the photograph alone.
   function show(base) {
     const my = ++token;
-    if (fade) { fade.cancel(); fade = null; }
-    if (!base) { top.style.opacity = 0; return; }
-    const src = `${base}-840.webp`, srcset = `${base}-420.webp 420w, ${base}-840.webp 840w`;
-    loadImage(src, srcset, top.sizes).then(() => {
-      if (my !== token) return;
-      top.srcset = srcset; top.src = src;
-      return imageReady(top).then(() => {
-        if (my !== token) return;
-        top.style.opacity = 1;
-        if (!reduced && top.animate) fade = top.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 700, easing: 'cubic-bezier(.2,.7,.2,1)' });
-      });
-    }).catch(() => {});
+    const src = base ? `${base}-840.webp` : plain;
+    loadImage(src).then(() => { if (my === token) img.src = src; }).catch(() => {});
   }
   const chosen = () => { const b = pressed(ui); return b.dataset.mode === 'fish' ? pressed(sub).dataset.img : b.dataset.img; };
   let started = false;

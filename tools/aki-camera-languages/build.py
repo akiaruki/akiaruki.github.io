@@ -26,6 +26,10 @@ PING = {  # the note on the first screen: with a mouse, on a touch screen
     "pt-br": ("Clique aqui", "Toque aqui"), "pt-pt": ("Clique aqui", "Toque aqui"), "ro": ("Apasă aici", "Atinge aici"), "ru": ("Нажми сюда", "Нажми сюда"), "sk": ("Klikni sem", "Ťukni sem"), "sv": ("Klicka här", "Tryck här"),
     "th": ("คลิกที่นี่", "แตะที่นี่"), "tr": ("Buraya tıkla", "Buraya dokun"), "uk": ("Натисни тут", "Натисни тут"), "vi": ("Nhấp vào đây", "Chạm vào đây"), "zh-hans": ("点我", "点我"), "zh-hant": ("點我", "點我"),
 }
+SEASONS = {  # the name of the row of photographs, for the note on the drop
+    "ca": "Estacions", "cs": "Roční období", "da": "Årstider", "de": "Jahreszeiten", "el": "Εποχές", "es": "Estaciones", "es-mx": "Estaciones", "fi": "Vuodenajat", "fr": "Saisons", "fr-ca": "Saisons", "hi": "मौसम", "hr": "Godišnja doba", "hu": "Évszakok", "id": "Musim", "it": "Stagioni", "ja": "四季", "ko": "사계절",
+    "ms": "Musim", "nl": "Seizoenen", "no": "Årstider", "pl": "Pory roku", "pt-br": "Estações", "pt-pt": "Estações", "ro": "Anotimpuri", "ru": "Времена года", "sk": "Ročné obdobia", "sv": "Årstider", "th": "ฤดูกาล", "tr": "Mevsimler", "uk": "Пори року", "vi": "Bốn mùa", "zh-hans": "四季", "zh-hant": "四季",
+}
 e = lambda s: html.escape(s, quote=True)
 PHRASES = False   # upright pages: the two halves of a headline break between them, not inside a word
 def head(s, br=False):  # *amber part*
@@ -72,142 +76,65 @@ def page(slug):
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": d["name"], "alternateName": "Aki Cam", "operatingSystem": "iOS", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Camera",
           "url": canon, "inLanguage": LANG.get(slug, slug), "installUrl": "https://apps.apple.com/app/id6825324464", "image": f"{SITE}/aki-camera/assets/share.jpg", "description": d["promo"],
           "featureList": [d["looks"], d["camcorder"], d["astro"], d["lens"]], "author": {"@type": "Organization", "name": "Aki", "url": f"{SITE}/aki-camera/"}}
-    cfg = {"scenes": [[place("Kyoto"), "黄金 Kogane"], [place("Fujiyoshida"), t["Grid"]], [place("Kamakura"), "Handy ’96"], [place("Okinawa"), "Astro"]],
-           "stage": [[looks_word, "雪明り Yukiakari"], ["Astro", ""], [t["Camcorder"], "Handy ’96"], [looks_word, "アキ 黄金 Kogane"]], "pause": t["Pause"], "play": t["Play"], "menu": x["menu"], "close": t["Close"]}
+    cfg = {"pause": t["Pause"], "play": t["Play"], "menu": x["menu"], "close": t["Close"]}
+    drop = grab(EN, '<canvas id="drop"', "</a>")
     cls = " ".join(["no-js", "loc"] + ([] if slug in WEST else ["sys"]) + (["upright"] if slug in UPRIGHT else []))
-    # the first screen
+    # every stop: the drop, its picture and the controls stay; the words change
+    pro = '<i class="pro">Pro</i>'; first = lambda q: re.split(r"\s*[:：]\s*", q, maxsplit=1)
+    def put(s, **k):   # the words of the elements marked data-t
+        for t_, v in k.items():
+            pat = re.compile(rf'(<(\w+)[^>]*\bdata-t="{t_}"[^>]*>).*?(</\2>)', re.S); assert len(pat.findall(s)) == 1, (slug, t_)
+            s = pat.sub("", s) if v is None else pat.sub(lambda m: m.group(1) + v + m.group(3), s)
+        return re.sub(r'\s*data-t="\w+"', "", s)
+    def stop(i, name): s = section(i); return re.sub(r'data-stop="[^"]*"', f'data-stop="{e(name)}"', s, count=1)
+    note = e(x["note_sketch"])
     film = section("film"); film = once(film, "Click me", e(PING[slug][0])); film = once(film, "Tap me", e(PING[slug][1])); film = once(film, "Skip to content", e(x["skip"]))
-    # hero
-    hero = section("top")
-    hero = re.sub(r'<a href="#release" class="issue">.*?</a>', f'<a href="#looks" class="issue">{e(x["for_iphone"])}</a>', hero, flags=re.S)
-    hero = re.sub(r'<h1 id="hero-title">.*?</h1>\s*<p>.*?</p>', f'<h1 id="hero-title">{head(x["h1"], True)}</h1>\n      <p>{e(d["tagline"])}</p>', hero, flags=re.S)
-    hero = re.sub(r'\s*<button class="watch".*?</button>', "", hero, flags=re.S)
-    for a, b in zip(["Viewfinder scenes", "Kyoto, Kogane film look", "Mount Fuji, composition guides", "Kamakura, Handy ’96 camcorder", "Night sky, Astro guide", "Pause scenes"], [looks_word, looks_word, t["Grid"], t["Camcorder"], "Astro", t["Pause"]]):
-        hero = once(hero, f'aria-label="{a}"', f'aria-label="{e(b)}"')
-    hero = once(hero, "<span>Kyoto, Japan</span>", f'<span>{e(place("Kyoto"))}</span>')
+    hero = put(section("top"), e=e(x["for_iphone"]), h=head(x["h1"]), lede=e(d["tagline"])); hero = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', r'\1alt="Aki Cam"', hero)
     # looks
-    L = section("looks"); tabs = grab(L, '<div class="tabs"', "</div>"); tabs = re.sub(r'<span class="vh">.*?</span>', "", tabs).replace('aria-label="Look collections"', f'aria-label="{e(looks_word)}"')
-    lists = L[L.index('<div class="look-list"'):L.index('<p class="look-desc"')]
-    lists = re.sub(r' data-desc="[^"]*"', ' data-desc=""', lists); lists = re.sub(r'data-alt="The torii at Miyajima rendered with the (.*?) Look"', r'data-alt="\1"', lists)
-    lists = re.sub(r'aria-label="(.*?) Looks"', lambda m: f'aria-label="{m.group(1)}"', lists)
-    strip = grab(L, '<div class="rail" id="strip"', '</div>\n  <div class="rail-nav"'); strip = strip[:strip.rindex('<div class="rail-nav"')]
+    L = put(stop("looks", looks_word), e=e(looks_word), h=head(x["h_looks"]), lede=paras(d["looks"]), choose=e(x["choose_look"]), fade=e(t["Fade"]))
+    L = re.sub(r'<span class="vh">.*?</span>', "", L).replace('aria-label="Look collections"', f'aria-label="{e(looks_word)}"').replace('aria-label="Fade"', f'aria-label="{e(t["Fade"])}"')
+    L = re.sub(r' data-desc="[^"]*"', ' data-desc=""', L); L = re.sub(r'alt="The torii at Miyajima rendered with the (.*?) Look"', r'alt="\1"', L); looks = re.sub(r'aria-label="(.*?) Looks"', lambda m: f'aria-label="{m.group(1)}"', L)
+    # seasons
+    S = put(stop("seasons", SEASONS[slug]), e=None, h=head(x["h_season"]) if "*" in x["h_season"] else e(x["h_season"]))
     def cap(m):
-        c, p = m.group(1), m.group(2).strip(); return f"<figcaption><b>{c}</b>{e(place(p))}</figcaption>"
-    strip = re.sub(r"<figcaption><b>(.*?)</b>(.*?)</figcaption>", cap, strip)
-    strip = re.sub(r'(<img [^>]*?)alt="[^"]*"(></div><figcaption><b>)(.*?)</b>(.*?)</figcaption>', lambda m: f'{m.group(1)}alt="{re.sub("<.*?>", "", m.group(3))}, {m.group(4)}"{m.group(2)}{m.group(3)}</b>{m.group(4)}</figcaption>', strip)
-    strip = once(strip, 'aria-label="Photographs of Japan in different Looks"', f'aria-label="{e(x["h_season"])}"')
-    navs = lambda s, i: re.search(rf'<div class="rail-nav" data-for="{i}">.*?</div>', s, re.S).group(0)
-    def relabel(s): return re.sub(r'(data-dir="next" )aria-label="[^"]*"', rf'\1aria-label="{e(x["next"])}"', re.sub(r'(data-dir="prev" )aria-label="[^"]*"', rf'\1aria-label="{e(x["prev"])}"', s))
-    finder = grab(L, '<figure class="finder"', "</figure>"); finder = finder.replace("The torii at Miyajima rendered with the 黄金 Kogane Look", "黄金 Kogane")
-    looks = f'''<section class="sec" id="looks" aria-labelledby="looks-title">
-  <div class="wrap">
-    <div class="head center" data-reveal>
-      <p class="eyebrow">{e(looks_word)}</p>
-      <h2 id="looks-title">{head(x["h_looks"])}</h2>
-      <p class="lede">{paras(d["looks"])}</p>
-    </div>
-    <div class="looks-grid" data-reveal>
-      {finder}
-      <div class="look-panel">
-        <label class="fade-control">{e(t["Fade"])} <input type="range" id="fade" aria-label="{e(t["Fade"])}" aria-valuetext="10%" min="0" max="100" value="10"><output for="fade">10%</output></label>
-        <h3 class="vh">{e(x["choose_look"])}</h3>
-        {tabs}
-        {lists}<p class="look-desc" id="look-desc" hidden></p>
-        <p class="note">{e(" · ".join(d["adjust"]))}</p>
-      </div>
-    </div>
-    <div class="sub" data-reveal><h3>{e(x["h_season"])}</h3></div>
-  </div>
-  {strip}{relabel(navs(L, "strip"))}
-</section>'''
-    # camcorder, stamp, lens, manual: the text changes, the things to try stay
-    def split(i, eyebrow, h, lede, body, media_alt=None):
-        s = section(i); media = s[re.search(r'<div class="split-media"', s).start():s.rindex("</div>\n</section>")]
-        if media_alt is not None: media = re.sub(r'(<img (?![^>]*fx-top)[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{e(media_alt)}"', media, count=1)
-        flip = " flip" if "split flip" in s[:260] else ""
-        return f'''<section class="sec" id="{i}">
-  <div class="wrap split{flip}">
-    <div class="split-copy">
-      <div class="split-head" data-reveal>
-        <p class="eyebrow">{eyebrow}</p>
-        <h2>{h}</h2>
-        {f'<p class="lede">{lede}</p>' if lede else ""}
-      </div>
-      <div class="split-body" data-reveal>
-        {body}
-      </div>
-    </div>
-    {media}</div>
-</section>'''
-    pro = '<i class="pro">Pro</i>'
-    sets = grab(section("camcorder"), '<div class="chips" id="sets"', "</div>"); sets = re.sub(r'data-alt="[^"]*?in the (.*?) camcorder tape color"', r'data-alt="\1"', sets).replace("Camcorder sets", e(t["Camcorder"]))
-    camcorder = split("camcorder", e(t["Camcorder"]), head(x["h_cam"]), paras(d["camcorder"]), sets + "\n        " + note, "Handy ’96")
-    opts = section("stamp-sec"); opts = opts[opts.index('<div class="opts"'):opts.index('<p class="note"')]
-    for k in ("Font", "Color", "Position"): opts = once(opts, f'<h3 class="label">{k}</h3>', f'<h3 class="label">{e(t[k])}</h3>'); opts = once(opts, f'aria-label="Date stamp {k.lower()}"', f'aria-label="{e(t[k])}"')
-    for k, w in (("Segment", "Seven-segment"), ("Terminal", "Terminal"), ("Pixel", "Dot matrix"), *((k, k) for k in ("Orange", "White", "Green", "Top left", "Top right", "Bottom left", "Bottom right"))): opts = once(opts, f">{k}</button>", f">{e(t[w])}</button>")
-    stamp = split("stamp-sec", e(t["Date stamp"]), head(x["h_stamp"]), paras(d["stamp"]), opts + note, t["Date stamp"])
-    ui = section("lens"); ui = ui[ui.index('<div class="chips" id="lens-chips"'):ui.index('<p class="note"')]
-    ui = re.sub(r'data-desc="[^"]*"', 'data-desc=""', ui)
-    for k in ("None", "Mist", "Star filter", "Fisheye"): ui = once(ui, f'data-name="{k}"', f'data-name="{e(t[k])}"'); ui = once(ui, f">{k}</button>", f">{e(t[k])}</button>")
-    ui = once(ui, ">Circle</button>", f">{e(t['Circle'])}</button>"); ui = once(ui, ">Full frame</button>", ">100%</button>"); ui = ui.replace('aria-label="Lens effects"', f'aria-label="{e(x["lens_effects"])}"').replace('aria-label="Fisheye shape"', f'aria-label="{e(t["Fisheye"])}"')
-    ui = re.sub(r'(<p class="lens-name"[^>]*>).*?</p>', rf'\1<b>{e(t["Mist"])}</b></p>', ui, flags=re.S)
-    lens = split("lens", e(x["lens_effects"]) + " " + pro, head(x["h_lens"]), paras(d["lens"]), ui + note, place("Tokyo")).replace('class="split-body"', 'class="split-body lens-ui"')
-    manual = split("pro", e(t["Manual controls"]), head(x["h_manual"]), "", '<ul class="points">' + "".join(f"<li>{e(m)}</li>" for m in d["manual"]) + "</ul>\n        " + note, "照葉 Teriha")
-    for a, b in (("Shutter speed",) * 2, ("White balance",) * 2, ("Tint",) * 2, ("Focus",) * 2): manual = once(manual, f'data-label="{a}"', f'data-label="{e(t[b])}"')
-    manual = once(manual, 'aria-label="Manual control"', f'aria-label="{e(t["Manual controls"])}"'); manual = once(manual, ">Reset to Auto<", f">{e(t['Reset to Auto'])}<")
+        c, q = m.group(2), m.group(3).strip(); return f'{re.sub(r"<.*?>", "", m.group(1))}<figcaption><b>{c}</b>{e(place(q))}</figcaption>'
+    S = re.sub(r'(<img [^>]*?)alt="[^"]*"(></div><figcaption><b>)(.*?)</b>(.*?)</figcaption>', lambda m: f'{m.group(1)}alt="{re.sub("<.*?>", "", m.group(3))}, {e(place(m.group(4).strip()))}"{m.group(2)}{m.group(3)}</b>{e(place(m.group(4).strip()))}</figcaption>', S)
+    seasons = once(S, 'aria-label="Photographs of Japan in different Looks"', f'aria-label="{e(x["h_season"].replace("*", ""))}"')
+    # camcorder, stamp, lens, manual
+    C = put(stop("camcorder", t["Camcorder"]), e=e(t["Camcorder"]), h=head(x["h_cam"]), lede=paras(d["camcorder"]), note=note); C = re.sub(r'alt="[^"]*?in the (.*?) camcorder tape color"', r'alt="\1"', C); camcorder = once(C, "Camcorder sets", e(t["Camcorder"]))
+    D = put(stop("stamp-sec", t["Date stamp"]), e=e(t["Date stamp"]), h=head(x["h_stamp"]), lede=paras(d["stamp"]), note=note)
+    for k in ("Font", "Color", "Position"): D = once(D, f'<h3 class="label">{k}</h3>', f'<h3 class="label">{e(t[k])}</h3>'); D = once(D, f'aria-label="Date stamp {k.lower()}"', f'aria-label="{e(t[k])}"')
+    for k, w in (("Segment", "Seven-segment"), ("Terminal", "Terminal"), ("Pixel", "Dot matrix"), *((k, k) for k in ("Orange", "White", "Green", "Top left", "Top right", "Bottom left", "Bottom right"))): D = once(D, f">{k}</button>", f">{e(t[w])}</button>")
+    stamp = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{e(t["Date stamp"])}"', D)
+    F = put(stop("lens", x["lens_effects"]), e=e(x["lens_effects"]) + " " + pro, h=head(x["h_lens"]), lede=paras(d["lens"]), note=note); F = re.sub(r'data-desc="[^"]*"', 'data-desc=""', F)
+    for k in ("None", "Mist", "Star filter", "Fisheye"): F = once(F, f'data-name="{k}"', f'data-name="{e(t[k])}"'); F = once(F, f">{k}</button>", f">{e(t[k])}</button>")
+    F = once(F, ">Circle</button>", f">{e(t['Circle'])}</button>"); F = once(F, ">Full frame</button>", ">100%</button>"); F = F.replace('aria-label="Lens effects"', f'aria-label="{e(x["lens_effects"])}"').replace('aria-label="Fisheye shape"', f'aria-label="{e(t["Fisheye"])}"')
+    F = re.sub(r'(<p class="lens-name"[^>]*>).*?</p>', rf'\1<b>{e(t["Mist"])}</b></p>', F, flags=re.S); lens = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{e(place("Tokyo"))}"', F)
+    N = re.sub(r'<div class="body" data-t="rows">.*?</ul>\s*</div>', lambda m: '<div class="body"><ul class="points">' + "".join(f"<li>{e(m_)}</li>" for m_ in d["manual"]) + "</ul></div>", section("pro"), flags=re.S)
+    N = put(re.sub(r'data-stop="[^"]*"', f'data-stop="{e(t["Manual controls"])}"', N, count=1), e=e(t["Manual controls"]), h=head(x["h_manual"]), lede=None)
+    for a in ("Shutter speed", "White balance", "Tint", "Focus"): N = once(N, f'data-label="{a}"', f'data-label="{e(t[a])}"')
+    N = re.sub(r'alt="Mount Fuji framed[^"]*"', 'alt="照葉 Teriha"', N); N = once(N, 'aria-label="Manual control"', f'aria-label="{e(t["Manual controls"])}"'); manual = once(N, ">Reset to Auto<", f">{e(t['Reset to Auto'])}<")
     # astro
-    A = section("update"); media = grab(A, '<div class="split-media">', "</div>\n    </div>"); media = re.sub(r'alt="[^"]*"', 'alt="Astro"', media)
-    astro = f'''<section class="sec" id="update">
-  <div class="wrap split flip">
-    <div class="split-copy">
-      <div class="split-head" data-reveal>
-        <p class="eyebrow">Astro</p>
-        <h2>{head(x["h_astro"])}</h2>
-        <p class="lede">{paras(d["astro"])}</p>
-      </div>
-      <div class="split-body" data-reveal><p class="note">{e(x["note_astro"])}</p></div>
-    </div>
-    {media}
-  </div>
-  <div class="wrap also" data-reveal>
-    <h3 class="label">{e(x["h_more"])}</h3>
-    <ul class="specs four">{"".join(f"<li>{e(m)}</li>" for m in d["more"])}</ul>
-  </div>
-</section>'''
-    alts = [d["name"], "Astro", t["Camcorder"], t["Manual controls"], looks_word, "B&W", t["Grid"], t["Date stamp"], t["Fisheye"], t["Panorama"]]
-    figs = "".join(f'<figure><div class="ph"><img src="/aki-camera/assets/l10n/{slug}/{i:02d}.webp" width="520" height="1130" loading="lazy" decoding="async" alt="{e(a)}"></div></figure>' for i, a in enumerate(alts, 1))
-    gallery = f'''<section class="sec" id="gallery">
-  <div class="wrap head center" data-reveal><h2>{head(x["h_gallery"])}</h2></div>
-  <div class="rail" id="shots" tabindex="0" role="group" aria-label="Aki Cam">{figs}</div>
-  {relabel(navs(section("gallery"), "shots"))}
-</section>'''
-    ptitle, pbody = re.split(r"\s*[:：]\s*", d["plan_packs"], maxsplit=1)
-    plans = f'''<section class="sec" id="plans">
+    A = re.sub(r'<div class="body" data-t="rows">.*?</ul>\s*</div>', lambda m: f'<div class="body"><p class="note">{e(x["note_astro"])}</p></div>', section("update"), flags=re.S)
+    astro = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', r'\1alt="Astro"', put(A, e="Astro", h=head(x["h_astro"]), lede=paras(d["astro"])))
+    # plans, everything else, the last stop
+    G = put(stop("plans", "Pro"), e=None, h=head(x["h_plans"]), lede=f'{e(d["plans_lede"])} {e(d["gift"])}')
+    plans = re.sub(r'<div class="plans">.*?</ul>\s*</div>\s*</div>', lambda m: f'<div class="plans">\n      <div class="plan port"><h3>{e(d["basic"])}</h3><p>{e(d["plan_basic"])}</p></div>\n      <div class="plan plan-pro port2"><h3>Aki Cam Pro {pro}</h3><p>{e(d["plan_pro"])}</p><p>{e(d["buy"])}</p></div>\n    </div>', G, flags=re.S); assert "Nine more" not in plans
+    ptitle, pbody = first(d["plan_packs"]); more = "".join(f"<li>{e(m)}</li>" for m in d["more"]); faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a])}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
+    questions = f'''<section class="sec more-info" id="questions" data-stop="{e(x["questions"])}" data-dock data-tint=".034,.032,.040">
   <div class="wrap">
-    <div class="head center" data-reveal>
-      <h2>{head(x["h_plans"], True)}</h2>
-      <p class="lede">{e(d["plans_lede"])} {e(d["gift"])}</p>
-    </div>
-    <div class="plans" data-reveal>
-      <div class="card plan"><h3>{e(d["basic"])}</h3><p>{e(d["plan_basic"])}</p></div>
-      <div class="card plan plan-pro"><h3>Aki Cam Pro {pro}</h3><p>{e(d["plan_pro"])}</p><p>{e(d["buy"])}</p></div>
-    </div>
-    <div class="info" data-reveal>
+    <h3 class="label">{e(x["h_more"])}</h3>
+    <ul class="specs four">{more}</ul>
+    <div class="info">
       <div class="card"><h3>{e(ptitle)}</h3><p>{e(pbody[:1].upper() + pbody[1:])}</p></div>
       <div class="card"><h3>LUT</h3><p>{e(d["luts"])}</p></div>
       <div class="card"><h3>{e(x["privacy"])}</h3><p>{e(x["priv_text"])}</p></div>
     </div>
+    <h2>{e(x["questions"])}</h2>
+    <div class="faq">{faq}</div>
   </div>
 </section>'''
-    faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a])}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
-    questions = f'''<section class="sec" id="questions">
-  <div class="wrap">
-    <div class="head center" data-reveal><h2>{e(x["questions"])}</h2></div>
-    <div class="faq" data-reveal>{faq}</div>
-  </div>
-</section>'''
-    get = section("get"); get = re.sub(r'(<h2 id="get-title">).*?</h2>\s*<p class="lede">.*?</p>', lambda m: f'{m.group(1)}{head(x["h_get"])}</h2>', get, flags=re.S)
-    get = re.sub(r'(<a class="more" href="support.html">)Support', lambda m: m.group(1) + e(x["support"]), get); get = re.sub(r'(data-slot="get"><img [^>]*?)alt="[^"]*"', r'\1alt="Aki Cam"', get); get = get.replace('alt="Aki Cam app icon"', 'alt="Aki Cam"')
+    get = put(stop("get", x["download"]), h=head(x["h_get"]), lede=None); get = re.sub(r'(<a class="more" href="support.html">)Support', lambda m: m.group(1) + e(x["support"]), get).replace('alt="Aki Cam app icon"', 'alt="Aki Cam"')
     foot = re.search(r'<footer class="foot">.*?</footer>', EN, re.S).group(0)
     for a, b in ((">Privacy</a>", f">{e(x['privacy'])}</a>"), (">Support</a>", f">{e(x['support'])}</a>"), (">Contact</a>", f">{e(x['contact'])}</a>"), ('<h2 class="label">Photographs</h2>', f'<h2 class="label">{e(x["photographs"])}</h2>'), ('aria-label="Footer"', f'aria-label="{e(x["support"])}"')): foot = once(foot, a, b)
     foot = once(foot, '<div class="credits">', f'<p class="note">{e(x["english_only"])}</p>\n    <div class="credits">'); foot = once(foot, '<div class="fine">', '<div class="fine" lang="en">')
@@ -215,13 +142,13 @@ def page(slug):
     top = f'''<header class="top">
   <a class="brand" href="#top" aria-label="Aki Cam"><img src="app-icon.webp?v=341" width="44" height="44" alt="">Aki Cam</a>
   <nav aria-label="{e(x["menu"])}" id="site-nav">
-    <a href="#update">Astro</a><a href="#looks">{e(looks_word)}</a><a href="#camcorder">{e(t["Camcorder"])}</a><a href="#pro">{e(t["Manual controls"])}</a><a href="#plans">Pro</a>
+    <a href="#looks">{e(looks_word)}</a><a href="#camcorder">{e(t["Camcorder"])}</a><a href="#pro">{e(t["Manual controls"])}</a><a href="#update">Astro</a><a href="#plans">Pro</a>
   </nav>
   {picker(slug, x["language"])}
   <a class="store" href="{store}" aria-label="{e(x["download"])}: Aki Cam, App Store">{icon}<span>{e(x["download"])}</span></a>
   <button class="menu" aria-label="{e(x["menu"])}" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
 </header>'''
-    body = "\n\n".join([film, hero, astro, looks, camcorder, stamp, lens, manual, gallery, plans, questions, get])
+    body = "\n\n".join([film, hero, looks, seasons, camcorder, stamp, lens, manual, astro, plans, questions, get])
     body = body.replace("https://apps.apple.com/app/apple-store/id6825324464?pt=129466944&amp;ct=site-cam&amp;mt=8", store).replace("Download on the App Store", f'{e(x["download"])}, App Store')
     out = f'''<!doctype html>
 <html lang="{LANG.get(slug, slug)}" class="{cls}" data-base="/aki-camera/">
@@ -251,8 +178,8 @@ def page(slug):
 </script>
 </head>
 <body>
-<a class="skip" href="#main">{e(x["skip"])}</a>
-<canvas class="stage" id="stage" aria-hidden="true"></canvas>
+<a class="skip" href="#top">{e(x["skip"])}</a>
+{drop}
 
 {top}
 <main id="main">
@@ -275,7 +202,5 @@ lib = read("shared/languages.src.js"); write("shared/languages.js", "/* Written 
 sm = read("sitemap.xml"); sm = re.sub(r"\n  <url><loc>[^<]*/[a-z-]+/aki-camera/</loc>.*?</url>", "", sm)
 sm = once(sm, "\n</urlset>", "".join(f"\n  <url><loc>{SITE}{url(s)}</loc><lastmod>{DATE}</lastmod></url>" for s in ORDER[1:]) + "\n</urlset>"); sm = re.sub(r"\n\s*\n", "\n", sm); write("sitemap.xml", sm)
 # ---- the main address links every language ---------------------------------------------------------------
-home = read("index.html"); links = "".join(f'<li><a href="{url(s)}" lang="{LANG.get(s, s)}" hreflang="{LANG.get(s, s)}" data-lang="{s}">{e("English" if s == "en" else T[s]["text"]["autonym"])}</a></li>' for s in ORDER)
-write("index.html", re.sub(r"<!-- cam-languages -->.*?<!-- /cam-languages -->", lambda m: f'<!-- cam-languages --><ul class="cam-languages">{links}</ul><!-- /cam-languages -->', home, flags=re.S))
 if f"<loc>{SITE}/</loc>" not in sm: write("sitemap.xml", once(sm, "/sitemap/0.9\">\n", f"/sitemap/0.9\">\n  <url><loc>{SITE}/</loc><lastmod>{DATE}</lastmod></url>\n"))
 print(len(T), "pages")
