@@ -576,3 +576,33 @@ body:has(.tour[open]){overflow:hidden}
 @media (min-width:1000px){.specs.four{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:374px){.top .brand{font-size:0;gap:0}.top{gap:8px}}
 @media print{.langs,.lang-bar{display:none}}
+
+/* first screen: a drop of glass, dust, and the film */
+.prologue{position:relative;isolation:isolate;overflow:hidden;height:100vh;height:100svh;min-height:420px;background:#020203;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;--r:150px}
+.prologue canvas,.prologue video{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.prologue video{object-fit:cover;background:#020203}
+.prologue canvas{opacity:0;transition:opacity .45s linear}
+.prologue.live canvas{opacity:1}
+.prologue.live{animation:none}
+.prologue.playing canvas{opacity:0;transition-duration:.28s}
+.prologue.flat canvas{display:none}
+.prologue.flat:not(.playing) video{opacity:0}
+.prologue.flat:not(.playing)::before{content:"";position:absolute;left:50%;top:50%;width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1);border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffffff24,#ffffff08 45%,#ffffff14 72%);box-shadow:inset 0 1px 2px #ffffff90,inset 0 -1px 2px #ffffff50,0 0 90px #ffffff14}
+.ping{position:absolute;z-index:2;left:min(calc(50% + var(--r)*.42),calc(100% - 172px));top:calc(50% - var(--r)*1.34);display:flex;align-items:center;gap:9px;min-height:44px;padding:7px 15px 7px 8px;border-radius:17px;font:600 14px/1 var(--display);letter-spacing:-.01em;color:#fff;white-space:nowrap;
+  background:linear-gradient(180deg,#ffffff2b,#ffffff14);box-shadow:inset 0 0 0 .5px #ffffff4d,inset 0 1px 0 #ffffff38,0 18px 44px -12px #000c;-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);
+  opacity:0;visibility:hidden;transform:translateY(12px) scale(.82);transform-origin:0 100%;transition:opacity .3s,transform .4s var(--ease),visibility 0s .4s}
+.ping img{width:28px;height:28px;border-radius:8px}
+.ping.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .75s cubic-bezier(.2,1.55,.35,1),visibility 0s;animation:bob 4.6s ease-in-out .8s infinite}
+.ping:hover{background:linear-gradient(180deg,#ffffff3d,#ffffff20)}
+.ping:active{transform:scale(.96)}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.down{position:absolute;z-index:2;left:50%;bottom:max(18px,env(safe-area-inset-bottom));width:60px;height:60px;margin-left:-30px;opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 0s 1.2s}
+.down::before{content:"";position:absolute;left:50%;top:8px;width:1px;height:44px;background:linear-gradient(180deg,transparent,#fff 50%,transparent) 0 -44px/1px 44px no-repeat,#ffffff2e;animation:fall 2.6s cubic-bezier(.6,0,.3,1) infinite}
+.prologue.seen:not(.busy) .down{opacity:.75;visibility:visible;transition:opacity 1.2s,visibility 0s}
+@keyframes fall{70%,100%{background-position:0 44px,0 0}}
+.top{transition:background .35s,box-shadow .35s,opacity .45s,transform .45s var(--ease)}
+.top.away:not(:focus-within){opacity:0;pointer-events:none;transform:translateY(-14px)}
+.prologue+.opening{scroll-margin-top:calc(-16px - var(--bar))}
+.no-js .prologue{display:none}
+@media (prefers-reduced-motion:reduce){.ping.on,.down::before{animation:none}}
+@media print{.prologue{display:none}}

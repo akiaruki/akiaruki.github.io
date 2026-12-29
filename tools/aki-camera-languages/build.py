@@ -4,7 +4,7 @@ Usage: python tools/aki-camera-languages/build.py"""
 import html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
-SITE = "https://akiaruki.github.io"; DATE = "2026-12-28"
+SITE = "https://akiaruki.github.io"; DATE = "2026-12-29"
 T = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))
 # hreflang values each page answers to
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"],
@@ -17,6 +17,14 @@ PLACES = {  # Latin place names elsewhere
     "ko": {"Kyoto": "교토", "Fujiyoshida": "후지요시다", "Kamakura": "가마쿠라", "Okinawa": "오키나와", "Tokyo": "도쿄", "Higashiyama, Kyoto": "교토 히가시야마", "Gion Matsuri, Kyoto": "교토 기온 마쓰리", "Jingu Gaien, Tokyo": "도쿄 진구가이엔", "Sapporo, Hokkaido": "홋카이도 삿포로", "Roppongi, Tokyo": "도쿄 롯폰기", "Miyajima, Hiroshima": "히로시마 미야지마", "Tokyo International Forum": "도쿄 국제포럼"},
     "zh-hans": {"Kyoto": "京都", "Fujiyoshida": "富士吉田", "Kamakura": "镰仓", "Okinawa": "冲绳", "Tokyo": "东京", "Higashiyama, Kyoto": "京都东山", "Gion Matsuri, Kyoto": "京都祇园祭", "Jingu Gaien, Tokyo": "东京神宫外苑", "Sapporo, Hokkaido": "北海道札幌", "Roppongi, Tokyo": "东京六本木", "Miyajima, Hiroshima": "广岛宫岛", "Tokyo International Forum": "东京国际论坛大厦"},
     "zh-hant": {"Kyoto": "京都", "Fujiyoshida": "富士吉田", "Kamakura": "鎌倉", "Okinawa": "沖繩", "Tokyo": "東京", "Higashiyama, Kyoto": "京都東山", "Gion Matsuri, Kyoto": "京都祇園祭", "Jingu Gaien, Tokyo": "東京神宮外苑", "Sapporo, Hokkaido": "北海道札幌", "Roppongi, Tokyo": "東京六本木", "Miyajima, Hiroshima": "廣島宮島", "Tokyo International Forum": "東京國際論壇大樓"},
+}
+PING = {  # the note on the first screen: with a mouse, on a touch screen
+    "ca": ("Fes clic aquí", "Toca aquí"), "cs": ("Klikni sem", "Klepni sem"), "da": ("Klik her", "Tryk her"), "de": ("Klick mich", "Tipp mich an"), "el": ("Κάνε κλικ εδώ", "Πάτησε εδώ"),
+    "es": ("Haz clic aquí", "Toca aquí"), "es-mx": ("Haz clic aquí", "Toca aquí"), "fi": ("Klikkaa tästä", "Napauta tästä"), "fr": ("Cliquez ici", "Touchez ici"), "fr-ca": ("Cliquez ici", "Touchez ici"),
+    "hi": ("यहाँ क्लिक करें", "यहाँ टैप करें"), "hr": ("Klikni ovdje", "Dodirni ovdje"), "hu": ("Kattints ide", "Koppints ide"), "id": ("Klik di sini", "Ketuk di sini"), "it": ("Clicca qui", "Tocca qui"),
+    "ja": ("クリックしてね", "タップしてね"), "ko": ("클릭해 보세요", "눌러 보세요"), "ms": ("Klik di sini", "Ketik di sini"), "nl": ("Klik hier", "Tik hier"), "no": ("Klikk her", "Trykk her"), "pl": ("Kliknij tutaj", "Stuknij tutaj"),
+    "pt-br": ("Clique aqui", "Toque aqui"), "pt-pt": ("Clique aqui", "Toque aqui"), "ro": ("Apasă aici", "Atinge aici"), "ru": ("Нажми сюда", "Нажми сюда"), "sk": ("Klikni sem", "Ťukni sem"), "sv": ("Klicka här", "Tryck här"),
+    "th": ("คลิกที่นี่", "แตะที่นี่"), "tr": ("Buraya tıkla", "Buraya dokun"), "uk": ("Натисни тут", "Натисни тут"), "vi": ("Nhấp vào đây", "Chạm vào đây"), "zh-hans": ("点我", "点我"), "zh-hant": ("點我", "點我"),
 }
 e = lambda s: html.escape(s, quote=True)
 PHRASES = False   # upright pages: the two halves of a headline break between them, not inside a word
@@ -67,6 +75,8 @@ def page(slug):
     cfg = {"scenes": [[place("Kyoto"), "黄金 Kogane"], [place("Fujiyoshida"), t["Grid"]], [place("Kamakura"), "Handy ’96"], [place("Okinawa"), "Astro"]],
            "stage": [[looks_word, "雪明り Yukiakari"], ["Astro", ""], [t["Camcorder"], "Handy ’96"], [looks_word, "アキ 黄金 Kogane"]], "pause": t["Pause"], "play": t["Play"], "menu": x["menu"], "close": t["Close"]}
     cls = " ".join(["no-js", "loc"] + ([] if slug in WEST else ["sys"]) + (["upright"] if slug in UPRIGHT else []))
+    # the first screen
+    film = section("film"); film = once(film, "Click me", e(PING[slug][0])); film = once(film, "Tap me", e(PING[slug][1])); film = once(film, "Skip to content", e(x["skip"]))
     # hero
     hero = section("top")
     hero = re.sub(r'<a href="#release" class="issue">.*?</a>', f'<a href="#looks" class="issue">{e(x["for_iphone"])}</a>', hero, flags=re.S)
@@ -211,7 +221,7 @@ def page(slug):
   <a class="store" href="{store}" aria-label="{e(x["download"])}: Aki Cam, App Store">{icon}<span>{e(x["download"])}</span></a>
   <button class="menu" aria-label="{e(x["menu"])}" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
 </header>'''
-    body = "\n\n".join([hero, astro, looks, camcorder, stamp, lens, manual, gallery, plans, questions, get])
+    body = "\n\n".join([film, hero, astro, looks, camcorder, stamp, lens, manual, gallery, plans, questions, get])
     body = body.replace("https://apps.apple.com/app/apple-store/id6825324464?pt=129466944&amp;ct=site-cam&amp;mt=8", store).replace("Download on the App Store", f'{e(x["download"])}, App Store')
     out = f'''<!doctype html>
 <html lang="{LANG.get(slug, slug)}" class="{cls}" data-base="/aki-camera/">

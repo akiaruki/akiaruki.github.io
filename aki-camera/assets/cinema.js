@@ -13,9 +13,10 @@ menu.onclick = () => toggleNav(!nav.classList.contains('open'));
 document.addEventListener('click', e => { if (!menu.contains(e.target)) toggleNav(false); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { toggleNav(false); menu.focus(); } });
 function scroll() {
-  nav.classList.toggle('solid', scrollY > 24);
-  if (scrollY > cover.clientHeight * 1.2) return;
-  cover.style.setProperty('--scroll', prefs.matches ? 0 : Math.max(0,Math.min(1,scrollY / cover.clientHeight)));
+  const y = scrollY - cover.offsetTop;             // the film's screen comes before this one
+  nav.classList.toggle('solid', y > 24);
+  if (y > cover.clientHeight * 1.2) return;
+  cover.style.setProperty('--scroll', prefs.matches ? 0 : Math.max(0,Math.min(1,y / cover.clientHeight)));
 }
 addEventListener('scroll',scroll,{passive:true}); scroll();
 const page = window.AKI_PAGE;                      // a page in another language brings its own names

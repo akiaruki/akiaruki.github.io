@@ -75,7 +75,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon-tab.svg?v=20261221">
 <link rel="apple-touch-icon" href="app-icon.png?v=341">
 <link rel="preload" as="image" type="image/webp" href="assets/cam331/kyoto-phone.webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/app.css?v=20261224">
+<link rel="stylesheet" href="assets/app.css?v=20261229">
 <script>document.documentElement.className="js"</script>
 <script type="application/ld+json">
 {
@@ -131,6 +131,12 @@
   <button class="menu" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
 </header>
 <main id="main">
+<section class="prologue" id="film" aria-label="Aki Cam">
+  <video muted playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+  <canvas aria-hidden="true"></canvas>
+  <button class="ping" type="button" data-tap="Tap me"><img src="app-icon.webp?v=341" width="28" height="28" alt=""><span>Click me</span><span class="vh">Aki Cam</span></button>
+  <a class="down" href="#top" aria-label="Skip to content"></a>
+</section>
 <section class="opening" id="top" aria-labelledby="hero-title" data-scene="0">
   <div class="landscape" aria-hidden="true">
     <img src="assets/cam331/kyoto.webp" srcset="assets/cam331/kyoto-sm.webp 780w, assets/cam331/kyoto.webp 1440w" sizes="100vw" fetchpriority="high" alt="">
@@ -526,7 +532,8 @@
 </footer>
 
 <script defer src="assets/app.js?v=20261222"></script>
-<script defer src="assets/cinema.js?v=20261224"></script>
+<script defer src="assets/cinema.js?v=20261229"></script>
+<script defer src="assets/film.js?v=20261229"></script>
 <script src="../shared/languages.js" defer></script>
 </body>
 </html>
