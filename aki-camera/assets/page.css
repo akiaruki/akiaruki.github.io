@@ -482,3 +482,4 @@ h1 em,h2 em{font:italic 600 1.18em/.81 Cormorant,Georgia,serif;letter-spacing:-.
 /* the offer of another language stays on the first screen */
 .lang-bar{transition:opacity .3s,visibility 0s}body:has(.top:not(.away)) .lang-bar{opacity:0;visibility:hidden}
 @media (max-width:899px) and (max-height:720px){#seasons .rail{--card:min(60vw,calc((100svh - 410px)*.75));padding-top:18px}#seasons .track{margin-bottom:26px}#seasons .pin{padding-bottom:20px}}
+html{scroll-padding-top:0;overflow-x:clip}.more-info{scroll-margin-top:60px}
