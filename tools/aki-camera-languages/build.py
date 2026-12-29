@@ -6,6 +6,8 @@ import html, json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 SITE = "https://akiaruki.github.io"; DATE = "2026-12-29"
 T = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))
+F_ = json.load(open(os.path.join(HERE, "features.json"), encoding="utf-8"))   # the names of the features, as the app itself writes them
+SETS = "Shoulder ’89, Reel ’76, Security ’94, Handy ’96, Night ’99, Wide DV ’03, Phone ’04, Pocket ’05, Mini HD ’08, Action ’12".split(", ")
 # hreflang values each page answers to
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"],
         "no": ["no", "nb"], "zh-hans": ["zh-Hans", "zh-CN", "zh-SG"], "zh-hant": ["zh-Hant", "zh-TW", "zh-HK"]}
@@ -73,7 +75,7 @@ def page(slug):
     title = f'{d["name"]} | {d["subtitle"]}'; canon = SITE + url(slug); store = f"https://apps.apple.com/app/apple-store/id6825324464?pt=129466944&amp;ct=site-cam-{slug}&amp;mt=8"
     looks_word = t["Looks"]; note = f'<p class="note">{e(x["note_sketch"])}</p>'
     icon = grab(EN, '<svg viewBox="0 0 24 24" width="18" height="18"', "</svg>")
-    ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": d["name"], "alternateName": "Aki Cam", "operatingSystem": "iOS", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Camera",
+    ld = {"@context": "https://schema.org", "@type": "MobileApplication", "@id": f"{SITE}/aki-camera/#app", "name": d["name"], "alternateName": "Aki Cam", "operatingSystem": "iOS 18+", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Camera",
           "url": canon, "inLanguage": LANG.get(slug, slug), "installUrl": "https://apps.apple.com/app/id6825324464", "image": f"{SITE}/aki-camera/assets/share.jpg", "description": d["promo"],
           "featureList": [d["looks"], d["camcorder"], d["astro"], d["lens"]], "author": {"@type": "Organization", "name": "Aki", "url": f"{SITE}/aki-camera/"}}
     cfg = {"pause": t["Pause"], "play": t["Play"], "menu": x["menu"], "close": t["Close"]}
@@ -120,11 +122,14 @@ def page(slug):
     # plans, everything else, the last stop
     G = put(stop("plans", "Pro"), e=None, h=head(x["h_plans"]), lede=f'{e(d["plans_lede"])} {e(d["gift"])}')
     plans = re.sub(r'<div class="plans">.*?</ul>\s*</div>\s*</div>', lambda m: f'<div class="plans">\n      <div class="plan port"><h3>{e(d["basic"])}</h3><p>{e(d["plan_basic"])}</p></div>\n      <div class="plan plan-pro port2"><h3>Aki Cam Pro {pro}</h3><p>{e(d["plan_pro"])}</p><p>{e(d["buy"])}</p></div>\n    </div>', G, flags=re.S); assert "Nine more" not in plans
-    ptitle, pbody = first(d["plan_packs"]); more = "".join(f"<li>{e(m)}</li>" for m in d["more"]); faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a])}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
+    ptitle, pbody = first(d["plan_packs"]); n = F_[slug]; dot = lambda names: " · ".join(e(v) for v in names)
+    rows = [(looks_word, dot(["86 Looks"] + n["looks"])), (t["Camcorder"], dot(SETS)), (t["Date stamp"], dot([t["Font"], t["Color"], t["Position"]])), (x["lens_effects"], dot(n["effects"]) + " " + pro), ("Astro", dot(n["astro"]) + " " + pro), (n["heads"][0], dot(n["photo"])),
+            (n["heads"][1], dot(n["video"])), (t["Manual controls"], dot(n["manual"])), (n["heads"][2], dot(n["grid"])), ("+", e(d["more"][3]) + " " + dot(n["more"]))]
+    sheet = "".join(f"<div><dt>{e(a)}</dt><dd>{b}</dd></div>" for a, b in rows); faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a])}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
     questions = f'''<section class="sec more-info" id="questions" data-stop="{e(x["questions"])}" data-dock data-tint=".034,.032,.040">
   <div class="wrap">
-    <h3 class="label">{e(x["h_more"])}</h3>
-    <ul class="specs four">{more}</ul>
+    <h2>{e(x["h_more"])}</h2>
+    <dl class="sheet">{sheet}</dl>
     <div class="info">
       <div class="card"><h3>{e(ptitle)}</h3><p>{e(pbody[:1].upper() + pbody[1:])}</p></div>
       <div class="card"><h3>LUT</h3><p>{e(d["luts"])}</p></div>
@@ -137,7 +142,7 @@ def page(slug):
     get = put(stop("get", x["download"]), h=head(x["h_get"]), lede=None); get = re.sub(r'(<a class="more" href="support.html">)Support', lambda m: m.group(1) + e(x["support"]), get).replace('alt="Aki Cam app icon"', 'alt="Aki Cam"')
     foot = re.search(r'<footer class="foot">.*?</footer>', EN, re.S).group(0)
     for a, b in ((">Privacy</a>", f">{e(x['privacy'])}</a>"), (">Support</a>", f">{e(x['support'])}</a>"), (">Contact</a>", f">{e(x['contact'])}</a>"), ('<h2 class="label">Photographs</h2>', f'<h2 class="label">{e(x["photographs"])}</h2>'), ('aria-label="Footer"', f'aria-label="{e(x["support"])}"')): foot = once(foot, a, b)
-    foot = once(foot, '<div class="credits">', f'<p class="note">{e(x["english_only"])}</p>\n    <div class="credits">'); foot = once(foot, '<div class="fine">', '<div class="fine" lang="en">')
+    foot = once(foot, '<a href="features/">Features</a>\n        ', ""); foot = once(foot, '<div class="credits">', f'<p class="note">{e(x["english_only"])}</p>\n    <div class="credits">'); foot = once(foot, '<div class="fine">', '<div class="fine" lang="en">')
     tail = EN[EN.index("</footer>") + 9:]
     top = f'''<header class="top">
   <a class="brand" href="#top" aria-label="Aki Cam"><img src="app-icon.webp?v=341" width="44" height="44" alt="">Aki Cam</a>

@@ -1,0 +1,3038 @@
+{
+ "ca": {
+  "looks": [
+   "Suggerir Looks",
+   "Intensitat",
+   "Esvaït",
+   "Calidesa",
+   "Suavitat",
+   "Gra",
+   "Vinyeta",
+   "Les meves LUT"
+  ],
+  "effects": [
+   "Infraroig",
+   "Ull de peix",
+   "Moviment difús",
+   "Zoom difús",
+   "Franges de color",
+   "Mist",
+   "Halació",
+   "Filtre estrella",
+   "Fuites de llum",
+   "Cremada de pel·lícula",
+   "Pols i ratllades",
+   "Doble exposició"
+  ],
+  "astro": [
+   "Estels",
+   "Traces"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nit",
+   "Exposició llarga",
+   "Traços de llum",
+   "Ràfega",
+   "Panoràmica",
+   "Carrusel",
+   "Temporitzador",
+   "Flaix"
+  ],
+  "video": [
+   "Càmera lenta",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Desa també una còpia etalonada",
+   "Codi de temps",
+   "Claqueta",
+   "Unitat externa",
+   "Indicadors d'àudio",
+   "Monitoratge"
+  ],
+  "manual": [
+   "ISO",
+   "Obturador",
+   "Balanç de blancs",
+   "Matís",
+   "Enfocament",
+   "Compensació d'exposició",
+   "Bloqueig d'exposició",
+   "Histograma",
+   "Focus peaking",
+   "Nivell",
+   "Zebres",
+   "Forma d'ona",
+   "Color fals"
+  ],
+  "grid": [
+   "Terços",
+   "Ajustable",
+   "Proporció àuria",
+   "Espiral",
+   "Centre",
+   "Diagonals",
+   "Graella fina"
+  ],
+  "more": [
+   "Cerca",
+   "Compartir amb crèdit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Vídeo",
+   "Graella"
+  ]
+ },
+ "cs": {
+  "looks": [
+   "Navrhovat Looky",
+   "Síla",
+   "Vyblednutí",
+   "Teplo",
+   "Měkkost",
+   "Zrno",
+   "Viněta",
+   "Moje LUT"
+  ],
+  "effects": [
+   "Infračervené",
+   "Rybí oko",
+   "Pohybové rozmazání",
+   "Zoomové rozmazání",
+   "Barevné lemování",
+   "Mist",
+   "Halation",
+   "Hvězdicový filtr",
+   "Světelné úniky",
+   "Film burn",
+   "Prach a škrábance",
+   "Dvojitá expozice"
+  ],
+  "astro": [
+   "Hvězdy",
+   "Stopy"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noc",
+   "Dlouhá expozice",
+   "Světelné stopy",
+   "Série",
+   "Panorama",
+   "Karusel",
+   "Časovač",
+   "Blesk"
+  ],
+  "video": [
+   "Zpomalení",
+   "Časosběr",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Uložit také kopii s Lookem",
+   "Timecode",
+   "Klapka",
+   "Externí disk",
+   "Měřiče zvuku",
+   "Monitorování"
+  ],
+  "manual": [
+   "ISO",
+   "Čas závěrky",
+   "Vyvážení bílé",
+   "Odstín",
+   "Zaostření",
+   "Korekce expozice",
+   "Zámek expozice",
+   "Histogram",
+   "Focus peaking",
+   "Vodováha",
+   "Zebry",
+   "Waveform",
+   "Falešné barvy"
+  ],
+  "grid": [
+   "Třetiny",
+   "Nastavitelná",
+   "Zlatý řez",
+   "Spirála",
+   "Střed",
+   "Úhlopříčky",
+   "Jemná mřížka"
+  ],
+  "more": [
+   "Hledat",
+   "Sdílet s podpisem",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Mřížka"
+  ]
+ },
+ "da": {
+  "looks": [
+   "Foreslå Looks",
+   "Styrke",
+   "Falming",
+   "Varme",
+   "Blødhed",
+   "Korn",
+   "Vignet",
+   "Mine LUT'er"
+  ],
+  "effects": [
+   "Infrared",
+   "Fisheye",
+   "Motion blur",
+   "Zoom blur",
+   "Farvekanter",
+   "Mist",
+   "Halation",
+   "Stjernefilter",
+   "Lyslækager",
+   "Film burn",
+   "Støv og ridser",
+   "Dobbelteksponering"
+  ],
+  "astro": [
+   "Stjerner",
+   "Spor"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nat",
+   "Lang eksponering",
+   "Lysstriber",
+   "Serie",
+   "Panorama",
+   "Karrusel",
+   "Timer",
+   "Blitz"
+  ],
+  "video": [
+   "Slowmotion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Gem også en graderet kopi",
+   "Timecode",
+   "Klaptavle",
+   "Ekstern disk",
+   "Lydmålere",
+   "Monitorering"
+  ],
+  "manual": [
+   "ISO",
+   "Lukkertid",
+   "Hvidbalance",
+   "Farvetone",
+   "Fokus",
+   "Eksponeringskorrektion",
+   "Eksponeringslås",
+   "Histogram",
+   "Focus peaking",
+   "Vaterpas",
+   "Zebraer",
+   "Waveform",
+   "Falsk farve"
+  ],
+  "grid": [
+   "Tredjedele",
+   "Justerbart",
+   "Det gyldne snit",
+   "Spiral",
+   "Midte",
+   "Diagonaler",
+   "Fint gitter"
+  ],
+  "more": [
+   "Søg",
+   "Del med kredit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Gitter"
+  ]
+ },
+ "de": {
+  "looks": [
+   "Looks vorschlagen",
+   "Stärke",
+   "Verblassen",
+   "Wärme",
+   "Weichheit",
+   "Korn",
+   "Vignette",
+   "Meine LUTs"
+  ],
+  "effects": [
+   "Infrarot",
+   "Fisheye",
+   "Bewegungsunschärfe",
+   "Zoomunschärfe",
+   "Farbsäume",
+   "Mist",
+   "Halation",
+   "Sternfilter",
+   "Lichtlecks",
+   "Filmbrand",
+   "Staub & Kratzer",
+   "Doppelbelichtung"
+  ],
+  "astro": [
+   "Sterne",
+   "Spuren"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nacht",
+   "Langzeitbelichtung",
+   "Lichtspuren",
+   "Serienbild",
+   "Panorama",
+   "Karussell",
+   "Timer",
+   "Blitz"
+  ],
+  "video": [
+   "Zeitlupe",
+   "Zeitraffer",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Auch bearbeitete Kopie sichern",
+   "Timecode",
+   "Klappe",
+   "Externes Laufwerk",
+   "Audiopegel",
+   "Monitoring"
+  ],
+  "manual": [
+   "ISO",
+   "Verschlusszeit",
+   "Weißabgleich",
+   "Tönung",
+   "Fokus",
+   "Belichtungskorrektur",
+   "Belichtungssperre",
+   "Histogramm",
+   "Fokus-Peaking",
+   "Wasserwaage",
+   "Zebras",
+   "Waveform",
+   "Falschfarben"
+  ],
+  "grid": [
+   "Drittel",
+   "Verstellbar",
+   "Goldener Schnitt",
+   "Spirale",
+   "Mitte",
+   "Diagonalen",
+   "Feines Raster"
+  ],
+  "more": [
+   "Suchen",
+   "Mit Credit teilen",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Raster"
+  ]
+ },
+ "el": {
+  "looks": [
+   "Προτάσεις Looks",
+   "Ένταση",
+   "Ξεθώριασμα",
+   "Θερμότητα",
+   "Απαλότητα",
+   "Κόκκος",
+   "Βινιέτα",
+   "Τα LUT μου"
+  ],
+  "effects": [
+   "Υπέρυθρο",
+   "Fisheye",
+   "Θόλωμα κίνησης",
+   "Θόλωμα ζουμ",
+   "Χρωματική εκτροπή",
+   "Ομίχλη",
+   "Halation",
+   "Φίλτρο αστεριού",
+   "Διαρροές φωτός",
+   "Καμένο φιλμ",
+   "Σκόνη και γδαρσίματα",
+   "Διπλή έκθεση"
+  ],
+  "astro": [
+   "Αστέρια",
+   "Ίχνη"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Νύχτα",
+   "Μεγάλη έκθεση",
+   "Ίχνη φωτός",
+   "Ριπή",
+   "Πανόραμα",
+   "Καρουζέλ",
+   "Χρονόμετρο",
+   "Φλας"
+  ],
+  "video": [
+   "Αργή κίνηση",
+   "Χρονοπαρέλαση",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Αποθήκευση και αντίγραφο με Look",
+   "Timecode",
+   "Κλακέτα",
+   "Εξωτερικός δίσκος",
+   "Μετρητές ήχου",
+   "Έλεγχος"
+  ],
+  "manual": [
+   "ISO",
+   "Ταχύτητα κλείστρου",
+   "Ισορροπία λευκού",
+   "Απόχρωση",
+   "Εστίαση",
+   "Αντιστάθμιση έκθεσης",
+   "Κλείδωμα έκθεσης",
+   "Ιστόγραμμα",
+   "Focus peaking",
+   "Αλφάδι",
+   "Ζέβρες",
+   "Κυματομορφή",
+   "Ψευδή χρώματα"
+  ],
+  "grid": [
+   "Τρίτα",
+   "Ρυθμιζόμενο",
+   "Χρυσή τομή",
+   "Σπείρα",
+   "Κέντρο",
+   "Διαγώνιοι",
+   "Λεπτό πλέγμα"
+  ],
+  "more": [
+   "Αναζήτηση",
+   "Κοινή χρήση με αναφορά",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Φωτογραφία",
+   "Βίντεο",
+   "Πλέγμα"
+  ]
+ },
+ "es": {
+  "looks": [
+   "Sugerir Looks",
+   "Intensidad",
+   "Desvaído",
+   "Calidez",
+   "Suavidad",
+   "Grano",
+   "Viñeta",
+   "Mis LUT"
+  ],
+  "effects": [
+   "Infrarrojo",
+   "Ojo de pez",
+   "Desenfoque de movimiento",
+   "Desenfoque de zoom",
+   "Bordes de color",
+   "Mist",
+   "Halación",
+   "Filtro estrella",
+   "Fugas de luz",
+   "Película quemada",
+   "Polvo y arañazos",
+   "Doble exposición"
+  ],
+  "astro": [
+   "Estrellas",
+   "Trazos"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noche",
+   "Exposición larga",
+   "Estelas de luz",
+   "Ráfaga",
+   "Panorámica",
+   "Carrusel",
+   "Temporizador",
+   "Flash"
+  ],
+  "video": [
+   "Cámara lenta",
+   "Timelapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Guardar también una copia con look",
+   "Código de tiempo",
+   "Claqueta",
+   "Unidad externa",
+   "Medidores de audio",
+   "Monitorización"
+  ],
+  "manual": [
+   "ISO",
+   "Velocidad de obturación",
+   "Balance de blancos",
+   "Matiz",
+   "Enfoque",
+   "Compensación de exposición",
+   "Bloqueo AE",
+   "Histograma",
+   "Focus peaking",
+   "Nivel",
+   "Zebras",
+   "Forma de onda",
+   "Falso color"
+  ],
+  "grid": [
+   "Tercios",
+   "Ajustable",
+   "Proporción áurea",
+   "Espiral",
+   "Centro",
+   "Diagonales",
+   "Cuadrícula fina"
+  ],
+  "more": [
+   "Buscar",
+   "Compartir con crédito",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Vídeo",
+   "Cuadrícula"
+  ]
+ },
+ "fi": {
+  "looks": [
+   "Ehdota Lookeja",
+   "Voimakkuus",
+   "Haalistus",
+   "Lämpö",
+   "Pehmeys",
+   "Rae",
+   "Vinjetti",
+   "Omat LUT:it"
+  ],
+  "effects": [
+   "Infrapuna",
+   "Kalansilmä",
+   "Liikesumennus",
+   "Zoom-sumennus",
+   "Värireunat",
+   "Mist",
+   "Halation",
+   "Tähtisuodatin",
+   "Valovuodot",
+   "Filmin palo",
+   "Pöly ja naarmut",
+   "Kaksoisvalotus"
+  ],
+  "astro": [
+   "Tähdet",
+   "Juovat"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Yö",
+   "Pitkä valotus",
+   "Valojuovat",
+   "Sarjakuvaus",
+   "Panoraama",
+   "Karuselli",
+   "Ajastin",
+   "Salama"
+  ],
+  "video": [
+   "Hidastus",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Tallenna myös värisäädetty kopio",
+   "Aikakoodi",
+   "Klaffi",
+   "Ulkoinen asema",
+   "Äänimittarit",
+   "Valvonta"
+  ],
+  "manual": [
+   "ISO",
+   "Suljinaika",
+   "Valkotasapaino",
+   "Värisävy",
+   "Tarkennus",
+   "Valotuksen korjaus",
+   "Valotuksen lukitus",
+   "Histogrammi",
+   "Focus peaking",
+   "Vaaka",
+   "Zebrat",
+   "Aaltomuoto",
+   "Valeväri"
+  ],
+  "grid": [
+   "Kolmannekset",
+   "Säädettävä",
+   "Kultainen leikkaus",
+   "Spiraali",
+   "Keskipiste",
+   "Diagonaalit",
+   "Tiheä ruudukko"
+  ],
+  "more": [
+   "Hae",
+   "Jaa merkinnällä",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Kuva",
+   "Video",
+   "Ruudukko"
+  ]
+ },
+ "fr": {
+  "looks": [
+   "Suggérer des Looks",
+   "Intensité",
+   "Délavé",
+   "Chaleur",
+   "Douceur",
+   "Grain",
+   "Vignette",
+   "Mes LUT"
+  ],
+  "effects": [
+   "Infrarouge",
+   "Fisheye",
+   "Flou de mouvement",
+   "Flou de zoom",
+   "Franges colorées",
+   "Brume",
+   "Halation",
+   "Filtre étoile",
+   "Fuites de lumière",
+   "Brûlure de pellicule",
+   "Poussière et rayures",
+   "Double exposition"
+  ],
+  "astro": [
+   "Étoiles",
+   "Traînées"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nuit",
+   "Pose longue",
+   "Traînées lumineuses",
+   "Rafale",
+   "Panoramique",
+   "Carrousel",
+   "Minuteur",
+   "Flash"
+  ],
+  "video": [
+   "Ralenti",
+   "Accéléré",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Aussi une copie étalonnée",
+   "Timecode",
+   "Clap",
+   "Disque externe",
+   "Indicateurs audio",
+   "Surveillance"
+  ],
+  "manual": [
+   "ISO",
+   "Vitesse d'obturation",
+   "Balance des blancs",
+   "Teinte",
+   "Mise au point",
+   "Correction d'exposition",
+   "Verrou d'exposition",
+   "Histogramme",
+   "Focus peaking",
+   "Niveau",
+   "Zébras",
+   "Forme d'onde",
+   "Fausses couleurs"
+  ],
+  "grid": [
+   "Tiers",
+   "Réglable",
+   "Nombre d'or",
+   "Spirale",
+   "Centre",
+   "Diagonales",
+   "Grille fine"
+  ],
+  "more": [
+   "Rechercher",
+   "Partager avec crédit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Photo",
+   "Vidéo",
+   "Grille"
+  ]
+ },
+ "hi": {
+  "looks": [
+   "लुक सुझाएँ",
+   "स्ट्रेंथ",
+   "फ़ेड",
+   "गर्माहट",
+   "कोमलता",
+   "ग्रेन",
+   "विनेट",
+   "मेरे LUT"
+  ],
+  "effects": [
+   "इन्फ़्रारेड",
+   "फ़िशआई",
+   "मोशन ब्लर",
+   "ज़ूम ब्लर",
+   "कलर फ़्रिंजिंग",
+   "मिस्ट",
+   "हैलेशन",
+   "स्टार फ़िल्टर",
+   "लाइट लीक",
+   "फ़िल्म बर्न",
+   "धूल और खरोंच",
+   "डबल एक्सपोज़र"
+  ],
+  "astro": [
+   "तारे",
+   "ट्रेल"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "नाइट",
+   "लॉन्ग एक्सपोज़र",
+   "लाइट ट्रेल",
+   "बर्स्ट",
+   "पैनोरमा",
+   "कैरोसेल",
+   "टाइमर",
+   "फ़्लैश"
+  ],
+  "video": [
+   "स्लो-मोशन",
+   "टाइम-लैप्स",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "ग्रेडेड कॉपी भी सेव करें",
+   "टाइमकोड",
+   "स्लेट",
+   "एक्सटर्नल ड्राइव",
+   "ऑडियो मीटर",
+   "मॉनिटरिंग"
+  ],
+  "manual": [
+   "ISO",
+   "शटर स्पीड",
+   "व्हाइट बैलेंस",
+   "टिंट",
+   "फ़ोकस",
+   "एक्सपोज़र कंपेंसेशन",
+   "एक्सपोज़र लॉक",
+   "हिस्टोग्राम",
+   "फ़ोकस पीकिंग",
+   "लेवल",
+   "ज़ेब्रा",
+   "वेवफ़ॉर्म",
+   "फ़ॉल्स कलर"
+  ],
+  "grid": [
+   "तिहाई",
+   "एडजस्टेबल",
+   "स्वर्ण अनुपात",
+   "सर्पिल",
+   "केंद्र",
+   "विकर्ण",
+   "बारीक ग्रिड"
+  ],
+  "more": [
+   "खोजें",
+   "क्रेडिट के साथ शेयर करें",
+   "Apple Watch"
+  ],
+  "heads": [
+   "फ़ोटो",
+   "वीडियो",
+   "ग्रिड"
+  ]
+ },
+ "hr": {
+  "looks": [
+   "Predlaži Lookove",
+   "Jačina",
+   "Blijeđenje",
+   "Toplina",
+   "Mekoća",
+   "Zrno",
+   "Vinjeta",
+   "Moji LUT-ovi"
+  ],
+  "effects": [
+   "Infracrveno",
+   "Riblje oko",
+   "Zamućenje pokreta",
+   "Zamućenje zumiranja",
+   "Obojeni rubovi",
+   "Mist",
+   "Halation",
+   "Zvjezdani filtar",
+   "Curenje svjetla",
+   "Film burn",
+   "Prašina i ogrebotine",
+   "Dvostruka ekspozicija"
+  ],
+  "astro": [
+   "Zvijezde",
+   "Tragovi"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noć",
+   "Duga ekspozicija",
+   "Tragovi svjetla",
+   "Serija",
+   "Panorama",
+   "Karusel",
+   "Tajmer",
+   "Bljeskalica"
+  ],
+  "video": [
+   "Usporeni snimak",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Spremi i kopiju s Lookom",
+   "Timecode",
+   "Klapa",
+   "Vanjski disk",
+   "Mjerači zvuka",
+   "Nadzor"
+  ],
+  "manual": [
+   "ISO",
+   "Brzina zatvarača",
+   "Balans bijele",
+   "Nijansa",
+   "Fokus",
+   "Kompenzacija ekspozicije",
+   "Blokada ekspozicije",
+   "Histogram",
+   "Focus peaking",
+   "Libela",
+   "Zebre",
+   "Waveform",
+   "Lažne boje"
+  ],
+  "grid": [
+   "Trećine",
+   "Podesiva",
+   "Zlatni rez",
+   "Spirala",
+   "Središte",
+   "Dijagonale",
+   "Fina mreža"
+  ],
+  "more": [
+   "Traži",
+   "Dijeli s potpisom",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Mreža"
+  ]
+ },
+ "hu": {
+  "looks": [
+   "Lookok ajánlása",
+   "Erősség",
+   "Fakítás",
+   "Melegség",
+   "Lágyság",
+   "Szemcse",
+   "Vignetta",
+   "Saját LUT-ok"
+  ],
+  "effects": [
+   "Infravörös",
+   "Halszem",
+   "Mozgáselmosás",
+   "Zoomelmosás",
+   "Színszegély",
+   "Mist",
+   "Halation",
+   "Csillagszűrő",
+   "Fényszivárgás",
+   "Filmégés",
+   "Por és karcok",
+   "Dupla expozíció"
+  ],
+  "astro": [
+   "Csillagok",
+   "Nyomok"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Éjszaka",
+   "Hosszú expozíció",
+   "Fénycsíkok",
+   "Sorozatfelvétel",
+   "Panoráma",
+   "Körhinta",
+   "Időzítő",
+   "Vaku"
+  ],
+  "video": [
+   "Lassított felvétel",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Színkorrigált másolat mentése is",
+   "Időkód",
+   "Csapó",
+   "Külső meghajtó",
+   "Hangszintmérők",
+   "Monitorozás"
+  ],
+  "manual": [
+   "ISO",
+   "Záridő",
+   "Fehéregyensúly",
+   "Árnyalat",
+   "Fókusz",
+   "Expozíciókorrekció",
+   "Expozíciózár",
+   "Hisztogram",
+   "Fókuszkiemelés",
+   "Szint",
+   "Zebra",
+   "Waveform",
+   "Hamis szín"
+  ],
+  "grid": [
+   "Harmadok",
+   "Állítható",
+   "Aranymetszés",
+   "Spirál",
+   "Közép",
+   "Átlók",
+   "Finom rács"
+  ],
+  "more": [
+   "Keresés",
+   "Megosztás jelöléssel",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Fotó",
+   "Videó",
+   "Rács"
+  ]
+ },
+ "id": {
+  "looks": [
+   "Sarankan Look",
+   "Kekuatan",
+   "Pudar",
+   "Hangat",
+   "Lembut",
+   "Grain",
+   "Vinyet",
+   "LUT Saya"
+  ],
+  "effects": [
+   "Inframerah",
+   "Fisheye",
+   "Blur gerak",
+   "Blur zoom",
+   "Pinggiran warna",
+   "Mist",
+   "Halation",
+   "Filter bintang",
+   "Kebocoran cahaya",
+   "Film burn",
+   "Debu & goresan",
+   "Eksposur ganda"
+  ],
+  "astro": [
+   "Bintang",
+   "Jejak"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Malam",
+   "Eksposur panjang",
+   "Jejak cahaya",
+   "Burst",
+   "Panorama",
+   "Carousel",
+   "Timer",
+   "Flash"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Simpan juga salinan grading",
+   "Timecode",
+   "Slate",
+   "Drive eksternal",
+   "Meter audio",
+   "Memantau"
+  ],
+  "manual": [
+   "ISO",
+   "Kecepatan rana",
+   "White balance",
+   "Tint",
+   "Fokus",
+   "Kompensasi eksposur",
+   "Kunci eksposur",
+   "Histogram",
+   "Focus peaking",
+   "Level",
+   "Zebra",
+   "Waveform",
+   "False color"
+  ],
+  "grid": [
+   "Sepertiga",
+   "Dapat diatur",
+   "Rasio emas",
+   "Spiral",
+   "Tengah",
+   "Diagonal",
+   "Kisi Halus"
+  ],
+  "more": [
+   "Cari",
+   "Bagikan dengan kredit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Kisi"
+  ]
+ },
+ "it": {
+  "looks": [
+   "Suggerisci Look",
+   "Intensità",
+   "Sbiadito",
+   "Calore",
+   "Morbido",
+   "Grana",
+   "Vignetta",
+   "Le mie LUT"
+  ],
+  "effects": [
+   "Infrarosso",
+   "Fisheye",
+   "Effetto mosso",
+   "Sfocatura zoom",
+   "Frange di colore",
+   "Mist",
+   "Halation",
+   "Filtro stellare",
+   "Infiltrazioni di luce",
+   "Pellicola bruciata",
+   "Polvere e graffi",
+   "Doppia esposizione"
+  ],
+  "astro": [
+   "Stelle",
+   "Scie"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photo",
+   "Notte",
+   "Posa lunga",
+   "Scie di luce",
+   "Scatto continuo",
+   "Panorama",
+   "Carosello",
+   "Timer",
+   "Flash"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Salva anche una copia con Look",
+   "Timecode",
+   "Ciak",
+   "Unità esterna",
+   "Indicatori audio",
+   "Monitoraggio"
+  ],
+  "manual": [
+   "ISO",
+   "Tempo di posa",
+   "Bilanciamento del bianco",
+   "Tinta",
+   "Fuoco",
+   "Compensazione dell'esposizione",
+   "Blocco esposizione",
+   "Istogramma",
+   "Focus peaking",
+   "Livella",
+   "Zebra",
+   "Waveform",
+   "Falsi colori"
+  ],
+  "grid": [
+   "Terzi",
+   "Regolabile",
+   "Sezione aurea",
+   "Spirale",
+   "Centro",
+   "Diagonali",
+   "Griglia fine"
+  ],
+  "more": [
+   "Cerca",
+   "Condividi con credito",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Griglia"
+  ]
+ },
+ "ja": {
+  "looks": [
+   "ルックの提案",
+   "強さ",
+   "フェード",
+   "暖かさ",
+   "柔らかさ",
+   "粒子",
+   "周辺減光",
+   "マイLUT"
+  ],
+  "effects": [
+   "赤外線",
+   "魚眼",
+   "モーションブラー",
+   "ズームブラー",
+   "カラーフリンジ",
+   "ミスト",
+   "ハレーション",
+   "クロスフィルター",
+   "光漏れ",
+   "フィルムバーン",
+   "ダスト&スクラッチ",
+   "多重露光"
+  ],
+  "astro": [
+   "星",
+   "軌跡"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "ナイト",
+   "長時間露光",
+   "光跡",
+   "バースト",
+   "パノラマ",
+   "カルーセル",
+   "タイマー",
+   "フラッシュ"
+  ],
+  "video": [
+   "スローモーション",
+   "タイムラプス",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "グレーディング済みコピーも保存",
+   "タイムコード",
+   "スレート",
+   "外付けドライブ",
+   "オーディオメーター",
+   "モニタリング"
+  ],
+  "manual": [
+   "ISO",
+   "シャッタースピード",
+   "ホワイトバランス",
+   "ティント",
+   "フォーカス",
+   "露出補正",
+   "露出ロック",
+   "ヒストグラム",
+   "フォーカスピーキング",
+   "水準器",
+   "ゼブラ",
+   "波形",
+   "フォルスカラー"
+  ],
+  "grid": [
+   "三分割",
+   "可変",
+   "黄金比",
+   "スパイラル",
+   "中心",
+   "対角線",
+   "細かいグリッド"
+  ],
+  "more": [
+   "検索",
+   "クレジット付きで共有",
+   "Apple Watch"
+  ],
+  "heads": [
+   "写真",
+   "ビデオ",
+   "グリッド"
+  ]
+ },
+ "ko": {
+  "looks": [
+   "룩 추천",
+   "강도",
+   "페이드",
+   "따뜻함",
+   "부드러움",
+   "그레인",
+   "비네팅",
+   "나의 LUT"
+  ],
+  "effects": [
+   "적외선",
+   "어안",
+   "모션 블러",
+   "줌 블러",
+   "컬러 프린지",
+   "미스트",
+   "할레이션",
+   "크로스 필터",
+   "빛샘",
+   "필름 번",
+   "먼지와 스크래치",
+   "다중 노출"
+  ],
+  "astro": [
+   "별",
+   "궤적"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photo",
+   "야간",
+   "장노출",
+   "빛 궤적",
+   "연속 촬영",
+   "파노라마",
+   "캐러셀",
+   "타이머",
+   "플래시"
+  ],
+  "video": [
+   "슬로 모션",
+   "타임랩스",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "그레이딩 사본도 저장",
+   "타임코드",
+   "슬레이트",
+   "외장 드라이브",
+   "오디오 미터",
+   "모니터링"
+  ],
+  "manual": [
+   "ISO",
+   "셔터 속도",
+   "화이트 밸런스",
+   "틴트",
+   "초점",
+   "노출 보정",
+   "노출 고정",
+   "히스토그램",
+   "포커스 피킹",
+   "수평계",
+   "제브라",
+   "파형",
+   "폴스 컬러"
+  ],
+  "grid": [
+   "3분할",
+   "조절형",
+   "황금비",
+   "나선",
+   "중앙",
+   "대각선",
+   "촘촘한 격자"
+  ],
+  "more": [
+   "검색",
+   "크레딧과 함께 공유",
+   "Apple Watch"
+  ],
+  "heads": [
+   "사진",
+   "비디오",
+   "격자"
+  ]
+ },
+ "ms": {
+  "looks": [
+   "Cadangkan Look",
+   "Kekuatan",
+   "Pudar",
+   "Hangat",
+   "Lembut",
+   "Butiran",
+   "Vignet",
+   "LUT Saya"
+  ],
+  "effects": [
+   "Infrared",
+   "Fisheye",
+   "Motion blur",
+   "Zoom blur",
+   "Pinggir warna",
+   "Mist",
+   "Halation",
+   "Star filter",
+   "Light leaks",
+   "Film burn",
+   "Habuk & calar",
+   "Pendedahan ganda"
+  ],
+  "astro": [
+   "Bintang",
+   "Jejak"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Malam",
+   "Pendedahan panjang",
+   "Jejak cahaya",
+   "Burst",
+   "Panorama",
+   "Karusel",
+   "Pemasa",
+   "Denyar"
+  ],
+  "video": [
+   "Gerak perlahan",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Simpan juga salinan gred",
+   "Kod masa",
+   "Slate",
+   "Pemacu luaran",
+   "Meter audio",
+   "Pemantauan"
+  ],
+  "manual": [
+   "ISO",
+   "Kelajuan pengatup",
+   "Imbangan putih",
+   "Tint",
+   "Fokus",
+   "Pampasan pendedahan",
+   "Kunci pendedahan",
+   "Histogram",
+   "Focus peaking",
+   "Aras",
+   "Zebra",
+   "Waveform",
+   "False color"
+  ],
+  "grid": [
+   "Pertiga",
+   "Boleh laras",
+   "Nisbah emas",
+   "Spiral",
+   "Tengah",
+   "Pepenjuru",
+   "Grid Halus"
+  ],
+  "more": [
+   "Cari",
+   "Kongsi dengan kredit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Grid"
+  ]
+ },
+ "nl": {
+  "looks": [
+   "Looks voorstellen",
+   "Sterkte",
+   "Vervaging",
+   "Warmte",
+   "Zachtheid",
+   "Korrel",
+   "Vignet",
+   "Mijn LUT's"
+  ],
+  "effects": [
+   "Infrarood",
+   "Fisheye",
+   "Bewegingsblur",
+   "Zoomblur",
+   "Kleurzomen",
+   "Mist",
+   "Halation",
+   "Sterfilter",
+   "Lichtlekken",
+   "Filmbrand",
+   "Stof en krassen",
+   "Dubbele belichting"
+  ],
+  "astro": [
+   "Sterren",
+   "Sporen"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nacht",
+   "Lange belichting",
+   "Lichtsporen",
+   "Burst",
+   "Panorama",
+   "Carrousel",
+   "Timer",
+   "Flits"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Bewaar ook een gegradeerde kopie",
+   "Timecode",
+   "Slate",
+   "Externe schijf",
+   "Audiometers",
+   "Monitor"
+  ],
+  "manual": [
+   "ISO",
+   "Sluitertijd",
+   "Witbalans",
+   "Tint",
+   "Focus",
+   "Belichtingscorrectie",
+   "AE-lock",
+   "Histogram",
+   "Focus peaking",
+   "Waterpas",
+   "Zebra's",
+   "Waveform",
+   "Valse kleuren"
+  ],
+  "grid": [
+   "Derden",
+   "Verstelbaar",
+   "Gulden snede",
+   "Spiraal",
+   "Midden",
+   "Diagonalen",
+   "Fijn raster"
+  ],
+  "more": [
+   "Zoek",
+   "Delen met credit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Raster"
+  ]
+ },
+ "no": {
+  "looks": [
+   "Foreslå Looks",
+   "Styrke",
+   "Falming",
+   "Varme",
+   "Mykhet",
+   "Korn",
+   "Vignett",
+   "Mine LUT-er"
+  ],
+  "effects": [
+   "Infrared",
+   "Fisheye",
+   "Motion blur",
+   "Zoom blur",
+   "Fargekanter",
+   "Mist",
+   "Halation",
+   "Stjernefilter",
+   "Lyslekkasjer",
+   "Film burn",
+   "Støv og riper",
+   "Dobbelteksponering"
+  ],
+  "astro": [
+   "Stjerner",
+   "Spor"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Natt",
+   "Lang eksponering",
+   "Lysspor",
+   "Serie",
+   "Panorama",
+   "Karusell",
+   "Timer",
+   "Blits"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Lagre også en fargegradert kopi",
+   "Timecode",
+   "Slate",
+   "Ekstern disk",
+   "Lydmålere",
+   "Monitorering"
+  ],
+  "manual": [
+   "ISO",
+   "Lukkertid",
+   "Hvitbalanse",
+   "Tint",
+   "Fokus",
+   "Eksponeringskompensasjon",
+   "Eksponeringslås",
+   "Histogram",
+   "Focus peaking",
+   "Nivå",
+   "Zebra",
+   "Waveform",
+   "Falske farger"
+  ],
+  "grid": [
+   "Tredjedeler",
+   "Justerbart",
+   "Det gylne snitt",
+   "Spiral",
+   "Senter",
+   "Diagonaler",
+   "Fint rutenett"
+  ],
+  "more": [
+   "Søk",
+   "Del med kreditering",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Bilde",
+   "Video",
+   "Rutenett"
+  ]
+ },
+ "pl": {
+  "looks": [
+   "Proponuj Looki",
+   "Siła",
+   "Blaknięcie",
+   "Ciepło",
+   "Miękkość",
+   "Ziarno",
+   "Winieta",
+   "Moje LUT-y"
+  ],
+  "effects": [
+   "Podczerwień",
+   "Rybie oko",
+   "Rozmycie ruchu",
+   "Rozmycie zoomem",
+   "Barwne obwódki",
+   "Mist",
+   "Halation",
+   "Filtr gwiazdkowy",
+   "Przecieki światła",
+   "Film burn",
+   "Kurz i rysy",
+   "Podwójna ekspozycja"
+  ],
+  "astro": [
+   "Gwiazdy",
+   "Smugi"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noc",
+   "Długa ekspozycja",
+   "Smugi światła",
+   "Zdjęcia seryjne",
+   "Panorama",
+   "Karuzela",
+   "Timer",
+   "Lampa"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Zapisuj też kopię z Lookiem",
+   "Kod czasowy",
+   "Klaps",
+   "Dysk zewnętrzny",
+   "Mierniki dźwięku",
+   "Podgląd"
+  ],
+  "manual": [
+   "ISO",
+   "Czas naświetlania",
+   "Balans bieli",
+   "Odcień",
+   "Ostrość",
+   "Korekcja ekspozycji",
+   "Blokada ekspozycji",
+   "Histogram",
+   "Focus peaking",
+   "Poziomica",
+   "Zebry",
+   "Waveform",
+   "Fałszywe kolory"
+  ],
+  "grid": [
+   "Trzecie",
+   "Regulowana",
+   "Złoty podział",
+   "Spirala",
+   "Środek",
+   "Przekątne",
+   "Gęsta siatka"
+  ],
+  "more": [
+   "Szukaj",
+   "Udostępnij z podpisem",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Zdjęcie",
+   "Wideo",
+   "Siatka"
+  ]
+ },
+ "pt-br": {
+  "looks": [
+   "Sugerir Looks",
+   "Intensidade",
+   "Desbotado",
+   "Calor",
+   "Suavidade",
+   "Granulação",
+   "Vinheta",
+   "Meus LUTs"
+  ],
+  "effects": [
+   "Infravermelho",
+   "Olho de peixe",
+   "Desfoque de movimento",
+   "Desfoque de zoom",
+   "Franjas de cor",
+   "Mist",
+   "Halation",
+   "Filtro estrela",
+   "Vazamentos de luz",
+   "Queima de filme",
+   "Poeira e riscos",
+   "Dupla exposição"
+  ],
+  "astro": [
+   "Estrelas",
+   "Rastros"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noite",
+   "Longa exposição",
+   "Rastros de luz",
+   "Rajada",
+   "Panorâmica",
+   "Carrossel",
+   "Timer",
+   "Flash"
+  ],
+  "video": [
+   "Câmera lenta",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Salvar também uma cópia com Look",
+   "Timecode",
+   "Claquete",
+   "Unidade externa",
+   "Medidores de áudio",
+   "Monitoramento"
+  ],
+  "manual": [
+   "ISO",
+   "Obturador",
+   "Balanço de branco",
+   "Matiz",
+   "Foco",
+   "Compensação de exposição",
+   "Bloqueio de exposição",
+   "Histograma",
+   "Focus peaking",
+   "Nível",
+   "Zebras",
+   "Forma de onda",
+   "Cor falsa"
+  ],
+  "grid": [
+   "Terços",
+   "Ajustável",
+   "Proporção áurea",
+   "Espiral",
+   "Centro",
+   "Diagonais",
+   "Grade fina"
+  ],
+  "more": [
+   "Buscar",
+   "Compartilhar com crédito",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Vídeo",
+   "Grade"
+  ]
+ },
+ "pt-pt": {
+  "looks": [
+   "Sugerir Looks",
+   "Intensidade",
+   "Desbotado",
+   "Calor",
+   "Suavidade",
+   "Grão",
+   "Vinheta",
+   "As minhas LUTs"
+  ],
+  "effects": [
+   "Infravermelho",
+   "Olho de peixe",
+   "Desfoque de movimento",
+   "Desfoque de zoom",
+   "Franjas de cor",
+   "Mist",
+   "Halation",
+   "Filtro estrela",
+   "Fugas de luz",
+   "Queimadura de película",
+   "Pó e riscos",
+   "Dupla exposição"
+  ],
+  "astro": [
+   "Estrelas",
+   "Rastos"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noite",
+   "Longa exposição",
+   "Rastos de luz",
+   "Sequência",
+   "Panorama",
+   "Carrossel",
+   "Temporizador",
+   "Flash"
+  ],
+  "video": [
+   "Câmara lenta",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Guardar também uma cópia com Look",
+   "Timecode",
+   "Claquete",
+   "Disco externo",
+   "Medidores de áudio",
+   "A monitorizar"
+  ],
+  "manual": [
+   "ISO",
+   "Velocidade do obturador",
+   "Balanço de brancos",
+   "Tonalidade",
+   "Foco",
+   "Compensação de exposição",
+   "Bloqueio de exposição",
+   "Histograma",
+   "Focus peaking",
+   "Nível",
+   "Zebras",
+   "Waveform",
+   "Falsa cor"
+  ],
+  "grid": [
+   "Terços",
+   "Ajustável",
+   "Proporção áurea",
+   "Espiral",
+   "Centro",
+   "Diagonais",
+   "Grelha fina"
+  ],
+  "more": [
+   "Pesquisar",
+   "Partilhar com crédito",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Vídeo",
+   "Grelha"
+  ]
+ },
+ "ro": {
+  "looks": [
+   "Sugerează Look-uri",
+   "Intensitate",
+   "Decolorare",
+   "Căldură",
+   "Finețe",
+   "Granulație",
+   "Vignetă",
+   "LUT-urile mele"
+  ],
+  "effects": [
+   "Infraroșu",
+   "Fisheye",
+   "Estompare mișcare",
+   "Estompare zoom",
+   "Franjuri de culoare",
+   "Mist",
+   "Halation",
+   "Filtru stea",
+   "Scurgeri de lumină",
+   "Film burn",
+   "Praf și zgârieturi",
+   "Expunere dublă"
+  ],
+  "astro": [
+   "Stele",
+   "Urme"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noapte",
+   "Expunere lungă",
+   "Dâre de lumină",
+   "Rafală",
+   "Panoramă",
+   "Carusel",
+   "Temporizator",
+   "Bliț"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Salvează și o copie etalonată",
+   "Timecode",
+   "Claper",
+   "Unitate externă",
+   "Indicatoare audio",
+   "Monitorizare"
+  ],
+  "manual": [
+   "ISO",
+   "Viteză de declanșare",
+   "Balans de alb",
+   "Tentă",
+   "Focalizare",
+   "Compensare expunere",
+   "Blocare expunere",
+   "Histogramă",
+   "Focus peaking",
+   "Nivel",
+   "Zebra",
+   "Waveform",
+   "False color"
+  ],
+  "grid": [
+   "Treimi",
+   "Reglabilă",
+   "Secțiunea de aur",
+   "Spirală",
+   "Centru",
+   "Diagonale",
+   "Grilă fină"
+  ],
+  "more": [
+   "Căutați",
+   "Partajează cu credit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Grilă"
+  ]
+ },
+ "ru": {
+  "looks": [
+   "Предлагать фильтры",
+   "Сила",
+   "Выцветание",
+   "Тепло",
+   "Мягкость",
+   "Зерно",
+   "Виньетка",
+   "Мои LUT"
+  ],
+  "effects": [
+   "Инфракрасный",
+   "Рыбий глаз",
+   "Размытие движения",
+   "Размытие зума",
+   "Цветная кайма",
+   "Дымка",
+   "Ореол",
+   "Звёздный фильтр",
+   "Засветки",
+   "Прожог плёнки",
+   "Пыль и царапины",
+   "Двойная экспозиция"
+  ],
+  "astro": [
+   "Звёзды",
+   "Треки"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Ночь",
+   "Длинная выдержка",
+   "Следы света",
+   "Серия",
+   "Панорама",
+   "Карусель",
+   "Таймер",
+   "Вспышка"
+  ],
+  "video": [
+   "Слоу-мо",
+   "Таймлапс",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Также сохранять копию с фильтром",
+   "Тайм-код",
+   "Хлопушка",
+   "Внешний накопитель",
+   "Индикаторы звука",
+   "Мониторинг"
+  ],
+  "manual": [
+   "ISO",
+   "Выдержка",
+   "Баланс белого",
+   "Оттенок",
+   "Фокус",
+   "Экспокоррекция",
+   "Блок. экспозиции",
+   "Гистограмма",
+   "Пикинг фокуса",
+   "Уровень",
+   "Зебра",
+   "Осциллограмма",
+   "Ложные цвета"
+  ],
+  "grid": [
+   "Трети",
+   "Настраиваемая",
+   "Золотое сечение",
+   "Спираль",
+   "Центр",
+   "Диагонали",
+   "Частая сетка"
+  ],
+  "more": [
+   "Поиск",
+   "Поделиться с подписью",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Фото",
+   "Видео",
+   "Сетка"
+  ]
+ },
+ "sk": {
+  "looks": [
+   "Navrhovať Looky",
+   "Sila",
+   "Vyblednutie",
+   "Teplo",
+   "Mäkkosť",
+   "Zrno",
+   "Vineta",
+   "Moje LUT"
+  ],
+  "effects": [
+   "Infračervený",
+   "Rybie oko",
+   "Rozmazanie pohybom",
+   "Rozmazanie zoomom",
+   "Farebné lemovanie",
+   "Mist",
+   "Halation",
+   "Hviezdicový filter",
+   "Úniky svetla",
+   "Prepálený film",
+   "Prach a škrabance",
+   "Dvojitá expozícia"
+  ],
+  "astro": [
+   "Hviezdy",
+   "Stopy"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nočný",
+   "Dlhá expozícia",
+   "Svetelné stopy",
+   "Séria",
+   "Panoráma",
+   "Karusel",
+   "Časovač",
+   "Blesk"
+  ],
+  "video": [
+   "Spomalenie",
+   "Časozber",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Uložiť aj upravenú kópiu",
+   "Timecode",
+   "Klapka",
+   "Externý disk",
+   "Merače zvuku",
+   "Monitorovanie"
+  ],
+  "manual": [
+   "ISO",
+   "Rýchlosť uzávierky",
+   "Vyváženie bielej",
+   "Tónovanie",
+   "Zaostrenie",
+   "Korekcia expozície",
+   "Zámok expozície",
+   "Histogram",
+   "Focus peaking",
+   "Vodováha",
+   "Zebry",
+   "Waveform",
+   "Falošné farby"
+  ],
+  "grid": [
+   "Tretiny",
+   "Nastaviteľná",
+   "Zlatý rez",
+   "Špirála",
+   "Stred",
+   "Uhlopriečky",
+   "Jemná mriežka"
+  ],
+  "more": [
+   "Hľadať",
+   "Zdieľať s podpisom",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Fotka",
+   "Video",
+   "Mriežka"
+  ]
+ },
+ "sv": {
+  "looks": [
+   "Föreslå Looks",
+   "Styrka",
+   "Blekning",
+   "Värme",
+   "Mjukhet",
+   "Korn",
+   "Vinjett",
+   "Mina LUT:ar"
+  ],
+  "effects": [
+   "Infrarött",
+   "Fisheye",
+   "Rörelseoskärpa",
+   "Zoomoskärpa",
+   "Färgfransar",
+   "Dimma",
+   "Halation",
+   "Stjärnfilter",
+   "Ljusläckor",
+   "Filmbränning",
+   "Damm och repor",
+   "Dubbelexponering"
+  ],
+  "astro": [
+   "Stjärnor",
+   "Spår"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Natt",
+   "Långtidsexponering",
+   "Ljusspår",
+   "Serie",
+   "Panorama",
+   "Karusell",
+   "Timer",
+   "Blixt"
+  ],
+  "video": [
+   "Slow motion",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Spara även en kopia med Look",
+   "Tidskod",
+   "Filmklappa",
+   "Extern disk",
+   "Ljudmätare",
+   "Övervakar"
+  ],
+  "manual": [
+   "ISO",
+   "Slutartid",
+   "Vitbalans",
+   "Färgton",
+   "Fokus",
+   "Exponeringskompensation",
+   "Exponeringslås",
+   "Histogram",
+   "Focus peaking",
+   "Vattenpass",
+   "Zebror",
+   "Vågform",
+   "Falska färger"
+  ],
+  "grid": [
+   "Tredjedelar",
+   "Justerbart",
+   "Gyllene snittet",
+   "Spiral",
+   "Mitten",
+   "Diagonaler",
+   "Fint rutnät"
+  ],
+  "more": [
+   "Sök",
+   "Dela med kreditering",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Rutnät"
+  ]
+ },
+ "th": {
+  "looks": [
+   "แนะนำลุค",
+   "ความเข้ม",
+   "เฟด",
+   "ความอุ่น",
+   "ความนุ่ม",
+   "เกรน",
+   "ขอบมืด",
+   "LUT ของฉัน"
+  ],
+  "effects": [
+   "อินฟราเรด",
+   "ฟิชอาย",
+   "โมชันเบลอ",
+   "ซูมเบลอ",
+   "ขอบสีเหลื่อม",
+   "มิสต์",
+   "ฮาเลชัน",
+   "ฟิลเตอร์ดาว",
+   "แสงรั่ว",
+   "ฟิล์มไหม้",
+   "ฝุ่นและ​รอยขีดข่วน",
+   "ภาพซ้อน"
+  ],
+  "astro": [
+   "ดาว",
+   "เส้นแสงดาว"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "กลางคืน",
+   "เปิดรับแสงนาน",
+   "เส้นแสง",
+   "ถ่ายต่อเนื่อง",
+   "พาโนรามา",
+   "แคโรเซล",
+   "ตั้งเวลา",
+   "แฟลช"
+  ],
+  "video": [
+   "สโลว์โมชัน",
+   "ไทม์แลปส์",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "บันทึกสำเนาที่ปรับสีด้วย",
+   "ไทม์โค้ด",
+   "สเลต",
+   "ไดรฟ์ภายนอก",
+   "มิเตอร์เสียง",
+   "กำลังมอนิเตอร์"
+  ],
+  "manual": [
+   "ISO",
+   "ความเร็วชัตเตอร์",
+   "สมดุลแสงขาว",
+   "ทินต์",
+   "โฟกัส",
+   "ชดเชยแสง",
+   "ล็อคการเปิดรับแสง",
+   "ฮิสโตแกรม",
+   "โฟกัสพีคกิง",
+   "ระดับ",
+   "เซบรา",
+   "เวฟฟอร์ม",
+   "ฟอลส์คัลเลอร์"
+  ],
+  "grid": [
+   "สามส่วน",
+   "ปรับได้",
+   "อัตราส่วนทองคำ",
+   "เกลียว",
+   "กึ่งกลาง",
+   "เส้นทแยง",
+   "เส้นตารางละเอียด"
+  ],
+  "more": [
+   "ค้นหา",
+   "แชร์พร้อมเครดิต",
+   "Apple Watch"
+  ],
+  "heads": [
+   "ภาพถ่าย",
+   "วิดีโอ",
+   "เส้นตาราง"
+  ]
+ },
+ "tr": {
+  "looks": [
+   "Look öner",
+   "Güç",
+   "Solma",
+   "Sıcaklık",
+   "Yumuşak",
+   "Gren",
+   "Vinyet",
+   "LUT'larım"
+  ],
+  "effects": [
+   "Kızılötesi",
+   "Balık gözü",
+   "Hareket bulanıklığı",
+   "Zoom bulanıklığı",
+   "Renk sapması",
+   "Mist",
+   "Halation",
+   "Yıldız filtresi",
+   "Işık sızıntıları",
+   "Film yanığı",
+   "Toz ve çizikler",
+   "Çift pozlama"
+  ],
+  "astro": [
+   "Yıldızlar",
+   "İzler"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photo",
+   "Gece",
+   "Uzun pozlama",
+   "Işık izleri",
+   "Seri çekim",
+   "Panorama",
+   "Karusel",
+   "Zamanlayıcı",
+   "Flaş"
+  ],
+  "video": [
+   "Ağır çekim",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Look'lu kopyayı da kaydet",
+   "Zaman kodu",
+   "Klaket",
+   "Harici sürücü",
+   "Ses ölçerler",
+   "İzleme"
+  ],
+  "manual": [
+   "ISO",
+   "Enstantane hızı",
+   "Beyaz dengesi",
+   "Renk tonu",
+   "Odak",
+   "Pozlama telafisi",
+   "Pozlama kilidi",
+   "Histogram",
+   "Odak vurgulama",
+   "Seviye",
+   "Zebra",
+   "Dalga biçimi",
+   "Yanlış renk"
+  ],
+  "grid": [
+   "Üçte birler",
+   "Ayarlanabilir",
+   "Altın oran",
+   "Spiral",
+   "Merkez",
+   "Diyagonaller",
+   "İnce Izgara"
+  ],
+  "more": [
+   "Ara",
+   "Kredili paylaş",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Fotoğraf",
+   "Video",
+   "Izgara"
+  ]
+ },
+ "uk": {
+  "looks": [
+   "Пропонувати стилі",
+   "Сила",
+   "Вицвітання",
+   "Тепло",
+   "М’якість",
+   "Зерно",
+   "Віньєтка",
+   "Мої LUT"
+  ],
+  "effects": [
+   "Інфрачервоний",
+   "Риб’яче око",
+   "Розмиття руху",
+   "Розмиття зумом",
+   "Колірна кайма",
+   "Серпанок",
+   "Галація",
+   "Зоряний фільтр",
+   "Засвітки",
+   "Опік плівки",
+   "Пил і подряпини",
+   "Подвійна експозиція"
+  ],
+  "astro": [
+   "Зорі",
+   "Треки"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Ніч",
+   "Довга експозиція",
+   "Світлові сліди",
+   "Серія",
+   "Панорама",
+   "Карусель",
+   "Таймер",
+   "Спалах"
+  ],
+  "video": [
+   "Слоу-мо",
+   "Таймлапс",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Також зберігати оброблену копію",
+   "Таймкод",
+   "Хлопавка",
+   "Зовнішній диск",
+   "Індикатори звуку",
+   "Моніторинг"
+  ],
+  "manual": [
+   "ISO",
+   "Витримка",
+   "Баланс білого",
+   "Відтінок",
+   "Фокус",
+   "Експокорекція",
+   "Фіксація експозиції",
+   "Гістограма",
+   "Фокус-пікінг",
+   "Рівень",
+   "Зебри",
+   "Осцилограма",
+   "Хибні кольори"
+  ],
+  "grid": [
+   "Треті",
+   "Налаштовувана",
+   "Золотий перетин",
+   "Спіраль",
+   "Центр",
+   "Діагоналі",
+   "Часта сітка"
+  ],
+  "more": [
+   "Пошук",
+   "Поділитися з підписом",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Фото",
+   "Відео",
+   "Сітка"
+  ]
+ },
+ "vi": {
+  "looks": [
+   "Gợi ý Look",
+   "Cường độ",
+   "Phai màu",
+   "Độ ấm",
+   "Độ mềm",
+   "Hạt phim",
+   "Tối góc",
+   "LUT của tôi"
+  ],
+  "effects": [
+   "Hồng ngoại",
+   "Mắt cá",
+   "Mờ chuyển động",
+   "Mờ zoom",
+   "Viền màu",
+   "Mist",
+   "Halation",
+   "Bộ lọc sao",
+   "Lọt sáng",
+   "Cháy phim",
+   "Bụi & vết xước",
+   "Phơi sáng kép"
+  ],
+  "astro": [
+   "Sao",
+   "Vệt sao"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Ban đêm",
+   "Phơi sáng lâu",
+   "Vệt sáng",
+   "Chụp liên tục",
+   "Toàn cảnh",
+   "Carousel",
+   "Hẹn giờ",
+   "Đèn flash"
+  ],
+  "video": [
+   "Quay chậm",
+   "Time-lapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Lưu thêm bản chỉnh màu",
+   "Timecode",
+   "Slate",
+   "Ổ đĩa ngoài",
+   "Mức âm thanh",
+   "Đang giám sát"
+  ],
+  "manual": [
+   "ISO",
+   "Tốc độ cửa trập",
+   "Cân bằng trắng",
+   "Sắc thái",
+   "Lấy nét",
+   "Bù phơi sáng",
+   "Khóa phơi sáng",
+   "Histogram",
+   "Focus peaking",
+   "Thước thủy",
+   "Zebra",
+   "Dạng sóng",
+   "Màu giả"
+  ],
+  "grid": [
+   "Một phần ba",
+   "Điều chỉnh được",
+   "Tỷ lệ vàng",
+   "Xoắn ốc",
+   "Giữa",
+   "Đường chéo",
+   "Lưới mịn"
+  ],
+  "more": [
+   "Tìm kiếm",
+   "Chia sẻ kèm ghi công",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Ảnh",
+   "Video",
+   "Lưới"
+  ]
+ },
+ "zh-hans": {
+  "looks": [
+   "推荐风格",
+   "强度",
+   "褪色",
+   "暖度",
+   "柔和",
+   "颗粒",
+   "暗角",
+   "我的 LUT"
+  ],
+  "effects": [
+   "红外",
+   "鱼眼",
+   "动态模糊",
+   "变焦模糊",
+   "色边",
+   "柔雾",
+   "光晕",
+   "星芒镜",
+   "漏光",
+   "胶片灼烧",
+   "灰尘与划痕",
+   "多重曝光"
+  ],
+  "astro": [
+   "星星",
+   "星轨"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "实况照片",
+   "夜景",
+   "长曝光",
+   "光轨",
+   "连拍",
+   "全景",
+   "轮播",
+   "定时器",
+   "闪光灯"
+  ],
+  "video": [
+   "慢动作",
+   "延时摄影",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "同时存储调色副本",
+   "时间码",
+   "场记板",
+   "外置硬盘",
+   "音频电平表",
+   "监看工具"
+  ],
+  "manual": [
+   "ISO",
+   "快门速度",
+   "白平衡",
+   "色调",
+   "对焦",
+   "曝光补偿",
+   "曝光锁定",
+   "直方图",
+   "峰值对焦",
+   "水平仪",
+   "斑马纹",
+   "波形图",
+   "伪色"
+  ],
+  "grid": [
+   "三分法",
+   "可调",
+   "黄金比例",
+   "螺旋线",
+   "中心",
+   "对角线",
+   "细网格"
+  ],
+  "more": [
+   "搜索",
+   "带署名分享",
+   "Apple Watch"
+  ],
+  "heads": [
+   "照片",
+   "视频",
+   "网格"
+  ]
+ },
+ "zh-hant": {
+  "looks": [
+   "推薦風格",
+   "強度",
+   "褪色",
+   "暖度",
+   "柔和",
+   "顆粒",
+   "暗角",
+   "我的 LUT"
+  ],
+  "effects": [
+   "紅外線",
+   "魚眼",
+   "動態模糊",
+   "變焦模糊",
+   "色邊",
+   "柔霧",
+   "光暈",
+   "星芒鏡",
+   "漏光",
+   "底片燒灼",
+   "灰塵與刮痕",
+   "多重曝光"
+  ],
+  "astro": [
+   "星星",
+   "星軌"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "原況照片",
+   "夜間模式",
+   "長曝光",
+   "光軌",
+   "連拍",
+   "全景",
+   "輪播",
+   "計時器",
+   "閃光燈"
+  ],
+  "video": [
+   "慢動作",
+   "縮時攝影",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "同時儲存調色副本",
+   "時間碼",
+   "場記板",
+   "外接硬碟",
+   "音訊電平表",
+   "監看工具"
+  ],
+  "manual": [
+   "ISO",
+   "快門速度",
+   "白平衡",
+   "色調",
+   "對焦",
+   "曝光補償",
+   "曝光鎖定",
+   "直方圖",
+   "對焦峰值",
+   "水平儀",
+   "斑馬紋",
+   "波形圖",
+   "偽色"
+  ],
+  "grid": [
+   "三分法",
+   "可調",
+   "黃金比例",
+   "螺旋線",
+   "中心",
+   "對角線",
+   "細格線"
+  ],
+  "more": [
+   "搜尋",
+   "附署名分享",
+   "Apple Watch"
+  ],
+  "heads": [
+   "照片",
+   "影片",
+   "格線"
+  ]
+ },
+ "es-mx": {
+  "looks": [
+   "Sugerir Looks",
+   "Intensidad",
+   "Desvaído",
+   "Calidez",
+   "Suavidad",
+   "Grano",
+   "Viñeta",
+   "Mis LUT"
+  ],
+  "effects": [
+   "Infrarrojo",
+   "Ojo de pez",
+   "Desenfoque de movimiento",
+   "Desenfoque de zoom",
+   "Bordes de color",
+   "Mist",
+   "Halación",
+   "Filtro estrella",
+   "Fugas de luz",
+   "Película quemada",
+   "Polvo y rayones",
+   "Doble exposición"
+  ],
+  "astro": [
+   "Estrellas",
+   "Trazos"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Noche",
+   "Exposición larga",
+   "Estelas de luz",
+   "Ráfaga",
+   "Panorámica",
+   "Carrusel",
+   "Temporizador",
+   "Flash"
+  ],
+  "video": [
+   "Cámara lenta",
+   "Timelapse",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Guardar también una copia con look",
+   "Código de tiempo",
+   "Claqueta",
+   "Unidad externa",
+   "Medidores de audio",
+   "Monitorización"
+  ],
+  "manual": [
+   "ISO",
+   "Velocidad de obturación",
+   "Balance de blancos",
+   "Matiz",
+   "Enfoque",
+   "Compensación de exposición",
+   "Bloqueo AE",
+   "Histograma",
+   "Focus peaking",
+   "Nivel",
+   "Zebras",
+   "Forma de onda",
+   "Falso color"
+  ],
+  "grid": [
+   "Tercios",
+   "Ajustable",
+   "Proporción áurea",
+   "Espiral",
+   "Centro",
+   "Diagonales",
+   "Cuadrícula fina"
+  ],
+  "more": [
+   "Buscar",
+   "Compartir con crédito",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Foto",
+   "Video",
+   "Cuadrícula"
+  ]
+ },
+ "fr-ca": {
+  "looks": [
+   "Suggérer des Looks",
+   "Intensité",
+   "Délavé",
+   "Chaleur",
+   "Douceur",
+   "Grain",
+   "Vignette",
+   "Mes LUT"
+  ],
+  "effects": [
+   "Infrarouge",
+   "Fisheye",
+   "Flou de mouvement",
+   "Flou de zoom",
+   "Franges colorées",
+   "Brume",
+   "Halation",
+   "Filtre étoile",
+   "Fuites de lumière",
+   "Brûlure de pellicule",
+   "Poussière et rayures",
+   "Double exposition"
+  ],
+  "astro": [
+   "Étoiles",
+   "Traînées"
+  ],
+  "photo": [
+   "RAW",
+   "ProRAW",
+   "HDR",
+   "Live Photos",
+   "Nuit",
+   "Pose longue",
+   "Traînées lumineuses",
+   "Rafale",
+   "Panoramique",
+   "Carrousel",
+   "Minuterie",
+   "Flash"
+  ],
+  "video": [
+   "Ralenti",
+   "Accéléré",
+   "ProRes",
+   "ProRes RAW",
+   "Apple Log",
+   "Apple Log 2",
+   "Aussi une copie étalonnée",
+   "Timecode",
+   "Clap",
+   "Disque externe",
+   "Indicateurs audio",
+   "Surveillance"
+  ],
+  "manual": [
+   "ISO",
+   "Vitesse d'obturation",
+   "Balance des blancs",
+   "Teinte",
+   "Mise au point",
+   "Correction d'exposition",
+   "Verrou d'exposition",
+   "Histogramme",
+   "Focus peaking",
+   "Niveau",
+   "Zébras",
+   "Forme d'onde",
+   "Fausses couleurs"
+  ],
+  "grid": [
+   "Tiers",
+   "Réglable",
+   "Nombre d'or",
+   "Spirale",
+   "Centre",
+   "Diagonales",
+   "Grille fine"
+  ],
+  "more": [
+   "Rechercher",
+   "Partager avec crédit",
+   "Apple Watch"
+  ],
+  "heads": [
+   "Photo",
+   "Vidéo",
+   "Grille"
+  ]
+ }
+}

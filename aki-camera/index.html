@@ -74,12 +74,13 @@
 <meta name="twitter:image:alt" content="Aki Cam on iPhone with the Kogane film look overlooking a pagoda at sunset in Kyoto">
 <link rel="icon" type="image/svg+xml" href="favicon-tab.svg?v=20261221">
 <link rel="apple-touch-icon" href="app-icon.png?v=341">
-<link rel="stylesheet" href="assets/page.css?v=20261231b">
+<link rel="stylesheet" href="assets/page.css?v=20261231c">
 <script>document.documentElement.className="js"</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
+  "@id": "https://akiaruki.github.io/aki-camera/#app",
   "name": "Aki Cam: Film Camera",
   "alternateName": "Aki Cam",
   "operatingSystem": "iOS 18 or later",
@@ -106,12 +107,30 @@
     "Landscape layout",
     "9 composition grids including Adjustable and 11 crop frames",
     "Camera guide and interface localized for 37 language and region settings",
-    "Manual ISO, shutter, white balance and focus, with a live histogram, focus peaking and a level",
+    "Manual ISO, shutter, white balance, tint and focus, with histogram, zebras, waveform, false color, focus peaking and a level",
+    "RAW, ProRAW, ProRes, ProRes RAW, Apple Log and Apple Log 2 on supported iPhones",
+    "Import your own 3D .cube LUTs (Aki Cam Pro)",
+    "Look suggestions that suit the scene in the viewfinder",
     "Review recent shots with a thumbnail strip and share with optional Look credit",
-    "Basic and Aki Cam Pro: the first 5 Pro shots are on us. Pro is available monthly, yearly or for life. Look packs are one-time purchases",
+    "Basic and Aki Cam Pro: the first 10 Pro shots are free for new users. Pro is available monthly, yearly or for life. Look packs are one-time purchases",
     "No ads, no tracking, no data collected"
   ],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "softwareRequirements": "iPhone with iOS 18 or later",
+  "sameAs": ["https://apps.apple.com/app/id6825324464"],
   "author": { "@type": "Organization", "name": "Aki", "url": "https://akiaruki.github.io/aki-camera/" }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Aki Cam in 30 seconds",
+ "description": "The film Looks, camcorders, lens effects, Astro and manual controls of Aki Cam, the film camera app for iPhone.",
+ "thumbnailUrl": "https://akiaruki.github.io/aki-camera/assets/share.jpg",
+ "uploadDate": "2026-12-29T15:00:00+08:00",
+ "duration": "PT30S",
+ "contentUrl": "https://akiaruki.github.io/aki-camera/assets/film/aki-cam-wide.mp4"
 }
 </script>
 </head>
@@ -155,7 +174,7 @@
     <div class="head">
       <p class="eyebrow" data-t="e">Looks</p>
       <h2 id="looks-title" data-t="h">One frame. <em>86 film looks.</em></h2>
-      <p class="lede" data-t="lede">Choose a collection and try a Look, from the deep shades of Dark to the soft flower colors of Pastel. Drag Fade to lift the shadows into the Look’s own color.</p>
+      <p class="lede" data-t="lede">Swipe the viewfinder to change the Look, or tap the sparkle for three that suit your scene. Strength, Fade, Warmth, Softness, Grain and Vignette are yours to set, live.</p>
     </div>
     <div class="port wide3" id="finder">
       <img class="still base" src="assets/print/look-kogane.webp" width="850" height="567" decoding="async" alt="The torii at Miyajima rendered with the 黄金 Kogane Look">
@@ -255,7 +274,7 @@
       <p class="lede" data-t="lede">Infrared, Fisheye, Motion blur, Zoom blur, Color fringing, Mist, Halation, Star filter, Light leaks, Film burn and Dust &amp; scratches, for photos and video.</p>
     </div>
     <div class="port tall" id="lens-fx-wrap">
-      <img class="still" src="assets/img/x-skytree-840.webp" width="840" height="1120" decoding="async" alt="Tokyo Skytree and the city skyline at twilight, with lights coming on">
+      <img class="still" src="assets/img/x-skytree-840.webp" width="840" height="1120" decoding="async" alt="Tokyo Tower and the city skyline at twilight, with lights coming on">
     </div>
     <div class="body lens-ui">
       <div class="chips" id="lens-chips" role="group" aria-label="Lens effects">
@@ -269,7 +288,7 @@
           <button type="button" class="chip" aria-pressed="false" data-img="assets/img/lens-fisheye-full">Full frame</button>
         </div>
         <p class="lens-name" id="lens-name" aria-live="polite"><b>Mist</b> A glow around highlights and gentler contrast.</p>
-      <p class="note" data-t="note">Try three of the 11 lens effects on this sample photo.</p>
+      <p class="note" data-t="note">Try three of the 11 lens effects on this sample photo. The twelfth effect, Double Exposure, blends two shots into one.</p>
     </div>
   </div>
 </section>
@@ -279,7 +298,7 @@
     <div class="head">
       <p class="eyebrow" data-t="e">Manual controls</p>
       <h2 id="pro-title" data-t="h">Make it <em>manual.</em></h2>
-      <p class="lede" data-t="lede">Set exposure and focus yourself, and read the scene as you do.</p>
+      <p class="lede" data-t="lede">Set exposure and focus yourself, and read the scene as you do. All of it is in Basic.</p>
     </div>
     <div class="port tall pro-card" id="pro-card">
       <img class="still" src="assets/img/manual-5-840.webp" width="840" height="1120" decoding="async" alt="">
@@ -303,12 +322,12 @@
     </div>
     <div class="body" data-t="rows">
       <ul class="rows">
-          <li><b>Manual</b><span>ISO, shutter, white balance and focus</span></li>
-          <li><b>Live histogram</b><span>Exposure at a glance, in Basic</span></li>
-          <li><b>Focus peaking</b><span>See what is sharp, in Basic</span></li>
-          <li><b>Level</b><span>Keep the horizon straight, in Basic</span></li>
-          <li><b>RAW</b><span>Where your iPhone supports it, in Basic</span></li>
-          <li><b>ProRes &amp; Apple Log</b><span>On supported iPhones, in Basic</span></li>
+          <li><b>Dials</b><span>ISO, shutter, white balance, tint and focus, with exposure lock</span></li>
+          <li><b>Exposure</b><span>Histogram, zebras, waveform and false color</span></li>
+          <li><b>Focus</b><span>Focus peaking, and a level for the horizon</span></li>
+          <li><b>RAW &amp; ProRAW</b><span>Where your iPhone supports it</span></li>
+          <li><b>ProRes &amp; Log</b><span>ProRes RAW, Apple Log and Log 2, on supported iPhones</span></li>
+          <li><b>Sound</b><span>Audio meters, headphone monitoring, timecode and slates</span></li>
         </ul>
     </div>
   </div>
@@ -340,7 +359,7 @@
     <div class="head">
       <p class="eyebrow" data-t="e">Basic &amp; Pro</p>
       <h2 id="plans-title" data-t="h">Start with Basic. <em>Go further with Pro.</em></h2>
-      <p class="lede" data-t="lede">Preview every Look in the viewfinder. You’ll only need Pro at the shutter if your shot uses a locked feature, and your first 5 Pro shots are on me.</p>
+      <p class="lede" data-t="lede">Preview every Look in the viewfinder. You’ll only need Pro at the shutter if your shot uses a locked feature, and if you’re new, your first 10 Pro shots are on me.</p>
     </div>
     <div class="plans">
       <div class="plan port">
@@ -377,29 +396,49 @@
 
 <section class="sec more-info" id="questions" data-stop="Questions" data-dock data-tint=".034,.032,.040" aria-labelledby="faq-title">
   <div class="wrap">
-    <h3 class="label" data-t="more">More ways to frame a shot</h3>
-    <ul class="specs">
-      <li><b>Panorama</b>One wide photo, or a Carousel of 4:5 panels</li>
-      <li><b>Slo-mo</b>4&times; or 8&times; slower, where your iPhone supports it</li>
-      <li><b>Time-lapse</b>Auto, or a speed you choose</li>
-      <li><b>Burst</b>Hold the shutter for a run of photos</li>
-      <li><b>Grids &amp; frames</b>9 grids, including an Adjustable grid with lines you can drag, and 11 crop frames. Thirds is in Basic, the rest <i class="pro">Pro</i></li>
-    </ul>
+    <h2 id="all-title" data-t="more">Everything <em>in the camera.</em></h2>
+    <dl class="sheet">
+      <div><dt>Looks</dt><dd>86 film Looks in twelve collections. Look suggestions. Strength, Fade, Warmth, Softness, Grain and Vignette. Natural skin when a person is in the picture. Your own LUTs. <i class="pro">Pro</i> <a href="film-camera-app/">See all 86 Looks</a></dd></div>
+      <div><dt>Camcorders</dt><dd>Shoulder ’89, with a REC light, tape counter and tape sound. Then Reel ’76, Security ’94, Handy ’96, Night ’99, Wide DV ’03, Phone ’04, Pocket ’05, Mini HD ’08 and Action ’12. <i class="pro">Pro</i> <a href="vhs-camcorder-app/">Meet the camcorders</a></dd></div>
+      <div><dt>Date stamp</dt><dd>Nine styles, with a choice of font, color and corner. Set a fixed date if you like. <a href="date-stamp/">Add a date stamp</a></dd></div>
+      <div><dt>Lens effects</dt><dd>Infrared, Fisheye, Motion blur, Zoom blur, Color fringing, Mist, Halation, Star filter, Light leaks, Film burn, Dust &amp; scratches and Double Exposure. <i class="pro">Pro</i> <a href="lens-effects/">All twelve effects</a></dd></div>
+      <div><dt>Astro</dt><dd>Stars <i class="pro">Pro</i> and Trails <i class="pro">Pro</i> on every rear lens. Sky guide and Tonight card for everyone. <a href="astrophotography/">Photograph the stars</a></dd></div>
+      <div><dt>Ways to shoot</dt><dd>Photo, Video, 4× and 8× Slo-mo, Time-lapse, Panorama, Carousel, Burst, long exposure, light trails, Night, Live Photos, HDR, timer and flash.</dd></div>
+      <div><dt>Framing</dt><dd>The Thirds grid and five frame shapes, from square to 2.39:1. Eight more grids, one with lines you can drag, and eleven crop frames for feeds, stories and cinema. <i class="pro">Pro</i></dd></div>
+      <div><dt>Manual</dt><dd>ISO, shutter, white balance, tint, focus, exposure compensation, exposure lock, histogram, focus peaking, zebras, waveform and false color. <a href="manual-camera-app/">Manual guide</a></dd></div>
+      <div><dt>Video</dt><dd>Up to 4K and 120 frames a second. ProRes, ProRes RAW, Apple Log and Log 2 on supported iPhones, with a graded copy. Timecode, slates, audio meters, monitoring and external drives. <a href="lut-camera-app/">Use your own LUTs</a></dd></div>
+      <div><dt>Around it</dt><dd>Lock Screen camera, Apple Watch remote, landscape layout, search, thumbnail strip, sharing with credit, a camera guide you can replay, and 37 languages.</dd></div>
+    </dl>
+    <p class="all-link"><a class="more" href="features/">The complete feature list <span aria-hidden="true">&rarr;</span></a></p>
     <div class="info">
       <div class="card"><h3>Look packs</h3><p>Prefer one collection? Buy its pack once and keep it. A pack unlocks the Looks of its collection only; Aki Cam Pro includes every pack.</p></div>
       <div class="card"><h3>Where your photos go</h3><p>Skim recent shots in the thumbnail strip. When you share, you can add the Aki Cam name and the Look you used.</p></div>
       <div class="card"><h3>Privacy</h3><p>No ads, no tracking, no analytics and no account. Aki Cam collects no data, and your photos and videos are not uploaded anywhere. Purchases are handled by Apple. <a href="privacy.html">Read the privacy policy</a>.</p></div>
     </div>
+    <h2 id="reads-title">Learn to <em>shoot it.</em></h2>
+    <ul class="reads" aria-labelledby="reads-title">
+      <li><a href="film-camera-app/"><img src="assets/guides/film-camera-app-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Every Look on one photograph</span></a></li>
+      <li><a href="vhs-camcorder-app/"><img src="assets/guides/vhs-camcorder-app-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Record a VHS home movie</span></a></li>
+      <li><a href="astrophotography/"><img src="assets/guides/astrophotography-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Photograph stars and star trails</span></a></li>
+      <li><a href="date-stamp/"><img src="assets/guides/date-stamp-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Put a date stamp on a photo</span></a></li>
+      <li><a href="digicam-disposable-look/"><img src="assets/guides/digicam-disposable-look-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Get the digicam and disposable look</span></a></li>
+      <li><a href="lens-effects/"><img src="assets/guides/lens-effects-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Fisheye, double exposure, light leaks</span></a></li>
+      <li><a href="manual-camera-app/"><img src="assets/guides/manual-camera-app-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Shoot manual, RAW and Log</span></a></li>
+      <li><a href="lut-camera-app/"><img src="assets/guides/lut-camera-app-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>Use your own LUTs live</span></a></li>
+    </ul>
     <h2 id="faq-title" data-t="h">Before you <em>step outside.</em></h2>
     <div class="faq">
+      <details><summary>What is Aki Cam?</summary><p>A camera app for iPhone. It shows 86 film Looks live in the viewfinder, records video like an old camcorder, photographs stars and star trails, and has full manual controls. It works for photos and video.</p></details>
+      <details><summary>Is Aki Cam free?</summary><p>It is free to download, and Basic needs no purchase. Aki Cam Pro adds the other Looks, camcorders, lens effects and Astro photos, monthly, yearly or as a one-time Lifetime purchase. There are no ads in either.</p></details>
       <details><summary>Can I download Aki Cam now?</summary><p>Yes. <a href="https://apps.apple.com/app/apple-store/id6825324464?pt=129466944&amp;ct=site-cam&amp;mt=8">Aki Cam: Film Camera is on the App Store</a> for iPhone.</p></details>
+      <details><summary>Which iPhones does it work on, and is there an Android version?</summary><p>Aki Cam needs an iPhone with iOS 18 or later. It isn’t on Google Play.</p></details>
       <details><summary>How do I learn the controls?</summary><p>Follow the camera guide: it shows one feature at a time, and you can replay it from Settings. The Looks Shop opens from the top of Settings, the collections button beside the Look strip shows every collection, and a tap outside closes an open panel or sheet.</p></details>
       <details><summary>Can Aki Cam do astro photography?</summary><p>Yes. Astro has two modes: Stars stacks many frames into one sharp photo of the stars, and Trails draws their paths across the frame. A live sky guide over the viewfinder shows constellations, the Milky Way, the Moon, the Sun and the planets, and where to aim. A Tonight card lists sunset, darkness and Milky Way core times. Astro is for iPhone and works best on a tripod under a dark sky. Stars and Trails are part of Aki Cam Pro.</p></details>
       <details><summary>Do Looks work for video as well as photos?</summary><p>Yes. All 86 Looks are live in the viewfinder for both photo and video.</p></details>
       <details><summary>What do the camcorder sets add?</summary><p>The ten sets &mdash; Shoulder &rsquo;89, Reel &rsquo;76, Security &rsquo;94, Handy &rsquo;96, Night &rsquo;99, Wide DV &rsquo;03, Phone &rsquo;04, Pocket &rsquo;05, Mini HD &rsquo;08 and Action &rsquo;12 &mdash; give video the picture of an old home movie, with a blinking REC light, a tape counter, the date in the picture and tape sound. Shoulder &rsquo;89 is part of Basic; the other nine are part of Aki Cam Pro.</p></details>
       <details><summary>Are ProRes and Apple Log available on every iPhone?</summary><p>No. ProRes and Apple Log are available on supported iPhones only.</p></details>
       <details><summary>What is Basic, and what is Aki Cam Pro?</summary><p>You can use Aki Cam in Basic without a purchase: the Daily and B&amp;W Looks, the Shoulder &rsquo;89 camcorder set, date stamps, the Thirds grid, Panorama, Carousel, Slo-mo, Time-lapse, Burst, and the manual and pro video tools, including RAW, ProRes and Apple Log on supported iPhones. Aki Cam Pro is needed to shoot with the <span lang="ja">アキ</span>, <span lang="ja">リン</span>, Film, Cinematic, Dark, Pastel, Spring, Summer, Autumn and Winter Looks, imported LUTs, the other nine camcorder sets, all 12 effects including Double Exposure, Astro&rsquo;s Stars and Trails photos, the other composition grids and the crop frames. You can choose and preview every Pro item live; the shutter asks for Pro only if a Pro item is in your shot. Pro is a monthly or yearly subscription, or a one-time Lifetime purchase.</p></details>
-      <details><summary>Can I try Aki Cam Pro before I buy it?</summary><p>Yes. Your first 5 Pro shots are on me: pick any Pro Look, effect or camcorder and press the shutter. Only saved shots count, a video can be up to 15 seconds long, and the photos and videos are yours to keep. After that, every Pro item still shows live in the viewfinder.</p></details>
+      <details><summary>Can I try Aki Cam Pro before I buy it?</summary><p>Yes. If you’re new to Aki Cam, your first 10 Pro shots are on me: pick any Pro Look, effect or camcorder and press the shutter. Only saved shots count, a video can be up to 15 seconds long, and the photos and videos are yours to keep. After that, every Pro item still shows live in the viewfinder.</p></details>
       <details><summary>What is a Look pack?</summary><p>A one-time purchase of one Look collection, for example Winter or <span lang="ja">アキ</span>. A pack unlocks the Looks of its collection only. Aki Cam Pro includes every pack.</p></details>
       <details><summary>Does Aki Cam show ads?</summary><p>Aki Cam has no ads, tracking or in-app analytics. The <a href="privacy.html">privacy policy</a> explains how the viewer uses Photos and how the sky guide uses location.</p></details>
       <details><summary>Where do my photos and videos go?</summary><p>By default, Aki Cam saves to Photos. If you decline permission to save there, check Files &rsaquo; On My iPhone &rsaquo; Aki Cam. Tap the thumbnail to view your latest shot. <a href="support.html#q-5">Learn how to browse older shots.</a></p></details>
@@ -427,6 +466,7 @@
     <div class="foot-row">
       <a class="brand" href="#top" aria-label="Aki Cam, back to top"><img src="app-icon.webp?v=341" width="56" height="56" loading="lazy" decoding="async" alt=""><span>Aki Cam</span></a>
       <nav class="links" aria-label="Footer">
+        <a href="features/">Features</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
         <a href="mailto:akistudio.mobile@gmail.com">Contact</a>

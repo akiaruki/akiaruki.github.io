@@ -507,3 +507,15 @@ html{scroll-padding-top:0;overflow-x:clip}
 .points{display:grid}.points li{padding:11px 0;border-top:1px solid #ffffff1f;color:var(--ink-2);font-size:15px;line-height:1.42}
 @media (max-width:899px){.loc .stop h1{font-size:clamp(34px,min(11vw,6.6svh),62px)}.loc .stop h2{font-size:clamp(27px,min(7.7vw,4.7svh),46px)}.loc.upright .stop h1{font-size:clamp(30px,min(9vw,5.4svh),52px)}.loc.upright .stop h2{font-size:clamp(24px,min(6.8vw,4.1svh),40px)}.points li{font-size:13px;padding:7px 0}}
 @media print{#air,#drop,.guide,.top,.skip,.prologue{display:none}.stop,.pin{height:auto;position:static}}
+
+/* ---------- everything in the camera, and the guides ---------- */
+.sheet{margin:clamp(32px,4vw,56px) 0 0;border-top:1px solid #ffffff1f}
+.sheet>div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 32px;padding:20px 0;border-bottom:1px solid #ffffff1f}
+.sheet dt{font:600 19px/1.4 var(--display);letter-spacing:-.018em}.sheet dd{margin:0;font-size:16.5px;line-height:1.55;color:var(--ink-2);max-width:46em;text-wrap:pretty}
+.sheet dd a{color:var(--ink);text-underline-offset:3px;white-space:nowrap}.sheet .pro{vertical-align:.1em}
+.all-link{text-align:center;margin:30px 0 var(--sec)}
+.sheet+.info{margin-top:clamp(64px,7vw,104px)}
+.reads{display:grid;gap:16px;margin:44px 0 var(--sec);grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
+.reads a{display:block;height:100%;border-radius:24px;overflow:hidden;background:#121214;text-decoration:none;transition:background .25s}.reads a:hover{background:#1a1a1d}
+.reads img{width:100%;aspect-ratio:16/10;object-fit:cover}.reads span{display:block;padding:16px 20px 20px;font:600 17px/1.32 var(--display);letter-spacing:-.016em}
+@media (max-width:640px){.sheet>div{grid-template-columns:1fr;padding:18px 0}.reads{grid-template-columns:1fr 1fr;gap:12px}.reads span{padding:12px 14px 16px;font-size:15px}.reads a{border-radius:18px}}
