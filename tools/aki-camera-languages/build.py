@@ -77,7 +77,7 @@ def page(slug):
           "url": canon, "inLanguage": LANG.get(slug, slug), "installUrl": "https://apps.apple.com/app/id6825324464", "image": f"{SITE}/aki-camera/assets/share.jpg", "description": d["promo"],
           "featureList": [d["looks"], d["camcorder"], d["astro"], d["lens"]], "author": {"@type": "Organization", "name": "Aki", "url": f"{SITE}/aki-camera/"}}
     cfg = {"pause": t["Pause"], "play": t["Play"], "menu": x["menu"], "close": t["Close"]}
-    drop = grab(EN, '<canvas id="drop"', "</a>")
+    drop = grab(EN, '<canvas id="air"', "</a>")
     cls = " ".join(["no-js", "loc"] + ([] if slug in WEST else ["sys"]) + (["upright"] if slug in UPRIGHT else []))
     # every stop: the drop, its picture and the controls stay; the words change
     pro = '<i class="pro">Pro</i>'; first = lambda q: re.split(r"\s*[:：]\s*", q, maxsplit=1)

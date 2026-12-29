@@ -270,7 +270,7 @@ near($('#pro-card'), async () => {
   await imageReady(img).catch(() => {});
   ['pointerenter', 'focusin', 'touchstart'].forEach((t) => card.addEventListener(t, loadFrames, { once: true, passive: true }));
   tabs.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; press(tabs, b); cur = b.dataset.k; dial.value = state[cur]; dial.setAttribute('aria-label', b.dataset.label); paint(); });
-  dial.addEventListener('input', () => { loadFrames(); let v = +dial.value; if (Math.abs(v - P[cur].auto) < 14) v = P[cur].auto; state[cur] = v; paint(); });
+  dial.addEventListener('input', () => { loadFrames(); card.classList.add('live'); let v = +dial.value; if (Math.abs(v - P[cur].auto) < 14) v = P[cur].auto; state[cur] = v; paint(); });
   reset.addEventListener('click', () => { for (const k in P) state[k] = P[k].auto; dial.value = state[cur]; paint(); });
   dial.value = state[cur]; paint();
   window.addEventListener('resize', paint, { passive: true });
