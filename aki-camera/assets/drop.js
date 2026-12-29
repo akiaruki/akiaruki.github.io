@@ -200,17 +200,43 @@ function go(s) { scrollTo({ top: Math.ceil(s.docked ? s.top - 90 : s.a + (s.free
 document.addEventListener('click', (e) => { const l = e.target.closest('a[href^="#"]'); if (!l) return; const s = stops.find((s) => '#' + s.id === l.getAttribute('href')); if (s) { e.preventDefault(); go(s); if (l !== guide) { const h = $('h1,h2', s.el); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } } });
 
 /* ---------- the film ---------- */
-function fetchFilm() { const src = base + 'assets/film/' + (tall ? 'aki-cam-tall.mp4' : 'aki-cam-wide.mp4'); if (film.dataset.now !== src) { film.dataset.now = src; ready = false; film.src = src; film.preload = 'auto'; film.load(); if (u) { const i = new Image(); i.onload = () => picture(i).then((p) => { first = p; }).catch(() => {}); i.src = base + 'assets/film/' + (tall ? 'open-tall.webp' : 'open-wide.webp'); } } }
-film.addEventListener('canplay', () => { ready = true; if (state === 'pull') once(); }); film.addEventListener('error', () => { if (state !== 'idle') rest(); }); film.addEventListener('ended', rest);
+// The film comes in pieces of one second: a server that has to look for a large file first sends nothing of it for half
+// a minute, a small one is there at once. The first pieces are fetched while the drop floats, the rest with the click.
+const PIECES = 30, KIND = 'video/mp4; codecs="avc1.64002a"'; let job = null;
+function fetchFilm(all) {
+  const kind = tall ? 'tall' : 'wide', gone = job && job.fed > 1 && (!film.buffered.length || film.buffered.start(0) > .1);
+  if (film.dataset.now !== kind || gone) {
+    film.dataset.now = kind; ready = false; const MS = window.ManagedMediaSource || window.MediaSource, j = job = { fed: 0, go: null, whole: null }; j.whole = new Promise((ok) => { j.go = ok; });
+    const single = () => { if (job !== j) return; job = null; film.src = base + 'assets/film/aki-cam-' + kind + '.mp4'; film.preload = 'auto'; film.load(); if (state === 'pull') { const p = film.play(); if (p) p.catch(() => {}); } };
+    if (!MS || !MS.isTypeSupported(KIND)) single(); else pieces(j, kind, new MS()).catch(single);
+    if (u) { const i = new Image(); i.onload = () => picture(i).then((p) => { first = p; }).catch(() => {}); i.src = base + 'assets/film/open-' + kind + '.webp'; }
+  }
+  if (all && job) job.go();
+}
+async function pieces(j, kind, ms) {
+  film.disableRemotePlayback = true; film.src = URL.createObjectURL(ms); film.preload = 'auto'; await new Promise((ok) => ms.addEventListener('sourceopen', ok, { once: true })); URL.revokeObjectURL(film.src);
+  const sb = ms.addSourceBuffer(KIND), got = [], name = (i) => (i ? String(i - 1).padStart(2, '0') + '.m4s' : 'init.mp4');
+  const load = async (i) => { for (let t = 0; ; t++) { try { const r = await fetch(base + 'assets/film/' + kind + '/' + name(i)); if (!r.ok) throw new Error(r.status); return await r.arrayBuffer(); } catch (e) { if (t > 2) throw e; await new Promise((ok) => setTimeout(ok, 400 * (t + 1))); } } };
+  const ask = (i) => { if (i <= PIECES && !got[i]) { got[i] = load(i); got[i].catch(() => {}); } }; for (let i = 0; i < 3; i++) ask(i);
+  for (let i = 0; i <= PIECES; i++) {
+    if (i > 2) { await j.whole; for (let k = i; k < i + 5; k++) ask(k); } const part = await got[i]; if (job !== j) return; got[i] = 1;
+    for (;;) { try { sb.appendBuffer(part); break; } catch (e) { if (e.name !== 'QuotaExceededError') throw e; if (film.currentTime > 4 && !sb.updating) { sb.remove(0, film.currentTime - 3); await new Promise((ok) => sb.addEventListener('updateend', ok, { once: true })); } else await new Promise((ok) => setTimeout(ok, 500)); } }
+    await new Promise((ok) => sb.addEventListener('updateend', ok, { once: true })); j.fed = i;
+  }
+  if (ms.readyState === 'open') ms.endOfStream();
+}
+film.addEventListener('canplay', () => { ready = true; if (state === 'pull') once(); }); film.addEventListener('error', () => { if (!film.getAttribute('src')) return; if (state === 'pull') give_up(); else { film.dataset.now = ''; job = null; if (state !== 'idle') rest(); } }); film.addEventListener('ended', rest);
 function start() {
-  if (state !== 'idle') return; ping.classList.remove('on'); box.classList.add('busy'); fetchFilm();
+  if (state !== 'idle') return; ping.classList.remove('on'); box.classList.add('busy'); fetchFilm(true);
   // some phones only let a video play from inside the tap: play now, unseen, and hold it at its first frame
   const p = film.play(); if (p) p.then(() => { if (state === 'pull') { film.pause(); film.currentTime = 0; } }).catch(() => {});
   if (scrollY > 2) scrollTo({ top: 0, behavior: 'smooth' }); state = 'pull'; since = performance.now(); H = 1; if (still.matches || !u) since -= 2000; else { root.classList.add('opening'); box.classList.add('playing'); } once();
 }
 // 1 · The drop breathes in: it draws together, its colors run, the dust and the light rush into it. It holds its breath
 //     until the film is ready, so waiting looks like part of the show.
+function give_up() { state = 'back'; since = performance.now() - 960; R0 = 0; box.classList.remove('playing', 'busy'); root.classList.remove('opening'); film.pause(); film.dataset.now = ''; job = null; once(); }
 function breathe(age) {
+  if (age > 12 && !ready) { give_up(); return; }
   const plain = still.matches || !u; if (plain) { if (ready) begin(); return; }
   const k = clamp(age / .52), hold = age > .52 ? Math.sin((age - .52) * 9) * .012 : 0; CH = soft(k); U = .55 * Math.pow(k, 1.7) + Math.max(0, age - .52) * .05; MV = soft(age, .02, .50); SQ = .30 * Math.pow(soft(k), 1.25) + hold - .05 * Math.sin(Math.min(1, age / .16) * 3.1416) * (age < .16 ? 1 : 0);
   if (age > .54 && ready && scrollY < 3) open(); else if (age > .54 && ready && scrollY >= 3 && age > 1.6) { CH = SQ = 0; begin(); }
@@ -238,7 +264,7 @@ function rest() {
 }
 box.addEventListener('click', (e) => { if (e.target.closest('.down')) return; if (state === 'idle') start(); else if (state === 'film') rest(); });
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && state === 'film') rest(); });
-ping.addEventListener('pointerenter', () => { if (!navigator.connection?.saveData) fetchFilm(); }, { once: true });
+ping.addEventListener('pointerenter', () => { if (!navigator.connection?.saveData) fetchFilm(true); }, { once: true });
 
 /* ---------- pictures that change by themselves, and the row the drop rolls under ---------- */
 const reel = $('[data-reel]'); if (reel && !still.matches) { const list = reel.dataset.reel.split(' ').map((s) => (/^\//.test(s) ? s : base + s)), sec = reel.closest('[data-stop]'); let n = 0; setInterval(() => { if (sec.classList.contains('on') && !document.hidden) { const i = new Image(); i.onload = () => { reel.src = list[n]; }; n = (n + 1) % list.length; i.src = list[n]; } }, 4600); }
@@ -285,7 +311,7 @@ async function warm() {
   if (u && first) { R0 = 200; RS = FL = 1; WV = .3; CH = .5; RA = .5; FS = .5; const keep = state; state = 'warm'; for (let n = 0; n < 3; n++) { once(); await new Promise((ok) => { requestAnimationFrame(() => requestAnimationFrame(ok)); setTimeout(ok, 160); }); } state = keep; once(); }
   await settled(260, 2400); w.remove();
 }
-const rise = () => { root.classList.add('up'); box.classList.add('live'); setTimeout(() => { if (state === 'idle') ping.classList.add('on'); }, 1100); setTimeout(() => box.classList.add('seen'), 7000); };
+const rise = () => { if (!navigator.connection?.saveData && scrollY < vh) setTimeout(fetchFilm, 700); root.classList.add('up'); box.classList.add('live'); setTimeout(() => { if (state === 'idle') ping.classList.add('on'); }, 1100); setTimeout(() => box.classList.add('seen'), 7000); };
 if (u) { const i = new Image(); i.onload = () => picture(i).then((p) => { first = first || p; }).catch(() => {}); i.src = base + 'assets/film/' + (tall ? 'open-tall.webp' : 'open-wide.webp'); }
 if (u && scrollY < 4 && !h) (document.fonts ? Promise.race([document.fonts.ready, new Promise((ok) => setTimeout(ok, 700))]) : Promise.resolve()).then(warm).catch(() => {}).then(rise); else rise();
 })();
