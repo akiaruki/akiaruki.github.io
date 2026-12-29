@@ -297,8 +297,8 @@ section{position:relative}
 .prologue video{object-fit:cover;background:#020203}
 .prologue.live{animation:none}
 .prologue.flat:not(.playing) video{opacity:0}
-.prologue.flat:not(.playing)::before{content:"";position:absolute;left:50%;top:50%;width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1);border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffffff24,#ffffff08 45%,#ffffff14 72%);box-shadow:inset 0 1px 2px #ffffff90,inset 0 -1px 2px #ffffff50,0 0 90px #ffffff14}
-.ping{position:absolute;z-index:2;left:min(calc(50% + var(--r)*.42),calc(100% - 172px));top:calc(50% - var(--r)*1.34);display:flex;align-items:center;gap:9px;min-height:44px;padding:7px 15px 7px 8px;border-radius:17px;font:600 14px/1 var(--display);letter-spacing:-.01em;color:#fff;white-space:nowrap;
+.prologue.flat:not(.playing)::before{content:"";position:absolute;left:50%;top:calc(50% - var(--up,0px));width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1);border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffffff24,#ffffff08 45%,#ffffff14 72%);box-shadow:inset 0 1px 2px #ffffff90,inset 0 -1px 2px #ffffff50,0 0 90px #ffffff14}
+.ping{position:absolute;z-index:2;left:min(calc(50% + var(--r)*.42),calc(100% - 172px));top:calc(50% - var(--r)*1.34 - var(--up,0px));display:flex;align-items:center;gap:9px;min-height:44px;padding:7px 15px 7px 8px;border-radius:17px;font:600 14px/1 var(--display);letter-spacing:-.01em;color:#fff;white-space:nowrap;
   background:linear-gradient(180deg,#ffffff2b,#ffffff14);box-shadow:inset 0 0 0 .5px #ffffff4d,inset 0 1px 0 #ffffff38,0 18px 44px -12px #000c;-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);
   opacity:0;visibility:hidden;transform:translateY(12px) scale(.82);transform-origin:0 100%;transition:opacity .3s,transform .4s var(--ease),visibility 0s .4s}
 .ping img{width:28px;height:28px;border-radius:8px}
@@ -325,7 +325,9 @@ main,.foot{position:relative;z-index:2}
 .prologue{background:none}
 .prologue video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#020203;opacity:0;visibility:hidden;transition:opacity .4s linear,visibility 0s .4s}
 .prologue.playing video{opacity:1;visibility:visible;transition:opacity .25s linear}
-.flat .prologue:not(.playing)::before{content:"";position:absolute;left:50%;top:50%;width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1);border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffffff24,#ffffff08 45%,#ffffff14 72%);box-shadow:inset 0 1px 2px #ffffff90,inset 0 -1px 2px #ffffff50,0 0 90px #ffffff14}
+/* while the drop bursts open (and folds back) its glass runs above the film */
+.opening #air{z-index:3}.opening #drop{z-index:4}.opening .prologue video{transition:none}
+.flat .prologue:not(.playing)::before{content:"";position:absolute;left:50%;top:calc(50% - var(--up,0px));width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1);border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffffff24,#ffffff08 45%,#ffffff14 72%);box-shadow:inset 0 1px 2px #ffffff90,inset 0 -1px 2px #ffffff50,0 0 90px #ffffff14}
 .no-js .prologue,.no-js .guide,.no-js #drop,.no-js #air{display:none}
 
 /* ---------- type ---------- */
