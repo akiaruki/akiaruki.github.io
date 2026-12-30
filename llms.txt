@@ -26,6 +26,18 @@
 - [Support](https://akiaruki.github.io/aki-camera/support.html)
 - [Privacy](https://akiaruki.github.io/aki-camera/privacy.html)
 
+## Aki Cam: 日本語のガイド
+- [Aki Cam（日本語）](https://akiaruki.github.io/ja/aki-camera/)
+- [86種のルックを、同じ一枚で見くらべる](https://akiaruki.github.io/ja/aki-camera/film-camera-app/): iPhoneでフィルムカメラ風の写真を撮るアプリ、Aki Cam。86種のフィルムルックを、撮る前にファインダーで確認できます。全種類を同じ一枚で見くらべられる一覧つき。
+- [平成レトロ・コンデジ風の撮り方](https://akiaruki.github.io/ja/aki-camera/digicam-disposable-look/): コンデジ風、使い捨てカメラ風、モノクロフィルム風。平成レトロなエモい写真をiPhoneで撮るコツと、そのまままねできる4つの設定を紹介します。
+- [VHS風のレトロな動画を撮る](https://akiaruki.github.io/ja/aki-camera/vhs-camcorder-app/): VHS風、8mmフィルム風、平成のビデオカメラ風。iPhoneでレトロな動画を撮る方法と、Aki Camの10種のビデオカメラセットを紹介します。REC表示、テープカウンター、日付、テープの音つき。
+- [iPhoneの写真に日付を入れる](https://akiaruki.github.io/ja/aki-camera/date-stamp/): iPhoneの標準カメラには、写真に日付を写し込む機能がありません。昔のフィルムカメラのように日付入りで撮る方法と、撮ってある写真にあとから入れる方法を紹介します。
+- [星空・天の川・星の軌跡を撮る](https://akiaruki.github.io/ja/aki-camera/astrophotography/): iPhoneで星空、天の川、星の軌跡を撮る方法。必要なもの、時期と時間、露光時間の目安、北極星の探し方まで、順番に説明します。
+- [長時間露光のやり方と秒数](https://akiaruki.github.io/ja/aki-camera/long-exposure/): iPhoneで長時間露光の写真を撮る2つの方法を説明します。Live Photosから作る方法と、秒数を選んで撮る方法。花火、滝、車の光跡、人混みの秒数の目安と、項目が出てこないときの確認も。
+- [魚眼・多重露光・光漏れなど12種](https://akiaruki.github.io/ja/aki-camera/lens-effects/): iPhoneで魚眼レンズのような丸い写真、多重露光、クロスフィルター、ハレーション、光漏れを撮る方法。12種のレンズエフェクトの違いと、似合う場面を紹介します。
+- [マニュアル撮影とRAW](https://akiaruki.github.io/ja/aki-camera/manual-camera-app/): iPhoneでシャッタースピード、ISO、ピント、ホワイトバランスを自分で決めて撮る方法。場面ごとの設定の目安、RAWのメリットとデメリット、対応機種も。Aki Camなら無料です。
+- [LUTを読み込んで撮る](https://akiaruki.github.io/ja/aki-camera/lut-camera-app/): iPhoneに.cube形式のLUTを読み込み、カメラのファインダーで見ながら写真や動画を撮る方法。使えるファイル、LUTの選び方、Apple Logとの組み合わせも説明します。
+
 ## Other apps
 - [Aki Studio](https://akiaruki.github.io/aki-studio/): photo editor for iPhone and iPad
 - [Oyasumi](https://akiaruki.github.io/oyasumi/): sleep sounds and white noise for iPhone

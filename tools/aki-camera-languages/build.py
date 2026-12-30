@@ -1,12 +1,15 @@
 """Writes /<language>/aki-camera/index.html from the English page and text.json, the language links of the English page,
 shared/languages.js and the sitemap. The design has one source: aki-camera/index.html and its assets.
 Usage: python tools/aki-camera-languages/build.py"""
-import html, json, os, re
+import html, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 SITE = "https://akiaruki.github.io"; DATE = "2026-12-29"
 T = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))
 F_ = json.load(open(os.path.join(HERE, "features.json"), encoding="utf-8"))   # the names of the features, as the app itself writes them
+sys.path.insert(0, os.path.join(HERE, "..", "aki-camera-guides")); import content_ja
+GUIDES = {"ja": ("撮り方ガイド", content_ja.PAGES)}   # languages that have guides of their own
+DATES = {"ja": "2026-12-30"}
 SETS = "Shoulder ’89, Reel ’76, Security ’94, Handy ’96, Night ’99, Wide DV ’03, Phone ’04, Pocket ’05, Mini HD ’08, Action ’12".split(", ")
 # hreflang values each page answers to
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"],
@@ -126,10 +129,13 @@ def page(slug):
     rows = [(looks_word, dot(["86 Looks"] + n["looks"])), (t["Camcorder"], dot(SETS)), (t["Date stamp"], dot([t["Font"], t["Color"], t["Position"]])), (x["lens_effects"], dot(n["effects"]) + " " + pro), ("Astro", dot(n["astro"]) + " " + pro), (n["heads"][0], dot(n["photo"])),
             (n["heads"][1], dot(n["video"])), (t["Manual controls"], dot(n["manual"])), (n["heads"][2], dot(n["grid"])), ("+", e(d["more"][3]) + " " + dot(n["more"]))]
     sheet = "".join(f"<div><dt>{e(a)}</dt><dd>{b}</dd></div>" for a, b in rows); faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a])}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
+    guides = ""
+    if slug in GUIDES:
+        h_, ps = GUIDES[slug]; guides = f'\n    <h2 id="reads-title" style="margin-top:var(--sec)">{e(h_)}</h2>\n    <ul class="reads" aria-labelledby="reads-title" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,46%),1fr))">' + "".join(f'<li><a href="{url(slug)}{p["slug"]}/"><img src="assets/guides/{p["slug"]}-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>{p["card"]}</span></a></li>' for p in ps) + "</ul>"
     questions = f'''<section class="sec more-info" id="questions" data-stop="{e(x["questions"])}" data-dock data-tint=".034,.032,.040">
   <div class="wrap">
     <h2>{e(x["h_more"])}</h2>
-    <dl class="sheet">{sheet}</dl>
+    <dl class="sheet">{sheet}</dl>{guides}
     <div class="info">
       <div class="card"><h3>{e(ptitle)}</h3><p>{e(pbody[:1].upper() + pbody[1:])}</p></div>
       <div class="card"><h3>LUT</h3><p>{e(d["luts"])}</p></div>
@@ -205,7 +211,7 @@ for s in T: page(s)
 js = {s: [T[s]["text"]["view_in"], T[s]["terms"]["Close"], LANG.get(s, s)] for s in T}; js["en"] = ["View in English", "Close", "en"]
 lib = read("shared/languages.src.js"); write("shared/languages.js", "/* Written by tools/aki-camera-languages/build.py from languages.src.js. */\n" + once(lib, "/*LANGS*/{}", json.dumps(js, ensure_ascii=False, separators=(",", ":"))))
 sm = read("sitemap.xml"); sm = re.sub(r"\n  <url><loc>[^<]*/[a-z-]+/aki-camera/</loc>.*?</url>", "", sm)
-sm = once(sm, "\n</urlset>", "".join(f"\n  <url><loc>{SITE}{url(s)}</loc><lastmod>{DATE}</lastmod></url>" for s in ORDER[1:]) + "\n</urlset>"); sm = re.sub(r"\n\s*\n", "\n", sm); write("sitemap.xml", sm)
+sm = once(sm, "\n</urlset>", "".join(f"\n  <url><loc>{SITE}{url(s)}</loc><lastmod>{DATES.get(s, DATE)}</lastmod></url>" for s in ORDER[1:]) + "\n</urlset>"); sm = re.sub(r"\n\s*\n", "\n", sm); write("sitemap.xml", sm)
 # ---- the main address links every language ---------------------------------------------------------------
 if f"<loc>{SITE}/</loc>" not in sm: write("sitemap.xml", once(sm, "/sitemap/0.9\">\n", f"/sitemap/0.9\">\n  <url><loc>{SITE}/</loc><lastmod>{DATE}</lastmod></url>\n"))
 print(len(T), "pages")

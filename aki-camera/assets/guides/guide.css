@@ -68,3 +68,7 @@ thead th{font-size:14px;font-weight:500;color:var(--ink-3);border-top:1px solid 
 .foot{background:#0c0c0e;padding:44px var(--edge) 60px;font-size:14px;color:var(--ink-3)}.foot>div{max-width:1112px;margin:0 auto}.foot nav{display:flex;flex-wrap:wrap;gap:2px 22px;margin-bottom:22px}.foot nav a{padding:10px 0;color:var(--ink-2);text-decoration:none}.foot p{margin-top:10px;max-width:70em}.foot p a{color:var(--ink-2)}
 @media (max-width:640px){body{font-size:17px}.top{gap:10px}.top nav a:not(.keep){display:none}.hero:not(.tall) img{aspect-ratio:4/3}.list dl{display:block}.list dt{border:0;padding-bottom:0}.list dd{padding-top:4px}.recipe{padding:22px}.recipe dl{grid-template-columns:6.4em 1fr}.steps li{grid-template-columns:40px 1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Japanese: upright spacing, lines that break between phrases */
+:lang(ja) body{line-height:1.85;word-break:auto-phrase;line-break:strict}:lang(ja) :is(h1,h2,h3,.steps b,.cards span,.brand,.lede){letter-spacing:0}
+:lang(ja) h1{font-size:clamp(33px,5.4vw,74px);line-height:1.25}:lang(ja) h2{font-size:clamp(25px,3vw,40px);line-height:1.35}:lang(ja) h3{line-height:1.45}:lang(ja) .ph,:lang(ja) h1 em{display:inline-block}
+.nb{white-space:nowrap}:lang(ja) .lede{line-height:1.8;font-size:clamp(17px,1.4vw,20px)}:lang(ja) table{line-height:1.6}:lang(ja) figcaption{line-height:1.6}:lang(ja) .dots li::before{top:24px}:lang(ja) .cards span{line-height:1.5}
