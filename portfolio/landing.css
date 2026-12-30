@@ -1,0 +1,75 @@
+/* The front page: photographs first. Loaded last; everything here builds on portfolio.css and photo-dump.css. */
+@font-face{font-family:"Inter";src:url(../shared/fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(../shared/fonts/inter-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(../aki-camera/assets/fonts/cormorant-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+:root{--seam:8px;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Yu Gothic UI",Arial,sans-serif;--paper:#0a0a0b;--room:clamp(96px,13vw,200px);--wide:1480px}
+html{scrollbar-width:none}html::-webkit-scrollbar{display:none}/* the photographs are to be looked at: a press or a right click never lands on the picture itself, nothing can be dragged out, nothing prints */
+img,picture,video{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}img{pointer-events:none}body{-webkit-touch-callout:none}
+.photo-button,.photo-dump-tile,.collection-photo-frame,.opening,.lightbox-stage,.photo-dump-viewer-body{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+@media print{body>*{display:none!important}body::after{content:"© Aki. All rights reserved."}}
+body{font-family:var(--sans);background:var(--paper)}h1,h2,h3{font-weight:400}
+main{max-width:none}
+/* header: no box, clear over the photograph */
+body>header{position:fixed;top:0;left:0;right:0;width:100%;max-width:none;min-height:72px;margin:0;padding:6px var(--gutter);border:0;border-radius:0;box-shadow:none;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .35s}
+body.is-moved>header,body:not([data-view="home"])>header{background:#0a0a0bd9;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.portfolio-brand>span{display:none}nav>a,.app-menu>summary{color:#f2f3f1d9;font-size:14px}.nav-toggle{display:none}
+body:not([data-view="home"]) main{padding-top:72px}html{scroll-padding-top:96px}
+/* the opening: the flowers of "inconspicuous", out of the dark, one after another */
+.opening{position:relative;display:block;height:100svh;min-height:320px;padding:0;overflow:hidden;background:#000}
+.opening-photos,.opening-photos img{position:absolute;inset:0;width:100%;height:100%}.opening-photos img{object-fit:cover;object-position:50% 42%;max-width:none;opacity:0;transition:opacity 3.2s ease-in-out}.opening-photos img.is-shown{opacity:1}
+.opening-photos{animation:out-of-dark 3.4s .15s ease-out both}.opening-text{animation:out-of-dark 2s 1.5s ease-out both}.opening-foot{animation:out-of-dark 2s 2.2s ease-out both}@keyframes out-of-dark{from{opacity:0}}
+.opening::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 54%,#000000b8 82%,#0a0a0b);pointer-events:none}
+.opening-text{position:absolute;z-index:1;left:var(--gutter);right:var(--gutter);bottom:clamp(44px,8svh,92px);padding:0}
+#intro{font-size:clamp(30px,min(3.3vw,9svh),54px);line-height:1.12;letter-spacing:-.04em;color:#fff;max-width:17em;text-wrap:balance}#intro .intro-emphasis{display:block;color:#ffffff94}
+.opening-foot{position:absolute;z-index:2;right:calc(var(--gutter) - 6px);bottom:clamp(32px,7svh,82px);font:italic 500 24px/1 "Cormorant",Georgia,serif;color:#ffffffc4}.opening-foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}.opening-foot a:hover{color:#fff}
+/* sections share one measure, no rules between them, only room */
+.photo-dump,.collections-section,.archive,.home-personal,#projects-showcase{width:calc(100% - var(--gutter)*2);max-width:var(--wide);margin-inline:auto;border-top:0;padding-block:0}
+body[data-view="home"] .collections-section{padding-top:clamp(64px,8vw,120px)}body[data-view="home"] :is(.photo-dump,.archive,.home-personal){padding-top:var(--room);border-top:0}
+.section-heading{border-bottom:0;padding-bottom:clamp(24px,3vw,40px)}.section-heading .eyebrow{display:none}
+body[data-view="home"] .section-heading h2,.section-heading h2,.home-section-heading h2{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em;margin:0}
+.photo-dump-full,body[data-view="posts"] .archive,body[data-view="collections"] .collections-section{padding-block:56px var(--room)}.photo-dump-view-all{margin-top:clamp(28px,3vw,44px);font-size:15px;color:#f2f3f1}
+/* the walls: one height per row, and the same seam everywhere, beside and below */
+.dump-walls,.dump-group{display:grid;gap:var(--seam)}.dump-row{display:flex;gap:var(--seam)}.photo-dump-grid{gap:var(--seam)}.photo-dump-full .photo-dump-grid{column-gap:var(--seam)}.photo-dump-full .photo-dump-grid .photo-dump-tile{margin-bottom:var(--seam)}.photo-dump-grid:not([hidden])+.dump-walls:not(:empty){margin-top:var(--seam)}.photo-dump-full .photo-dump-grid:not([hidden])+.dump-walls:not(:empty){margin-top:0}
+.photo-dump .dump-row .photo-dump-tile{display:block;min-width:0;width:auto;margin:0;aspect-ratio:auto;background:#131315}.photo-dump .dump-row .photo-dump-tile img{width:100%;height:auto;object-fit:cover}
+@media(hover:hover){.photo-dump-tile:hover img{transform:none}.dump-row:has(.photo-dump-tile:hover) .photo-dump-tile:not(:hover) img{opacity:.55}}.photo-dump-tile img{transition:opacity .45s ease}
+/* one photograph at a time, nothing around it */
+.photo-dump-viewer{inset:0;width:100%;height:100%;max-height:none;border:0;border-radius:0;padding:14px var(--gutter) 18px;background:#050506}.photo-dump-viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.photo-dump-viewer button{background:transparent;border-color:#ffffff2e;font-size:14px}.photo-dump-viewer-header span{font-size:14px}
+.photo-dump-viewer-body{min-height:0;background:none;border-radius:0}.photo-dump-viewer-body:has(.photo-dump-viewer-writing[hidden]){grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.photo-dump-viewer-body img{height:100%;min-height:0;background:center/contain no-repeat;object-fit:contain}
+/* inconspicuous */
+#collection-wall{margin-top:0}.collection-preview{max-width:none;margin:0 auto 72px}.collection-grid{gap:var(--seam)}
+.collection-photo-frame{aspect-ratio:auto;padding:0;border:0;border-radius:0;background:#000}.collection-photo-frame img{height:auto}
+.collection-preview{display:flex;flex-direction:column}.collection-caption{order:-1;padding:0 0 clamp(24px,3vw,40px)}.collection-caption .eyebrow{display:none}.collection-caption h3{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em}
+body[data-view="home"] .collections-section .section-heading{display:none}
+@media(min-width:701px){.collection-grid[data-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.collection-grid[data-count="6"]{grid-template-columns:repeat(6,minmax(0,1fr))}#collection-wall .collection-preview+.collection-preview{margin-top:var(--room)}#collection-wall .collection-preview{margin-bottom:0}.collection-caption h3 a{letter-spacing:0}
+/* written thoughts: the photographs large, the words beside them, given time */
+body[data-view="home"] .home-posts,body[data-view="home"] .home-posts.is-masonry{display:block;padding-top:0}body[data-view="home"] .home-posts.is-masonry .home-post-item{padding:0}
+body[data-view="home"] .home-post-item+.home-post-item{margin-top:clamp(72px,9vw,140px)}body[data-view="home"] .home-post-year,body[data-view="home"] .home-post-item .post-summary-text{display:none}
+.post-summary{max-width:none}body[data-view="home"] .home-post-item .split-entry,.split-entry{max-width:none;margin-top:0;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(28px,5vw,88px)}
+.split-photo-stack.post-photos{gap:var(--seam);max-width:none}.split-writing p{font-size:17px;line-height:1.9;color:#d5d8d6}.split-writing .writing-block{padding:0}
+@media(min-width:761px){.split-photo-stack{position:sticky;top:96px}}
+/* the small print of the page */
+body[data-view="home"] .home-personal{display:block}.home-section-heading{margin-bottom:20px}.home-section-heading a{font-size:15px;color:#f2f3f1}
+.journal-preview-window{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);padding:0;border:0;border-radius:0;background:none}.journal-preview-item{padding:0}.journal-preview-item+.journal-preview-item{border-top:0}.journal-preview-item time{font-size:14px}.journal-preview-item p{font-size:16px;line-height:1.7}
+#projects-showcase{padding-block:var(--room)}#projects-showcase .project-showcase-grid{display:flex;flex-wrap:wrap;gap:28px clamp(28px,4vw,64px);margin-top:0}#projects-showcase .project-showcase-item{max-width:260px}
+#projects-showcase .project-showcase-button{display:grid;grid-template-columns:56px auto;column-gap:16px;align-items:center;min-height:56px}#projects-showcase .project-showcase-icon{width:56px;grid-row:1/3;box-shadow:none}#projects-showcase .project-showcase-name{margin:0;align-self:end;font-size:16px}#projects-showcase .project-showcase-subtitle{margin:0;align-self:start;font-size:14px}
+footer{max-width:var(--wide);border-top:0;padding-block:28px 40px}footer>span,footer>a:last-of-type{font-size:14px}
+@media(max-width:760px){
+  :root{--gutter:20px;--room:104px;--seam:5px}
+  body>header{display:flex;justify-content:space-between;min-height:64px;padding:4px var(--gutter)}header>.portfolio-brand{margin-left:0}
+  .has-menu .nav-toggle{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;border:0;background:none;color:#fff;font-size:15px;order:3}
+  .has-menu body>header nav,.has-menu>header>nav{display:none}.has-menu.menu-open>header{background:#0a0a0bf5}
+  .has-menu.menu-open>header>nav{display:grid;grid-template-columns:1fr;position:absolute;top:100%;left:0;right:0;gap:0;padding:4px var(--gutter) 24px;background:#0a0a0bf5}
+  nav>a,.app-menu>summary{justify-content:flex-start;width:100%;min-height:52px;padding:0;font-size:22px;letter-spacing:-.02em;border-radius:0}.app-menu-panel{position:static;width:auto;margin-top:4px;border:0;background:none;box-shadow:none;padding:0}.app-menu-panel a{font-size:17px;padding:8px 0}
+  body:not([data-view="home"]) main{padding-top:64px}
+  #intro{font-size:clamp(28px,8.2vw,40px)}.opening-text{bottom:92px}.opening-foot{left:calc(var(--gutter) - 6px);right:auto;bottom:28px}.photo-dump-full,body[data-view="posts"] .archive,body[data-view="collections"] .collections-section{padding-top:36px}
+  .collection-grid[data-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .collection-grid[data-count="6"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+  body[data-view="home"] .home-post-item .split-entry,.split-entry{grid-template-columns:1fr;gap:28px}.split-writing p{font-size:17px}
+  .journal-preview-window{grid-template-columns:1fr}
+}
+@media(prefers-reduced-transparency:reduce){body.is-moved>header,body:not([data-view="home"])>header{background:#0a0a0b;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(max-height:480px){.opening-text{bottom:28px}.opening-foot{bottom:20px}#intro{font-size:30px}}
+@media(max-aspect-ratio:4/5){.opening-photos{bottom:auto;top:13svh;height:min(47svh,102vw)}.opening-photos img{object-position:50% 50%;-webkit-mask-image:linear-gradient(#0000,#000 12%,#000 84%,#0000);mask-image:linear-gradient(#0000,#000 12%,#000 84%,#0000)}}
