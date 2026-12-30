@@ -24,7 +24,7 @@ body:not([data-view="home"]) main{padding-top:72px}html{scroll-padding-top:96px}
 .opening-foot{position:absolute;z-index:2;right:calc(var(--gutter) - 6px);bottom:clamp(32px,7svh,82px);font:italic 500 24px/1 "Cormorant",Georgia,serif;color:#ffffffc4}.opening-foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}.opening-foot a:hover{color:#fff}
 /* sections share one measure, no rules between them, only room */
 .photo-dump,.collections-section,.archive,.home-personal,#projects-showcase{width:calc(100% - var(--gutter)*2);max-width:var(--wide);margin-inline:auto;border-top:0;padding-block:0}
-body[data-view="home"] .collections-section{padding-top:clamp(64px,8vw,120px)}body[data-view="home"] :is(.photo-dump,.archive,.home-personal){padding-top:var(--room);border-top:0}
+body[data-view="home"] .photo-dump{padding-top:clamp(64px,8vw,120px)}body[data-view="home"] :is(.archive,.home-personal){padding-top:var(--room);border-top:0}
 .section-heading{border-bottom:0;padding-bottom:clamp(24px,3vw,40px)}.section-heading .eyebrow{display:none}
 body[data-view="home"] .section-heading h2,.section-heading h2,.home-section-heading h2{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em;margin:0}
 .photo-dump-full,body[data-view="posts"] .archive,body[data-view="collections"] .collections-section{padding-block:56px var(--room)}.photo-dump-view-all{margin-top:clamp(28px,3vw,44px);font-size:15px;color:#f2f3f1}
@@ -41,7 +41,6 @@ body[data-view="home"] .section-heading h2,.section-heading h2,.home-section-hea
 #collection-wall{margin-top:0}.collection-preview{max-width:none;margin:0 auto 72px}.collection-grid{gap:var(--seam)}
 .collection-photo-frame{aspect-ratio:auto;padding:0;border:0;border-radius:0;background:#000}.collection-photo-frame img{height:auto}
 .collection-preview{display:flex;flex-direction:column}.collection-caption{order:-1;padding:0 0 clamp(24px,3vw,40px)}.collection-caption .eyebrow{display:none}.collection-caption h3{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em}
-body[data-view="home"] .collections-section .section-heading{display:none}
 @media(min-width:701px){.collection-grid[data-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .collection-grid[data-count="6"]{grid-template-columns:repeat(6,minmax(0,1fr))}#collection-wall .collection-preview+.collection-preview{margin-top:var(--room)}#collection-wall .collection-preview{margin-bottom:0}.collection-caption h3 a{letter-spacing:0}
 /* written thoughts: the photographs large, the words beside them, given time */
