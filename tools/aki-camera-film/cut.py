@@ -1,4 +1,4 @@
-"""Cuts the films of the first screen into one-second pieces (assets/film/wide and tall: init.mp4, 00.m4s ... 29.m4s), without
+"""Cuts the films of the first screen into one-second pieces (assets/film/wide and tall: init.mp4, 00.m4s ... 27.m4s), without
 encoding them again. GitHub's servers send nothing of a large file until they have fetched all of it (half a minute for 20 MB);
 a piece of 0.7 MB is there in under a second. Usage: python tools/aki-camera-film/cut.py <path of ffmpeg>"""
 import os,struct,subprocess,sys,tempfile
@@ -13,4 +13,4 @@ for k in("wide","tall"):
         if t_=="moof":assert o[i+1][0]=="mdat";parts.append(d[a:o[i+1][1]+o[i+1][2]])
     D=os.path.join(R,k);os.makedirs(D,exist_ok=True);open(os.path.join(D,"init.mp4"),"wb").write(init)
     for i,x in enumerate(parts):open(os.path.join(D,f"{i:02d}.m4s"),"wb").write(x)
-    print(k,len(parts),"pieces, largest %.2f MB, first %.2f MB"%(max(map(len,parts))/1e6,len(parts[0])/1e6));assert len(parts)==30;os.remove(t)
+    print(k,len(parts),"pieces, largest %.2f MB, first %.2f MB"%(max(map(len,parts))/1e6,len(parts[0])/1e6));assert len(parts)==28;os.remove(t)

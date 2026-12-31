@@ -6,7 +6,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); sys.path.insert(0, HERE)
 from content import PAGES, FEATURES
 import content_ja
-SITE = "https://akiaruki.github.io"; BASE = f"{SITE}/aki-camera/"; DATE, SAID, V = "2026-12-29", "December 29, 2026", "20261230"
+SITE = "https://akiaruki.github.io"; BASE = f"{SITE}/aki-camera/"; DATE, SAID, V = "2026-12-29", "January 1, 2027", "20261230"; MODIFIED = "2027-01-01"   # DATE: first published
 OUT = os.path.join(ROOT, "aki-camera", "assets", "guides"); e = lambda s: html.escape(s, quote=True)
 def path(*p): return os.path.join(ROOT, *p)
 def write(p, s): os.makedirs(os.path.dirname(path(p)), exist_ok=True); open(path(p), "w", encoding="utf-8", newline="\n").write(s)
@@ -19,7 +19,7 @@ WORDS = {
  "en": dict(pages=PAGES, date=DATE, said=SAID, skip="Skip to content", home="Aki Cam home", nav="Pages", over="Overview", feat="Features", support="Support", get="Download", store="Download Aki Cam on the App Store", crumbs="Breadcrumb", updated="Updated {}",
    keep="Keep reading", end="Try it on your next walk.", endp="Aki Cam is free to download for iPhone, and has no ads.", foot="Footer", privacy="Privacy", photos="Photographs: ", tm="App Store, iPhone, Apple Log, ProRes and ProRAW are trademarks of Apple Inc.", face="Typeface: Inter, under the SIL Open Font License", dseg=" (date: DSEG, the same license)", stop=".",
    allh="All 86 Looks, on the same photograph", allp="The torii at Miyajima, drawn by the app’s own color engine at full strength and without grain. Your light will change them, as it does with real film.", alt="The torii at Miyajima with the {} Look"),
- "ja": dict(pages=content_ja.PAGES, date="2026-12-30", said="2026年12月30日", skip="本文へスキップ", home="Aki Camのトップページ", nav="ページ", over="トップ", feat="", support="サポート（英語）", get="ダウンロード", store="Aki CamをApp Storeからダウンロード", crumbs="現在の場所", updated="{} 更新",
+ "ja": dict(pages=content_ja.PAGES, date="2026-12-30", said="2027年1月1日", skip="本文へスキップ", home="Aki Camのトップページ", nav="ページ", over="トップ", feat="", support="サポート（英語）", get="ダウンロード", store="Aki CamをApp Storeからダウンロード", crumbs="現在の場所", updated="{} 更新",
    keep="ほかの撮り方も見る", end="次の散歩で、撮ってみませんか。", endp="Aki Camは、iPhoneに無料でダウンロードできます。広告はありません。", foot="フッター", privacy="プライバシー（英語）", photos="写真：", tm="App Store、iPhone、Apple Log、ProRes、ProRAWはApple Inc.の商標です。", face="書体：Inter（SIL Open Font License）", dseg="、日付はDSEG（同じライセンス）", stop="。",
    allh="86種のルックを、同じ一枚で", allp="宮島の大鳥居を、アプリと同じ色のエンジンで処理しました。強さは100%、粒子はなしです。本物のフィルムと同じように、撮るときの光で色は変わります。", alt="宮島の大鳥居、{}のルック"),
 }
@@ -85,7 +85,7 @@ def page(p, L):
         small = p["size-720"][0]; stamp = f'<span class="stamp">{p["stamp"].replace("’", chr(39))}</span>' if p.get("stamp") else ""; hero = f'<figure class="hero{p["fit"]}"><img src="../assets/guides/{slug}.webp" srcset="../assets/guides/{slug}-720.webp {small}w, ../assets/guides/{slug}.webp {w}w" sizes="{dict(tall="(min-width:640px) 560px, 88vw", small="(min-width:960px) 840px, 88vw").get(p["fit"].strip(), "(min-width:1240px) 1112px, 92vw")}" width="{w}" height="{h}" fetchpriority="high" alt="{e(alt)}">{stamp}<figcaption>{cap}</figcaption></figure>'
     others = [q for q in PAGES if q["slug"] != slug and q["hero"]]; i = PAGES.index(p); others = (others[i:] + others[:i])[:4]
     cards = "".join(f'<a href="../{q["slug"]}/"><img src="../assets/guides/{q["slug"]}-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>{q["card"]}</span></a>' for q in others)
-    about = {"@type": p.get("kind", "Article"), "@id": url + "#page", "url": url, "name" if p.get("kind") else "headline": text(p["h1"]), "description": p["desc"], "image": share, "inLanguage": L, "datePublished": DATE, "dateModified": DATE,
+    about = {"@type": p.get("kind", "Article"), "@id": url + "#page", "url": url, "name" if p.get("kind") else "headline": text(p["h1"]), "description": p["desc"], "image": share, "inLanguage": L, "datePublished": DATE, "dateModified": MODIFIED,
              "author": {"@type": "Organization", "name": "Aki", "url": SITE + "/"}, "publisher": {"@type": "Organization", "name": "Aki", "url": SITE + "/"}, "about": APP}
     trail = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Aki Cam", "item": base(L)}, {"@type": "ListItem", "position": 2, "name": p["crumb"], "item": url}]}
     here = ' aria-current="page"' if slug == "features" else ""
@@ -129,7 +129,7 @@ def page(p, L):
   <h1>{p["h1"]}</h1>
   <p class="lede">{p["lede"]}</p>
   <a class="badge" href="{store}"><img src="../../badges/download-on-the-app-store.svg" width="156" height="52" alt="{w_["store"]}"></a>
-  <p class="date">{w_["updated"].format(f'<time datetime="{DATE}">{w_["said"]}</time>')}</p>
+  <p class="date">{w_["updated"].format(f'<time datetime="{MODIFIED}">{w_["said"]}</time>')}</p>
 </div>
 {hero}
 <article>
@@ -157,18 +157,18 @@ for L, w_ in WORDS.items():
 sm = read("sitemap.xml")
 for L, w_ in WORDS.items():
     names = "|".join(p["slug"] for p in w_["pages"]); sm = re.sub(rf"\n  <url><loc>{re.escape(base(L))}(?:{names})/</loc>.*?</url>", "", sm)
-    sm = sm.replace("\n</urlset>", "".join(f'\n  <url><loc>{base(L)}{p["slug"]}/</loc><lastmod>{w_["date"]}</lastmod></url>' for p in w_["pages"]) + "\n</urlset>")
+    sm = sm.replace("\n</urlset>", "".join(f'\n  <url><loc>{base(L)}{p["slug"]}/</loc><lastmod>{MODIFIED}</lastmod></url>' for p in w_["pages"]) + "\n</urlset>")
 write("sitemap.xml", sm)
 write("llms.txt", f"""# Aki
 
-> Aki makes creative apps for iPhone. The best known is Aki Cam, a film camera app: 86 film Looks live in the viewfinder, ten VHS-style camcorder sets, twelve lens effects, star and star-trail photography, and full manual control.
+> Aki makes creative apps for iPhone. The best known is Aki Cam, a film camera app: 86 film Looks live in the viewfinder, ten VHS-style camcorder sets, eleven lens effects, star and star-trail photography, and full manual control.
 
 ## Aki Cam: facts
 - What it is: a camera app for iPhone, for photos and video. Its App Store name is "Aki Cam: Film Camera".
 - Needs: iPhone with iOS 18 or later. It is not on Google Play.
 - Price: free to download. Basic needs no purchase. Aki Cam Pro is monthly, yearly or a one-time Lifetime purchase; single Look packs are one-time purchases. The App Store shows current prices.
 - Free in Basic: the Daily and B&W Looks, the Shoulder '89 VHS-C camcorder, date stamps, panorama, slow motion, time-lapse, burst, manual controls, RAW, ProRes and Apple Log on supported iPhones, the Astro sky guide.
-- Needs Pro: the other ten Look collections, imported LUTs, nine camcorder sets, the twelve lens effects, Astro photos, the other grids and the crop frames. Everything can be previewed live first. New users get their first 10 Pro shots free.
+- Needs Pro: the other ten Look collections, imported LUTs, nine camcorder sets, the eleven lens effects, Astro photos, the other grids and the crop frames. Everything can be previewed live first. New users get their first 10 Pro shots free.
 - Privacy: no ads, no tracking, no account, no data collected.
 - Languages: 37.
 - App Store: https://apps.apple.com/app/id6825324464

@@ -4,12 +4,14 @@ Usage: python tools/aki-camera-languages/build.py"""
 import html, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
-SITE = "https://akiaruki.github.io"; DATE = "2026-12-29"
+SITE = "https://akiaruki.github.io"; DATE = "2027-01-01"
 T = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))
 F_ = json.load(open(os.path.join(HERE, "features.json"), encoding="utf-8"))   # the names of the features, as the app itself writes them
+FILM = json.load(open(os.path.join(HERE, "film.json"), encoding="utf-8"))   # the stops with the film's own scenes: two headlines, day, dusk, night, "these are drawn", then the suggestions' name and line and the word for the aspect ratio as the app and its store page say them
+STOP = {"ja": "。", "zh-hans": "。", "zh-hant": "。", "hi": "।", "th": ""}   # how a sentence ends
 sys.path.insert(0, os.path.join(HERE, "..", "aki-camera-guides")); import content_ja
 GUIDES = {"ja": ("撮り方ガイド", content_ja.PAGES)}   # languages that have guides of their own
-DATES = {"ja": "2026-12-30"}
+DATES = {}
 SETS = "Shoulder ’89, Reel ’76, Security ’94, Handy ’96, Night ’99, Wide DV ’03, Phone ’04, Pocket ’05, Mini HD ’08, Action ’12".split(", ")
 # hreflang values each page answers to
 HREF = {"es": ["es", "es-ES"], "es-mx": ["es-MX", "es-US", "es-AR", "es-CO", "es-CL", "es-PE"], "fr-ca": ["fr-CA"], "pt-br": ["pt", "pt-BR"], "pt-pt": ["pt-PT"],
@@ -96,9 +98,16 @@ def page(slug):
     film = section("film"); film = once(film, "Click me", e(PING[slug][0])); film = once(film, "Tap me", e(PING[slug][1])); film = once(film, "Skip to content", e(x["skip"]))
     hero = put(section("top"), e=e(x["for_iphone"]), h=head(x["h1"]), lede=e(d["tagline"])); hero = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', r'\1alt="Aki Cam"', hero)
     # looks
-    L = put(stop("looks", looks_word), e=e(looks_word), h=head(x["h_looks"]), lede=paras(d["looks"]), choose=e(x["choose_look"]), fade=e(t["Fade"]))
+    L = put(stop("looks", looks_word), e=e(looks_word), h=head(x["h_looks"]), lede=paras(d["looks"]).replace("アキ", '<span class="nb">アキ</span>').replace("リン", '<span class="nb">リン</span>'), choose=e(x["choose_look"]), fade=e(t["Fade"]))
     L = re.sub(r'<span class="vh">.*?</span>', "", L).replace('aria-label="Look collections"', f'aria-label="{e(looks_word)}"').replace('aria-label="Fade"', f'aria-label="{e(t["Fade"])}"')
     L = re.sub(r' data-desc="[^"]*"', ' data-desc=""', L); L = re.sub(r'alt="The torii at Miyajima rendered with the (.*?) Look"', r'alt="\1"', L); looks = re.sub(r'aria-label="(.*?) Looks"', lambda m: f'aria-label="{m.group(1)}"', L)
+    # the suggestions over the lake, and the shapes of a frame
+    v = FILM[slug]; plain = lambda q: e(q.replace("*", "")); Q = section("suggest")
+    suggest = put(stop("suggest", v[6]), e=grab(Q, '<svg class="spark"', "</svg>") + " " + e(v[6]), h=head(v[0]), lede=e(v[7])).replace('aria-label="Look suggestions"', f'aria-label="{e(v[6])}"')
+    for a, w in zip(("Day", "Dusk", "Night"), v[2:5]): suggest = once(suggest, f">{a}</button>", f">{e(w)}</button>")
+    suggest = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{plain(v[0])}"', suggest)
+    frames = put(stop("frames", v[8]), e=e(v[8]), h=head(v[1]), lede=e(d["more"][2]) + STOP.get(slug, ".") + " " + '<i class="pro">Pro</i>'); frames = once(frames, 'aria-label="Aspect ratio"', f'aria-label="{e(v[8])}"')
+    frames = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{plain(v[1])}"', frames)
     # seasons
     S = put(stop("seasons", SEASONS[slug]), e=None, h=head(x["h_season"]) if "*" in x["h_season"] else e(x["h_season"]))
     def cap(m):
@@ -112,13 +121,13 @@ def page(slug):
     for k, w in (("Segment", "Seven-segment"), ("Terminal", "Terminal"), ("Pixel", "Dot matrix"), *((k, k) for k in ("Orange", "White", "Green", "Top left", "Top right", "Bottom left", "Bottom right"))): D = once(D, f">{k}</button>", f">{e(t[w])}</button>")
     stamp = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{e(t["Date stamp"])}"', D)
     F = put(stop("lens", x["lens_effects"]), e=e(x["lens_effects"]) + " " + pro, h=head(x["h_lens"]), lede=paras(d["lens"]), note=note); F = re.sub(r'data-desc="[^"]*"', 'data-desc=""', F)
-    for k in ("None", "Mist", "Star filter", "Fisheye"): F = once(F, f'data-name="{k}"', f'data-name="{e(t[k])}"'); F = once(F, f">{k}</button>", f">{e(t[k])}</button>")
+    for k in ("None", "Halation", "Star filter", "Fisheye"): F = once(F, f'data-name="{k}"', f'data-name="{e(t[k])}"'); F = once(F, f">{k}</button>", f">{e(t[k])}</button>")
     F = once(F, ">Circle</button>", f">{e(t['Circle'])}</button>"); F = once(F, ">Full frame</button>", ">100%</button>"); F = F.replace('aria-label="Lens effects"', f'aria-label="{e(x["lens_effects"])}"').replace('aria-label="Fisheye shape"', f'aria-label="{e(t["Fisheye"])}"')
-    F = re.sub(r'(<p class="lens-name"[^>]*>).*?</p>', rf'\1<b>{e(t["Mist"])}</b></p>', F, flags=re.S); lens = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{e(place("Tokyo"))}"', F)
+    F = re.sub(r'(<p class="lens-name"[^>]*>).*?</p>', rf'\1<b>{e(t["Halation"])}</b></p>', F, flags=re.S); lens = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', lambda m: f'{m.group(1)}alt="{e(place("Tokyo"))}"', F)
     N = re.sub(r'<div class="body" data-t="rows">.*?</ul>\s*</div>', lambda m: '<div class="body"><ul class="points">' + "".join(f"<li>{e(m_)}</li>" for m_ in d["manual"]) + "</ul></div>", section("pro"), flags=re.S)
     N = put(re.sub(r'data-stop="[^"]*"', f'data-stop="{e(t["Manual controls"])}"', N, count=1), e=e(t["Manual controls"]), h=head(x["h_manual"]), lede=None)
     for a in ("Shutter speed", "White balance", "Tint", "Focus"): N = once(N, f'data-label="{a}"', f'data-label="{e(t[a])}"')
-    N = re.sub(r'alt="Mount Fuji framed[^"]*"', 'alt="照葉 Teriha"', N); N = once(N, 'aria-label="Manual control"', f'aria-label="{e(t["Manual controls"])}"'); manual = once(N, ">Reset to Auto<", f">{e(t['Reset to Auto'])}<")
+    N = re.sub(r'alt="Mount Fuji framed[^"]*"', f'alt="{e(t["Manual controls"])}"', N); N = once(N, 'aria-label="Manual control"', f'aria-label="{e(t["Manual controls"])}"'); manual = once(N, ">Reset to Auto<", f">{e(t['Reset to Auto'])}<")
     # astro
     A = re.sub(r'<div class="body" data-t="rows">.*?</ul>\s*</div>', lambda m: f'<div class="body"><p class="note">{e(x["note_astro"])}</p></div>', section("update"), flags=re.S)
     astro = re.sub(r'(<img class="still"[^>]*?)alt="[^"]*"', r'\1alt="Astro"', put(A, e="Astro", h=head(x["h_astro"]), lede=paras(d["astro"])))
@@ -128,7 +137,7 @@ def page(slug):
     ptitle, pbody = first(d["plan_packs"]); n = F_[slug]; dot = lambda names: " · ".join(e(v) for v in names)
     rows = [(looks_word, dot(["86 Looks"] + n["looks"])), (t["Camcorder"], dot(SETS)), (t["Date stamp"], dot([t["Font"], t["Color"], t["Position"]])), (x["lens_effects"], dot(n["effects"]) + " " + pro), ("Astro", dot(n["astro"]) + " " + pro), (n["heads"][0], dot(n["photo"])),
             (n["heads"][1], dot(n["video"])), (t["Manual controls"], dot(n["manual"])), (n["heads"][2], dot(n["grid"])), ("+", e(d["more"][3]) + " " + dot(n["more"]))]
-    sheet = "".join(f"<div><dt>{e(a)}</dt><dd>{b}</dd></div>" for a, b in rows); faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a])}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
+    sheet = "".join(f"<div><dt>{e(a)}</dt><dd>{b}</dd></div>" for a, b in rows); faq = "".join(f"<details><summary>{e(x[q])}</summary><p>{e(x[a] + (' ' * (slug not in STOP or slug == 'hi') + v[5] if a == 'a_pics' else ''))}</p></details>" for q, a in (("q_video", "a_video"), ("q_trails", "a_trails"), ("q_pics", "a_pics")))
     guides = ""
     if slug in GUIDES:
         h_, ps = GUIDES[slug]; guides = f'\n    <h2 id="reads-title" style="margin-top:var(--sec)">{e(h_)}</h2>\n    <ul class="reads" aria-labelledby="reads-title" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,46%),1fr))">' + "".join(f'<li><a href="{url(slug)}{p["slug"]}/"><img src="assets/guides/{p["slug"]}-card.webp" width="480" height="300" loading="lazy" decoding="async" alt=""><span>{p["card"]}</span></a></li>' for p in ps) + "</ul>"
@@ -159,7 +168,7 @@ def page(slug):
   <a class="store" href="{store}" aria-label="{e(x["download"])}: Aki Cam, App Store">{icon}<span>{e(x["download"])}</span></a>
   <button class="menu" aria-label="{e(x["menu"])}" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
 </header>'''
-    body = "\n\n".join([film, hero, looks, seasons, camcorder, stamp, lens, manual, astro, plans, questions, get])
+    body = "\n\n".join([film, hero, looks, suggest, seasons, camcorder, stamp, lens, manual, frames, astro, plans, questions, get])
     body = body.replace("https://apps.apple.com/app/apple-store/id6825324464?pt=129466944&amp;ct=site-cam&amp;mt=8", store).replace("Download on the App Store", f'{e(x["download"])}, App Store')
     out = f'''<!doctype html>
 <html lang="{LANG.get(slug, slug)}" class="{cls}" data-base="/aki-camera/">

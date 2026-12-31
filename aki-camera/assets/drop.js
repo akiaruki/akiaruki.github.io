@@ -105,13 +105,14 @@ const cover = (p, w, h, pos, z = 0) => { w -= 2 * z; h -= 2 * z; const s = Math.
 
 /* ---------- the stops ---------- */
 const stops = $$('[data-stop]').map((el) => ({ el, id: el.id, name: el.dataset.stop, pin: $('.pin', el), port: $('.port', el), port2: $('.port2', el), img: $('.port img.still', el), over: $('.port img.fade-layer', el), film: el === box,
-  dock: 'dock' in el.dataset, full: !!$('.port.full', el), pos: +(el.dataset.pos || .5), bezel: 'bezel' in el.dataset, tint: (el.dataset.tint || '.030,.028,.036').split(',').map(Number), shift: null }));
+  dock: 'dock' in el.dataset, full: !!$('.port.full', el), pos: +(el.dataset.pos || .5), bezel: 'bezel' in el.dataset, shade: +(el.dataset.shade || 1), tint: (el.dataset.tint || '.030,.028,.036').split(',').map(Number), shift: null }));
+const LENS = 272, UP = 0;                              // the film's own lens: its size, and how far it stands above the middle
 let vw = 0, vh = 0, ch = 0, unit = 1, tall = false, big = 170, dpr = 1, want = 1, M = 0, U = 0, H = 0, T = 40;
 const rel = (e, p) => { const a = e.getBoundingClientRect(), b = p.getBoundingClientRect(); return { x: a.left + a.width / 2, y: a.top - b.top + a.height / 2, w: a.width, h: a.height, r: Math.min(parseFloat(getComputedStyle(e).borderTopLeftRadius) || 0, a.width / 2, a.height / 2) }; };
 function measure() {
   vw = root.clientWidth; vh = box.clientHeight; ch = cv.clientHeight || vh; tall = vh > vw * 1.15;
-  const [fw, fh] = tall ? [2100, 4550] : [3840, 1646]; unit = Math.max(vw / fw, vh / fh); big = (tall ? 500 : 350) * unit;
-  box.style.setProperty('--r', big.toFixed(1) + 'px'); box.style.setProperty('--up', (133 * unit).toFixed(1) + 'px');
+  const [fw, fh] = tall ? [2440, 5286] : [3840, 1646]; unit = Math.max(vw / fw, vh / fh); big = (tall ? 470 : 340) * unit;
+  box.style.setProperty('--r', big.toFixed(1) + 'px'); box.style.setProperty('--up', (UP * unit).toFixed(1) + 'px');
   root.classList.add('measuring'); for (const s of stops) if (s.pin) s.el.classList.remove('free');
   const free = stops.map((s) => s.pin && (s.pin.scrollHeight > vh + 3 || vh < 540)); stops.forEach((s, i) => { if (s.pin) s.el.classList.toggle('free', free[i]); s.free = free[i]; });
   const y = scrollY; root.classList.remove('measuring');
@@ -128,7 +129,7 @@ function measure() {
 function size() { dpr = want; const fit = (c, g, k) => { const a = Math.round(vw * k), b = Math.round(ch * k); if (c.width !== a || c.height !== b) { c.width = a; c.height = b; g.viewport(0, 0, a, b); } }; if (u) { fit(cv, gl, dpr); fit(air.canvas, air.gl, 1); } }
 const DOCK = () => { const r = vw < 700 ? 25 : 30; return { x: vw - r - (vw < 700 ? 18 : 30), y: vh - r - (vw < 700 ? 20 : 30), w: r * 2, h: r * 2, r }; };
 function rectOf(s, y, second) {
-  if (s.film) { const c = { x: vw / 2, y: vh / 2 - 133 * unit - y, w: big * 2, h: big * 2, r: big }, f = 326 * unit; c.x = mix(c.x + px * 13 * unit * 2, vw / 2, MV); c.y = mix(c.y - py * 13 * unit * 2, vh / 2 - 133 * unit - y, MV); c.w = c.h = mix(c.w, f * 2, MV) * (1 - SQ); c.r = c.w / 2; return c; }
+  if (s.film) { const c = { x: vw / 2, y: vh / 2 - UP * unit - y, w: big * 2, h: big * 2, r: big }, f = LENS * unit; c.x = mix(c.x + px * 13 * unit * 2, vw / 2, MV); c.y = mix(c.y - py * 13 * unit * 2, vh / 2 - UP * unit - y, MV); c.w = c.h = mix(c.w, f * 2, MV) * (1 - SQ); c.r = c.w / 2; return c; }
   if (s.docked) return DOCK();
   const t = s.free ? s.top - y : y < s.a ? s.a - y : y > s.b ? s.b - y : 0;
   if (s.full) return { x: vw / 2, y: ch / 2 + t, w: vw + 90, h: ch + 90, r: 45 };
@@ -171,7 +172,7 @@ function frame(ms) {
     const den = (s) => (s.film ? 1 : .26), z = here.bezel ? Math.min(S.w, S.h) * .034 : 0, I = now.b ? near : 0, mn = Math.min(S.w, S.h), open = clamp(1 - shut);
     const all = { Ho: here.film ? R0 : 0, Ch: CH, Wv: WV, K: 1, R: [air.canvas.width, air.canvas.height], P: [px, -py], T, M: here.film ? M : 0, U: here.film ? U : 0, D: mix(den(a), den(b), gg), A: [S.x, S.y, Math.max(8, S.w), Math.max(8, S.h)], G };
     if (!(here.full && near > .999 && off < 2)) { air.set(all); air.gl.drawArrays(air.gl.TRIANGLES, 0, 3); }
-    glass.set(Object.assign(all, { K: 1 / dpr, R: [cv.width, cv.height], V: [S.vx || 0, S.vy || 0], H, L, Ar: clamp(S.r, 2, mn / 2), B: [S2.x, S2.y, Math.max(8, S2.w), Math.max(8, S2.h)], Br: clamp(S2.r, 2, Math.min(S2.w, S2.h) / 2), S: two, Z: z, I, W: now.a ? now.W : 1, N: here.full ? near : 0, VH: vh, Rr: here.film ? R0 : 0, Bw: Math.max(16, Math.min(vw, vh) * BW), Fl: FL, Ra: RA, Rs: RS, Fs: FS, Vc: [vw / 2, vh / 2 - y], tw: first ? cover(first, vw, vh, .5) : [0, 0, .5, .5], Y: here.film ? 0 : here.docked || here.el.dataset.wet ? 0 : open }));
+    glass.set(Object.assign(all, { K: 1 / dpr, R: [cv.width, cv.height], V: [S.vx || 0, S.vy || 0], H, L, Ar: clamp(S.r, 2, mn / 2), B: [S2.x, S2.y, Math.max(8, S2.w), Math.max(8, S2.h)], Br: clamp(S2.r, 2, Math.min(S2.w, S2.h) / 2), S: two, Z: z, I, W: now.a ? now.W : 1, N: here.full ? near * here.shade : 0, VH: vh, Rr: here.film ? R0 : 0, Bw: Math.max(16, Math.min(vw, vh) * BW), Fl: FL, Ra: RA, Rs: RS, Fs: FS, Vc: [vw / 2, vh / 2 - y], tw: first ? cover(first, vw, vh, .5) : [0, 0, .5, .5], Y: here.film ? 0 : here.docked || here.el.dataset.wet ? 0 : open }));
     const p = now.b; if (here.film && R0 > 0 && first) { gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, first.t); }
     if (p) { const o = (now.a && now.W < 1 && now.a) || p; gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, p.t); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, o.t); gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, (now.f || p).t); glass.set({ t1: cover(p, S.w, S.h, here.pos, z), t0: cover(o, S.w, S.h, here.pos, z), F: now.f ? +fade.value / 100 : 0 }); }
     // only the rectangle around the drop is drawn
@@ -202,7 +203,7 @@ document.addEventListener('click', (e) => { const l = e.target.closest('a[href^=
 /* ---------- the film ---------- */
 // The film comes in pieces of one second: a server that has to look for a large file first sends nothing of it for half
 // a minute, a small one is there at once. The first pieces are fetched while the drop floats, the rest with the click.
-const PIECES = 30, KIND = 'video/mp4; codecs="avc1.64002a"'; let job = null;
+const PIECES = 28, KIND = 'video/mp4; codecs="avc1.64002a"'; let job = null;
 function fetchFilm(all) {
   const kind = tall ? 'tall' : 'wide', gone = job && job.fed > 1 && (!film.buffered.length || film.buffered.start(0) > .1);
   if (film.dataset.now !== kind || gone) {
@@ -243,17 +244,17 @@ function breathe(age) {
 }
 // 2 · It lets go: a wave of glass runs over the screen, and the film's world stands behind it. The film's own lens is
 //     where the drop was, at the same size, so the drop has only shed its skin.
-const reach = (y) => Math.hypot(vw / 2, Math.max(vh / 2 - 133 * unit, vh / 2 + 133 * unit)) + Math.min(vw, vh) * .26;
+const reach = (y) => Math.hypot(vw / 2, Math.max(vh / 2 - UP * unit, vh / 2 + UP * unit)) + Math.min(vw, vh) * .26;
 function open() { state = 'open'; let_at = performance.now(); if (film.currentTime > .05) film.currentTime = 0; const p = film.play(); if (p) p.catch(() => { film.controls = true; }); }
 function burst(t, y) {
-  const lens = 326 * unit, d = 1.12, k = clamp(t / d), e = (1 - Math.exp(-3.1 * k)) / (1 - Math.exp(-3.1)); WV = t; CH = Math.max(0, 1 - t / .10); MV = 1; M = soft(t, 0, .14); U = .55 * Math.exp(-t * 16) - .055 * soft(t, 0, .5);
+  const lens = LENS * unit, d = 1.12, k = clamp(t / d), e = (1 - Math.exp(-3.1 * k)) / (1 - Math.exp(-3.1)); WV = t; CH = Math.max(0, 1 - t / .10); MV = 1; M = soft(t, 0, .14); U = .55 * Math.exp(-t * 16) - .055 * soft(t, 0, .5);
   SQ = .30 * Math.exp(-t * 15) * Math.cos(t * 21); R0 = mix(lens * .98, reach(y), e); BW = mix(.045, .185, soft(k, 0, .5)); RS = 1 - .55 * soft(k, .35, 1); FL = Math.exp(-t * 5.2) * soft(t, -.03, .07); RA = 1 - soft(t, .03, .14); FS = first && film.readyState > 2 ? 1 - soft(t, .16, .34) : 1;
   if (k >= 1) begin();
 }
 function begin() { const run = state === 'open'; state = 'film'; root.classList.remove('opening'); R0 = FL = RS = CH = SQ = U = FS = 0; WV = -1; RA = 1; M = MV = 1; box.classList.add('playing'); if (!run) { film.currentTime = 0; const p = film.play(); if (p) p.catch(() => { film.controls = true; }); } if (scrollY > vh * .6) rest(); }
 // 3 · And back: the wave returns, the film folds into the drop.
 function fold(age, y) {
-  const lens = 326 * unit, d = .95; WV = -1; CH = 0; U = 0; FL = 0;
+  const lens = LENS * unit, d = .95; WV = -1; CH = 0; U = 0; FL = 0;
   if (R0 > 0 || age < d) { const k = clamp(age / d), e = k * k * (3 - 2 * k); R0 = mix(reach(y), lens * .9, Math.pow(e, .8)); RS = .55 + .45 * k; BW = mix(.165, .05, soft(k, .4, 1)); RA = soft(k, .80, 1); M = MV = 1; SQ = 0; if (k >= 1) { R0 = 0; RA = 1; RS = 0; box.classList.remove('playing'); setTimeout(() => { if (state === 'back' || state === 'idle') root.classList.remove('opening'); }, 90); H = .8; } return; }
   const q = age - d; M = MV = 1 - soft(q, 0, .9); SQ = .10 * Math.exp(-q * 5) * Math.sin(q * 13); if (q > 1.1) { state = 'idle'; ping.classList.add('on'); }
 }
@@ -293,6 +294,7 @@ addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') { tx = (
 addEventListener('scroll', () => { top.classList.toggle('away', scrollY < vh * .5); top.classList.toggle('solid', scrollY > (stops[1] ? stops[1].b + 60 : 0)); if (state === 'film' && scrollY > vh * .6) rest(); once(); }, { passive: true });
 document.addEventListener('visibilitychange', () => { if (state === 'film') document.hidden ? film.pause() : film.play().catch(() => {}); once(); });
 let wait = 0, lw = 0, lh = 0; const again = () => { clearTimeout(wait); wait = setTimeout(() => { if (root.clientWidth !== lw || Math.abs(box.clientHeight - lh) > 2 || document.body.scrollHeight !== lb) { fit(); } }, 130); };
+document.addEventListener('aki-shape', () => { measure(); once(); });
 let lb = 0; function fit() { measure(); if (u) size(); lw = vw; lh = vh; lb = document.body.scrollHeight; once(); }
 addEventListener('resize', again); new ResizeObserver(again).observe(document.body); if (document.fonts) document.fonts.ready.then(fit);
 
@@ -306,7 +308,7 @@ const settled = (least, most) => new Promise((ok) => { const t0 = performance.no
 async function warm() {
   const w = document.createElement('div'), icon = $('.brand img').src; w.className = 'warm'; w.inert = true; w.setAttribute('aria-hidden', 'true'); document.body.append(w);
   for (const s of stops) { if (!s.pin) continue; const c = s.el.cloneNode(true); c.removeAttribute('data-stop'); c.removeAttribute('style'); c.classList.add('on');
-    for (const i of $$('img', c)) { i.removeAttribute('srcset'); i.loading = 'eager'; i.decoding = 'sync'; i.src = icon; } for (const x of $$('.vhs', c)) x.classList.add('run'); for (const x of $$('.pro-card', c)) x.classList.add('live'); for (const x of $$('canvas', c)) { const g = x.getContext('2d'); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(0, 60); g.lineTo(40, 9); g.lineTo(90, 70); g.fill(); }
+    for (const x of $$('source', c)) x.remove(); for (const i of $$('img', c)) { i.removeAttribute('srcset'); i.loading = 'eager'; i.decoding = 'sync'; i.src = icon; } for (const x of $$('.vhs', c)) x.classList.add('run'); for (const x of $$('.pro-card', c)) x.classList.add('live'); for (const x of $$('canvas', c)) { const g = x.getContext('2d'); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(0, 60); g.lineTo(40, 9); g.lineTo(90, 70); g.fill(); }
     $$('figure', c).forEach((x, n) => { x.style.transform = `perspective(1300px) translate3d(0,-9px,-40px) rotateY(${n * 7 - 13}deg)`; x.style.opacity = n % 2 ? '.8' : '1'; const k = $('figcaption', x); if (k) k.style.opacity = n % 2 ? '.4' : '1'; }); w.append(c); await new Promise((ok) => { requestAnimationFrame(ok); setTimeout(ok, 120); }); }
   if (u && first) { R0 = 200; RS = FL = 1; WV = .3; CH = .5; RA = .5; FS = .5; const keep = state; state = 'warm'; for (let n = 0; n < 3; n++) { once(); await new Promise((ok) => { requestAnimationFrame(() => requestAnimationFrame(ok)); setTimeout(ok, 160); }); } state = keep; once(); }
   await settled(260, 2400); w.remove();

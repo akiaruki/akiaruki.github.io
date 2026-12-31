@@ -1,13 +1,13 @@
 # Aki
 
-> Aki makes creative apps for iPhone. The best known is Aki Cam, a film camera app: 86 film Looks live in the viewfinder, ten VHS-style camcorder sets, twelve lens effects, star and star-trail photography, and full manual control.
+> Aki makes creative apps for iPhone. The best known is Aki Cam, a film camera app: 86 film Looks live in the viewfinder, ten VHS-style camcorder sets, eleven lens effects, star and star-trail photography, and full manual control.
 
 ## Aki Cam: facts
 - What it is: a camera app for iPhone, for photos and video. Its App Store name is "Aki Cam: Film Camera".
 - Needs: iPhone with iOS 18 or later. It is not on Google Play.
 - Price: free to download. Basic needs no purchase. Aki Cam Pro is monthly, yearly or a one-time Lifetime purchase; single Look packs are one-time purchases. The App Store shows current prices.
 - Free in Basic: the Daily and B&W Looks, the Shoulder '89 VHS-C camcorder, date stamps, panorama, slow motion, time-lapse, burst, manual controls, RAW, ProRes and Apple Log on supported iPhones, the Astro sky guide.
-- Needs Pro: the other ten Look collections, imported LUTs, nine camcorder sets, the twelve lens effects, Astro photos, the other grids and the crop frames. Everything can be previewed live first. New users get their first 10 Pro shots free.
+- Needs Pro: the other ten Look collections, imported LUTs, nine camcorder sets, the eleven lens effects, Astro photos, the other grids and the crop frames. Everything can be previewed live first. New users get their first 10 Pro shots free.
 - Privacy: no ads, no tracking, no account, no data collected.
 - Languages: 37.
 - App Store: https://apps.apple.com/app/id6825324464
@@ -19,7 +19,7 @@
 - [Photograph the stars](https://akiaruki.github.io/aki-camera/astrophotography/): A step-by-step guide to photographing stars, the Milky Way and star trails with an iPhone: what you need, when to go, how long to expose and where to aim.
 - [Date stamp on iPhone photos](https://akiaruki.github.io/aki-camera/date-stamp/): The iPhone’s Camera app has no date stamp. Here is how to add one as you shoot, like a 90s film camera, and how to add one to photos you already have.
 - [The digicam and disposable look](https://akiaruki.github.io/aki-camera/digicam-disposable-look/): Four settings to copy for the Y2K digicam, the 90s disposable camera, the camera phone and black and white film on iPhone, plus what makes each look real.
-- [Twelve lens effects](https://akiaruki.github.io/aki-camera/lens-effects/): Fisheye, double exposure, halation, light leaks, star filter, mist, infrared and more, live in the iPhone viewfinder. What each effect does and when to use it.
+- [Eleven lens effects](https://akiaruki.github.io/aki-camera/lens-effects/): Fisheye, double exposure, halation, light leaks, star filter, infrared and more, live in the iPhone viewfinder. What each effect does and when to use it.
 - [Manual camera, RAW and Apple Log](https://akiaruki.github.io/aki-camera/manual-camera-app/): Set ISO, shutter speed, focus and white balance by hand on iPhone, with histogram, zebras, waveform and focus peaking, plus RAW, ProRes and Apple Log. No purchase needed.
 - [Use your own LUTs live](https://akiaruki.github.io/aki-camera/lut-camera-app/): Import a .cube LUT on iPhone and shoot photos and video with it live in the viewfinder. Which files work, how to import them, and how to use LUTs with Apple Log.
 - [Every feature, in one list](https://akiaruki.github.io/aki-camera/features/): The complete feature list of Aki Cam, the film camera app for iPhone: Looks, camcorders, lens effects, Astro, manual controls, RAW, ProRes and Log, and what is free.
@@ -34,7 +34,7 @@
 - [iPhoneの写真に日付を入れる](https://akiaruki.github.io/ja/aki-camera/date-stamp/): iPhoneの標準カメラには、写真に日付を写し込む機能がありません。昔のフィルムカメラのように日付入りで撮る方法と、撮ってある写真にあとから入れる方法を紹介します。
 - [星空・天の川・星の軌跡を撮る](https://akiaruki.github.io/ja/aki-camera/astrophotography/): iPhoneで星空、天の川、星の軌跡を撮る方法。必要なもの、時期と時間、露光時間の目安、北極星の探し方まで、順番に説明します。
 - [長時間露光のやり方と秒数](https://akiaruki.github.io/ja/aki-camera/long-exposure/): iPhoneで長時間露光の写真を撮る2つの方法を説明します。Live Photosから作る方法と、秒数を選んで撮る方法。花火、滝、車の光跡、人混みの秒数の目安と、項目が出てこないときの確認も。
-- [魚眼・多重露光・光漏れなど12種](https://akiaruki.github.io/ja/aki-camera/lens-effects/): iPhoneで魚眼レンズのような丸い写真、多重露光、クロスフィルター、ハレーション、光漏れを撮る方法。12種のレンズエフェクトの違いと、似合う場面を紹介します。
+- [魚眼・多重露光・光漏れなど11種](https://akiaruki.github.io/ja/aki-camera/lens-effects/): iPhoneで魚眼レンズのような丸い写真、多重露光、クロスフィルター、ハレーション、光漏れを撮る方法。11種のレンズエフェクトの違いと、似合う場面を紹介します。
 - [マニュアル撮影とRAW](https://akiaruki.github.io/ja/aki-camera/manual-camera-app/): iPhoneでシャッタースピード、ISO、ピント、ホワイトバランスを自分で決めて撮る方法。場面ごとの設定の目安、RAWのメリットとデメリット、対応機種も。Aki Camなら無料です。
 - [LUTを読み込んで撮る](https://akiaruki.github.io/ja/aki-camera/lut-camera-app/): iPhoneに.cube形式のLUTを読み込み、カメラのファインダーで見ながら写真や動画を撮る方法。使えるファイル、LUTの選び方、Apple Logとの組み合わせも説明します。
 

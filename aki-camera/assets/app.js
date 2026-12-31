@@ -182,6 +182,46 @@ near($('#lens-fx-wrap'), () => {
   sub.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; press(sub, b); show(chosen()); });
 });
 
+/* ---------- the suggestions: the lake by day, at dusk and at night, each through the three Looks the camera would offer ---------- */
+near($('#suggest'), () => {
+  const stop = $('#suggest'), img = $('.still', stop), up = $('source', stop), offer = $('#offer'), times = $('#times'), root = img.getAttribute('src').replace(/lake-[a-z]+-wide\.webp.*$/, '');
+  const sets = [[['hare', '晴れ'], ['asanagi', '朝凪'], ['breeze', 'Breeze']], [['twilight', 'Twilight'], ['nagori', '名残'], ['akebono', '曙']], [['tsukiyo', '月夜'], ['cobalt', 'Cobalt'], ['mijikayo', '短夜']]];
+  const tabs = [...times.children], rounds = [...offer.children]; let n = 0, token = 0, mine = false;
+  const file = (look, k) => `${root}lake-${look}-${k}.webp`, tall = () => innerWidth / innerHeight <= 20 / 23;
+  // the glass ripples from one picture to the next
+  const show = (look) => { const my = ++token; loadImage(file(look, tall() ? 'tall' : 'wide')).then(() => { if (my !== token) return; up.srcset = file(look, 'tall'); img.src = file(look, 'wide'); }).catch(() => {}); };
+  const pick = (b) => { press(offer, b); show(b.dataset.look); };
+  function turn(i) {
+    n = i; press(times, tabs[i]); offer.classList.remove('turn'); void offer.offsetWidth; offer.classList.add('turn');
+    rounds.forEach((b, k) => { const [look, name] = sets[i][k], s = $('span', b); b.dataset.look = look; $('img', b).src = `${root}round-${look}.webp`; s.textContent = name; s.lang = name.charCodeAt(0) > 127 ? 'ja' : 'en'; });
+    pick(rounds[0]); for (const [look] of sets[(i + 1) % 3]) new Image().src = `${root}round-${look}.webp`;
+  }
+  offer.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { mine = true; pick(b); } });
+  times.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { mine = true; turn(tabs.indexOf(b)); } });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => { if (!mine && !document.hidden && stop.classList.contains('on')) turn((n + 1) % 3); }, 4800);
+});
+
+/* ---------- framing: the glass takes the shape of the frame ---------- */
+near($('#shape'), () => {
+  const box = $('#shape'), lines = $('.thirds', box), name = $('b', lines), ui = $('#ratios'), stop = box.closest('.stop'), still = matchMedia('(prefers-reduced-motion: reduce)'); let mine = false;
+  function shape(b) {
+    const w = lines.offsetWidth, h = lines.offsetHeight; press(ui, b); name.textContent = b.textContent; box.style.setProperty('--r', b.dataset.r); document.dispatchEvent(new Event('aki-shape'));
+    if (!still.matches && lines.animate) lines.animate([{ width: w + 'px', height: h + 'px' }, { width: lines.offsetWidth + 'px', height: lines.offsetHeight + 'px' }], { duration: 300, easing: 'cubic-bezier(.2,.7,.2,1)' });
+  }
+  ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { mine = true; shape(b); } });
+  if (!still.matches) setInterval(() => { if (mine || document.hidden || !stop.classList.contains('on')) return; const l = [...ui.children], i = l.findIndex((b) => b.getAttribute('aria-pressed') === 'true'); shape(l[(i + 1) % l.length]); }, 1900);
+});
+
+/* ---------- astro: stars, their trails, and the guide to the sky ---------- */
+near($('[data-turn]'), () => {
+  const box = $('[data-turn]'), img = $('.still', box), up = $('source', box), stop = box.closest('.stop'), names = box.dataset.turn.split(' '), rows = $$('.rows li', stop), root = img.getAttribute('src').replace(/[a-z]+-wide\.webp.*$/, ''); let n = 0;
+  const mark = () => rows.forEach((r, i) => r.classList.toggle('now', i === n)); mark();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
+    if (document.hidden || !stop.classList.contains('on')) return; n = (n + 1) % names.length; const k = names[n];
+    loadImage(`${root}${k}-${innerWidth / innerHeight <= 20 / 23 ? 'tall' : 'wide'}.webp`).then(() => { up.srcset = `${root}${k}-tall.webp`; img.src = `${root}${k}-wide.webp`; mark(); }).catch(() => {});
+  }, 4600);
+});
+
 /* ---------- manual controls ---------- */
 near($('#pro-card'), async () => {
   const card = $('#pro-card'), stack = $('.pro-stack', card), img = $('img', stack), histo = $('.histo', card), level = $('.level', card);
