@@ -232,7 +232,7 @@
 .st .info .card h3{font-size:15px;letter-spacing:.02em}
 .st .get-stage .phone{flex:none;width:min(56vw,300px);height:max-content}
 .st .foot .brand{font-size:26px}
-.st .credits li{color:var(--ink-3)}
+.st .credits li{color:var(--ink-3)}.st .credits .ryn{color:#d8caff;font-weight:500}
 .no-js .ed-pick,.no-js .ruler,.no-js .ed-hint,.no-js .pstrip,.no-js .pdial,.no-js .gauge,.no-js .tools,.no-js .cols,.no-js .says,.no-js .swatches,.no-js .shapes{display:none}
 .no-js .phone.live .shot{background:url(assets/s/open/flower-4-sm.webp) center/cover}
 

@@ -4,7 +4,7 @@ Usage: python tools/aki-studio-languages/build.py [folder to write into, default
 import html, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); OUT = sys.argv[1] if len(sys.argv) > 1 else ROOT
-SITE = "https://akiaruki.github.io"; DATE = "2027-01-02"; VERSION = "20270102"
+SITE = "https://akiaruki.github.io"; DATE = "2027-01-02"; VERSION = "20270102b"
 D = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))                      # slug -> name, subtitle, promo, description, heads, subs
 W = json.load(open(os.path.join(HERE, "words.json"), encoding="utf-8")); HL = json.load(open(os.path.join(HERE, "headline.json"), encoding="utf-8"))
 C = json.load(open(os.path.join(HERE, "..", "aki-camera-languages", "text.json"), encoding="utf-8"))
@@ -301,7 +301,7 @@ def page(slug):
 </main>
 <footer class="foot"><div class="wrap">
   <div class="foot-row"><a class="brand" href="/">アキ</a><nav class="links"><a href="{url(slug, "aki-camera")}">Aki Cam</a><a href="/aki-studio/support.html" hreflang="en">{e(x["support"])}</a><a href="/aki-studio/privacy.html" hreflang="en">{e(x["privacy"])}</a><a href="mailto:akistudio.mobile@gmail.com">{e(x["contact"])}</a></nav></div>
-  <div class="credits"><h2 class="label">{e("Photographs" if slug == "en" else x["photographs"])}</h2><ul>{"".join("<li>" + (f'<a href="{u}" rel="noopener">{e(n)}</a>' if u else e(n)) + f'<span lang="en">, {e(w)}</span></li>' for n, u, w in CREDITS)}</ul></div>
+  <div class="credits"><h2 class="label">{e("Photographs" if slug == "en" else x["photographs"])}</h2><ul>{"".join("<li>" + (f'<a href="{u}" rel="noopener">{e(n)}</a>' if u else (f'<b class="ryn">{e(n)}</b>' if n == "Ryn" else e(n))) + f'<span lang="en">, {e(w)}</span></li>' for n, u, w in CREDITS)}</ul></div>
   <div class="fine">{f"<p>{e(x['english_only'])}</p>" if x["english_only"] else ""}<p lang="en">Photographs by Ryn and from Unsplash and Pexels, used under their licenses and edited for this page. Typefaces: Inter, Cormorant Garamond and DSEG, SIL Open Font License. Apple, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p><p>&copy; Aki</p></div>
 </div></footer>
 <script type="application/json" id="ed-data">{json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<" + chr(92) + "/")}</script>
