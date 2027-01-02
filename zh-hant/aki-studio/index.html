@@ -68,9 +68,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/aki-studio/favicon-tab.svg?v=20261104">
 <link rel="apple-touch-icon" href="/aki-studio/favicon-app.png">
-<link rel="preload" as="image" href="/aki-studio/assets/s/open/flower-4.webp" imagesrcset="/aki-studio/assets/s/open/flower-4-sm.webp 640w, /aki-studio/assets/s/open/flower-4.webp 1324w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="/aki-camera/assets/app.css?v=20261228">
-<link rel="stylesheet" href="/aki-studio/page.css?v=20261228">
+<link rel="preload" as="image" href="/aki-studio/assets/film/open.webp" fetchpriority="high">
+<link rel="stylesheet" href="/aki-camera/assets/app.css?v=20270102">
+<link rel="stylesheet" href="/aki-studio/page.css?v=20270102">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -116,14 +116,22 @@
   <button class="menu" aria-label="選單" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
 </header>
 <main id="main">
-<section class="ed" id="open" aria-labelledby="hero-title">
-  <div class="ed-photo"><img class="on" src="/aki-studio/assets/s/open/flower-4.webp" srcset="/aki-studio/assets/s/open/flower-4-sm.webp 640w, /aki-studio/assets/s/open/flower-4.webp 1324w" sizes="100vw" width="1324" height="1656" fetchpriority="high" alt="照片編輯器. 給每張照片底片的色彩。"></div>
+<section class="cine" id="open" aria-labelledby="hero-title">
+  <div class="cine-film"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true" poster="/aki-studio/assets/film/open.webp" data-film="/aki-studio/assets/film/"></video></div>
+  <div class="cine-copy">
+    <h1 id="hero-title">給每張照片<em>底片的色彩。</em></h1>
+    <div class="actions"><a class="app-store-badge" href="https://apps.apple.com/app/apple-store/id6812669869?pt=129466944&amp;ct=site-studio-zh-hant&amp;mt=8"><img src="/badges/download-on-the-app-store.svg" alt="下載, App Store" width="156" height="52"></a></div>
+  </div>
+  <button class="cine-hold" type="button" data-pause="暫停" data-play="播放" aria-label="暫停" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="p" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="g" d="M5 3v10l8-5z"/></svg></button>
+</section>
+
+<section class="ed" id="photo" aria-labelledby="photo-title">
+  <div class="ed-photo"><img class="on" src="/aki-studio/assets/s/open/flower-4.webp" srcset="/aki-studio/assets/s/open/flower-4-sm.webp 640w, /aki-studio/assets/s/open/flower-4.webp 1324w" sizes="100vw" width="1324" height="1656" alt="照片編輯器. 給每張照片底片的色彩。"></div>
   <div class="ed-shade"></div>
   <div class="ed-grid">
     <div class="ed-copy">
-      <h1 id="hero-title"><span class="kick">照片編輯器</span> 給每張照片<em>底片的色彩。</em></h1>
+      <h2 id="photo-title">照片<em>編輯器</em></h2>
       <p>Aki Studio 是適用於 iPhone 和 iPad 的照片編輯器，讓你的照片擁有底片的色彩。<span class="rest"> 選一款底片風格，用一個轉盤塑造光影與色彩，再以完整解析度儲存。無廣告、無需帳號、無追蹤。</span></p>
-      <div class="actions"><a class="app-store-badge" href="https://apps.apple.com/app/apple-store/id6812669869?pt=129466944&amp;ct=site-studio-zh-hant&amp;mt=8"><img src="/badges/download-on-the-app-store.svg" alt="下載, App Store" width="156" height="52"></a></div>
     </div>
     <div class="ed-rig"><div class="phone live"><div class="screen"><img class="ui" src="/aki-studio/assets/s/ui/zh-hant/01.webp" width="640" height="1391" alt=""><div class="shot"></div><div class="pdial" aria-hidden="true"><p><span></span> <b></b></p><i></i></div><div class="pstrip" aria-hidden="true"><div></div></div></div></div></div>
   </div>
@@ -142,7 +150,7 @@
 <section class="sec" id="looks" aria-labelledby="looks-title">
   <div class="wrap looks">
     <div class="looks-copy">
-      <div data-reveal><p class="eyebrow">風格</p><h2 id="looks-title">86 款<em>底片風格</em></h2><p class="lede">復古、電影感、日常和黑白底片濾鏡：<span class="nb">アキ</span>、<span class="nb">リン</span>、Film、Cinematic、Dark、Pastel、Daily 和 B&amp;W，另有春、夏、秋、冬二十四款風格。每款風格都會依照照片的光線與色彩自動調整。你可以設定強度，把喜愛的風格排在前面，按住照片即可查看原始照片。</p></div>
+      <div data-reveal><p class="eyebrow">風格</p><h2 id="looks-title">86 款<em>底片風格</em></h2><p class="lede">復古、電影感、日常和黑白底片濾鏡：<span class="nb">アキ</span>、<span class="nb">リン</span>、Film、Cinematic、Dark、Pastel、Daily 和 B&amp;W，另有春、夏、秋、冬二十四款風格。每款風格都有自己的個性。你可以設定強度，把喜愛的風格排在前面，按住照片即可查看原始照片。照片中有人物時，膚色保持自然。</p></div>
       <div class="cols" role="group" aria-label="風格"><button type="button" class="col" data-col="aki" aria-pressed="true"><b lang="ja">アキ</b><small>8</small></button><button type="button" class="col" data-col="rin" aria-pressed="false"><b lang="ja">リン</b><small>11</small></button><button type="button" class="col" data-col="film" aria-pressed="false"><b>Film</b><small>10</small></button><button type="button" class="col" data-col="cinematic" aria-pressed="false"><b>Cinematic</b><small>10</small></button><button type="button" class="col" data-col="dark" aria-pressed="false"><b>Dark</b><small>6</small></button><button type="button" class="col" data-col="pastel" aria-pressed="false"><b>Pastel</b><small>6</small></button><button type="button" class="col" data-col="bw" aria-pressed="false"><b>B&amp;W</b><small>6</small></button><button type="button" class="col" data-col="daily" aria-pressed="false"><b>Daily</b><small>5</small></button><button type="button" class="col" data-col="spring" aria-pressed="false"><b>春</b><small>6</small></button><button type="button" class="col" data-col="summer" aria-pressed="false"><b>夏</b><small>6</small></button><button type="button" class="col" data-col="autumn" aria-pressed="false"><b>秋</b><small>6</small></button><button type="button" class="col" data-col="winter" aria-pressed="false"><b>冬</b><small>6</small></button></div>
       <p class="st-cam"><a href="/zh-hant/aki-camera/">你在 Aki Cam 喜愛的那些風格。</a></p>
     </div>
@@ -260,7 +268,7 @@
 </div></footer>
 <script type="application/json" id="ed-data">{"base":"/aki-studio/assets/s/","ui":"/aki-studio/assets/s/ui/zh-hant/","scenes":[{"key":"flower","ui":"01","kind":"strip","rect":[24,398,1158,1448],"names":["名残 Nagori","胡桃 Kurumi","白雪 Shirayuki","朝凪 Asanagi","晴れ Hare","若葉 Wakaba","黄金 Kogane","時雨 Shigure"],"short":["Nagori","Kurumi","Shirayuki","Asanagi","Hare","Wakaba","Kogane","Shigure"],"start":4,"tiles":"open/flower-row.webp"},{"key":"shore","ui":"03","kind":"dial","rect":[27,354,1152,1536],"label":"曝光度","min":-1.2,"max":1.2,"def":0,"full":2,"ev":1,"start":0.2},{"key":"field","ui":"05","kind":"dial","rect":[91,354,1024,1536],"label":"飽和度","min":-90,"max":90,"def":0,"full":100,"start":45},{"key":"night","ui":"04","kind":"strip","rect":[91,354,1024,1536],"files":["fx/infrared","fx/fringe","fx/mist","fx/halation","fx/star","fx/anamorphic","fx/lightleak","fx/newsprint"],"names":["紅外線","色邊","柔霧","光暈","星芒鏡","變形光條","漏光","報紙網點"],"art":["infrared","fringe","mist","halation","star","anamorphic","lightLeak","newsprint"],"start":4}],"find":[["太暗",[["曝光度","讓整張照片更亮或更暗","<circle cx=\"12\" cy=\"12\" r=\"3.8\"/><path d=\"M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400\"/>"],["陰影","提亮最暗的部分","<path d=\"M12 4a8 8 0 1 1 0 16Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M12 4v16M9 6H6M9 10H3.500M9 14H3.500M9 18H6\"/>"],["曲線","逐點塑造光線與色彩","<path d=\"M4 4v16h16\" opacity=\".45\"/><path d=\"M4 20C13 19 10 6 20 5\"/>"]]],["皮膚偏黃",[["色溫","偏冷的藍或偏暖的金","<path d=\"M10 13.500V6a2 2 0 1 1 4 0v7.500a4 4 0 1 1-4 0Z\"/><path d=\"M12 9.500V17\"/>"],["色調","修正偏綠或偏粉","<path d=\"M12 4s6 6 6 10.200a6 6 0 0 1-12 0C6 10 12 4 12 4Z\"/><path d=\"M12 4s6 6 6 10.200a6 6 0 0 1-6 6Z\" fill=\"currentColor\" stroke=\"none\"/>"],["色彩混合器","只改一種顏色，其他不動","<circle cx=\"12\" cy=\"5.500\" r=\"1.900\"/><circle cx=\"17.600\" cy=\"8.800\" r=\"1.900\"/><circle cx=\"17.600\" cy=\"15.200\" r=\"1.900\"/><circle cx=\"12\" cy=\"18.500\" r=\"1.900\"/><circle cx=\"6.400\" cy=\"15.200\" r=\"1.900\"/><circle cx=\"6.400\" cy=\"8.800\" r=\"1.900\"/>"]]],["太平淡",[["對比","讓明暗拉開差距","<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4a8 8 0 0 1 0 16Z\" fill=\"currentColor\" stroke=\"none\"/>"],["清晰度","讓形體更有立體感","<path d=\"m3.500 18 5.500-9 3.500 5.500 2-3 6 6.500Z\"/><circle cx=\"16.500\" cy=\"6.500\" r=\"1.800\"/>"],["曲線","逐點塑造光線與色彩","<path d=\"M4 4v16h16\" opacity=\".45\"/><path d=\"M4 20C13 19 10 6 20 5\"/>"]]],["霧濛濛",[["去朦朧","去除霧霾薄霧，或添加霧感","<path d=\"M4 9h11M7 13h13M4 17h9\"/><path d=\"M18 9h2M4 13h.5M16 17h4\" opacity=\".5\"/>"],["對比","讓明暗拉開差距","<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4a8 8 0 0 1 0 16Z\" fill=\"currentColor\" stroke=\"none\"/>"],["黑色","決定黑色有多深","<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M8.500 12h7\" stroke=\"#000\"/>"]]],["天空太亮",[["亮部","找回最亮處的細節","<path d=\"M12 4a8 8 0 1 0 0 16\"/><path d=\"M12 4v16M15 6h3M15 10h5.500M15 14h5.500M15 18h3\"/>"],["白色","決定白色有多亮","<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 8.500v7M8.500 12h7\"/>"],["曝光度","讓整張照片更亮或更暗","<circle cx=\"12\" cy=\"12\" r=\"3.8\"/><path d=\"M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400\"/>"]]],["雜訊多",[["降噪","撫平弱光下的雜點","<circle cx=\"7\" cy=\"7\" r=\".9\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"6\" r=\".6\" fill=\"currentColor\"/><circle cx=\"6\" cy=\"12\" r=\".6\" fill=\"currentColor\"/><circle cx=\"10.500\" cy=\"11\" r=\".9\" fill=\"currentColor\"/><path d=\"M8 19c3 0 3-4 6-4s3-5 6-5\"/>"],["質感","突顯或撫平細微質感","<path d=\"M4 8c2.700-2 5.300 2 8 0s5.300 2 8 0M4 12c2.700-2 5.300 2 8 0s5.300 2 8 0M4 16c2.700-2 5.300 2 8 0s5.300 2 8 0\"/>"]]],["歪了",[["裁切","裁切並擺正照片","<path d=\"M7 3v14h14M3 7h14v14\"/>"],["透視","扶正歪斜的建築和牆面","<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"m6.500 17.500 11-11\"/>"]]],["舊底片",[["顆粒","細膩的底片顆粒","<g fill=\"currentColor\" stroke=\"none\"><circle cx=\"6\" cy=\"6\" r=\"1\"/><circle cx=\"11\" cy=\"5\" r=\".7\"/><circle cx=\"16\" cy=\"7\" r=\"1.100\"/><circle cx=\"8\" cy=\"11\" r=\".8\"/><circle cx=\"13\" cy=\"11\" r=\"1\"/><circle cx=\"18\" cy=\"12\" r=\".7\"/><circle cx=\"6\" cy=\"16\" r=\"1.100\"/><circle cx=\"11\" cy=\"17\" r=\".8\"/><circle cx=\"16\" cy=\"17\" r=\"1\"/><circle cx=\"19\" cy=\"18\" r=\".6\"/><\/g>"],["褪色黑色","把黑色提成柔灰，像舊相片","<circle cx=\"12\" cy=\"12\" r=\"8\" stroke-dasharray=\"2.600 2.900\"/><circle cx=\"12\" cy=\"12\" r=\"3.200\"/>"],["光暈","","<path d=\"m10 7 1.900 4.600 4.600 1.900-4.600 1.900L10 20l-1.900-4.600-4.600-1.900 4.600-1.900Z\"/><path d=\"m18 2.500.9 2.100 2.100.9-2.100.9L18 8.500l-.9-2.100-2.100-.9 2.100-.9Z\"/>"],["灰塵與刮痕","","<path d=\"m10 7 1.900 4.600 4.600 1.900-4.600 1.900L10 20l-1.900-4.600-4.600-1.900 4.600-1.900Z\"/><path d=\"m18 2.500.9 2.100 2.100.9-2.100.9L18 8.500l-.9-2.100-2.100-.9 2.100-.9Z\"/>"]]]]}</script>
 <script type="application/json" id="curve-data">{"soft":"M0 100C8.3 93.3 16.7 88.2 25.0 80.0C33.3 71.8 41.7 58.1 50.0 48.0C58.3 37.9 66.7 26.7 75.0 19.0C83.3 11.3 91.7 6.3 100 0","strong":"M0 100C8.3 95.7 16.7 93.4 25.0 87.0C33.3 80.6 41.7 62.5 50.0 50.0C58.3 37.5 66.7 18.1 75.0 12.0C83.3 5.9 91.7 4.0 100 0","faded":"M0 86.0C8.3 81.0 16.7 76.8 25.0 71.0C33.3 65.2 41.7 57.3 50.0 50.0C58.3 42.7 66.7 33.9 75.0 27.0C83.3 20.1 91.7 14.3 100 8.0","bright":"M0 98.0C8.3 86.7 16.7 74.4 25.0 64.0C33.3 53.6 41.7 43.1 50.0 35.0C58.3 26.9 66.7 19.6 75.0 14.0C83.3 8.4 91.7 4.7 100 0","night":"M0 100C8.3 96.0 16.7 93.1 25.0 88.0C33.3 82.9 41.7 75.1 50.0 67.0C58.3 58.9 66.7 48.0 75.0 38.0C83.3 28.0 91.7 17.3 100 7.0"}</script>
-<script defer src="/aki-studio/assets/page.js?v=20261228"></script>
-<script src="/shared/languages.js?v=20261228" defer></script>
+<script defer src="/aki-studio/assets/page.js?v=20270102"></script>
+<script src="/shared/languages.js?v=20270102" defer></script>
 </body>
 </html>

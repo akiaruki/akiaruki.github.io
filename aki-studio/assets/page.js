@@ -9,6 +9,32 @@ const data = JSON.parse($('#ed-data').textContent), lines = JSON.parse($('#curve
 const near = (el, fn, m = '500px') => { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); fn(); } }, { rootMargin: m }); io.observe(el); };
 const seen = (el, fn) => new IntersectionObserver((es) => fn(es[es.length - 1].isIntersecting)).observe(el);
 
+/* the film on the first screen, in pieces of one second (a server that has to look for a large file sends nothing of it for half a minute) */
+(() => {
+  const box = $('.cine'), film = box && $('video', box), hold = box && $('.cine-hold', box); if (!film || saver) return;
+  const base = film.dataset.film, PIECES = 28, KIND = 'video/mp4; codecs="avc1.64002a"', MS = window.ManagedMediaSource || window.MediaSource;
+  let held = calm.matches, inView = true;
+  const say = () => { hold.classList.toggle('held', held); hold.setAttribute('aria-label', held ? hold.dataset.play : hold.dataset.pause); };
+  const go = () => { if (!held && inView && !document.hidden) { const p = film.play(); if (p) p.catch(() => {}); } else film.pause(); };
+  const whole = () => { film.src = base + 'aki-studio.mp4'; film.loop = true; film.load(); go(); };
+  const pieces = async () => {
+    const ms = new MS(); film.disableRemotePlayback = true; film.src = URL.createObjectURL(ms);
+    await new Promise((ok) => ms.addEventListener('sourceopen', ok, { once: true })); URL.revokeObjectURL(film.src);
+    const sb = ms.addSourceBuffer(KIND), got = [], name = (i) => (i ? String(i - 1).padStart(2, '0') + '.m4s' : 'init.mp4');
+    const load = async (i) => { for (let t = 0; ; t++) { try { const r = await fetch(base + 'wide/' + name(i)); if (!r.ok) throw new Error(r.status); return await r.arrayBuffer(); } catch (e) { if (t > 2) throw e; await new Promise((ok) => setTimeout(ok, 400 * (t + 1))); } } };
+    const ask = (i) => { if (i <= PIECES && !got[i]) { got[i] = load(i); got[i].catch(() => {}); } };
+    for (let i = 0; i <= PIECES; i++) {
+      for (let k = i; k < i + 5; k++) ask(k);
+      const part = await got[i]; sb.appendBuffer(part); await new Promise((ok, no) => { sb.addEventListener('updateend', ok, { once: true }); sb.addEventListener('error', no, { once: true }); }); got[i] = 1; if (i === 1) go();
+    }
+    if (ms.readyState === 'open') ms.endOfStream();
+  };
+  film.addEventListener('ended', () => { if (film.buffered.length && film.buffered.start(0) < .1) { film.currentTime = 0; go(); } else whole(); });
+  hold.hidden = false; say(); hold.addEventListener('click', () => { held = !held; if (!held && !film.currentSrc) start(); say(); go(); });
+  let begun = false; const start = () => { if (begun) return; begun = true; if (MS && MS.isTypeSupported(KIND)) pieces().catch(whole); else whole(); };
+  seen(box, (v) => { inView = v; go(); }); document.addEventListener('visibilitychange', go); if (!held) start();
+})();
+
 /* header and reveal */
 const nav = $('.top'), menu = $('.menu'), ed = $('.ed');
 const open = (v) => { nav.classList.toggle('open', v); menu.setAttribute('aria-expanded', String(v)); };
@@ -40,6 +66,7 @@ class Stack {
   draw() {
     const set = this.sets.get(this.key); if (!set) return;
     let i = Math.floor(this.at), f = this.at - i; const { imgs } = set, last = imgs.length - 1; if (i >= last) { i = last; f = 0; }
+    if (!imgs[i]) return;
     if (!imgs[i].ok || (f && !imgs[i + 1].ok)) { let b = -1; imgs.forEach((m, k) => { if (m.ok && (b < 0 || Math.abs(k - this.at) < Math.abs(b - this.at))) b = k; }); if (b < 0) return; i = b; f = 0; }
     imgs.forEach((m, k) => { m.style.opacity = k === i ? 1 : k === i + 1 && f ? f : 0; });
   }

@@ -4,7 +4,7 @@ Usage: python tools/aki-studio-languages/build.py [folder to write into, default
 import html, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.normpath(os.path.join(HERE, "..", "..")); OUT = sys.argv[1] if len(sys.argv) > 1 else ROOT
-SITE = "https://akiaruki.github.io"; DATE = "2026-12-28"; VERSION = "20261228"
+SITE = "https://akiaruki.github.io"; DATE = "2027-01-02"; VERSION = "20270102"
 D = json.load(open(os.path.join(HERE, "text.json"), encoding="utf-8"))                      # slug -> name, subtitle, promo, description, heads, subs
 W = json.load(open(os.path.join(HERE, "words.json"), encoding="utf-8")); HL = json.load(open(os.path.join(HERE, "headline.json"), encoding="utf-8"))
 C = json.load(open(os.path.join(HERE, "..", "aki-camera-languages", "text.json"), encoding="utf-8"))
@@ -78,6 +78,16 @@ def evergreen(s):
     s = re.split("[:：]", s, maxsplit=1)[1].strip(); assert not re.search(r"\d\.\d", s), s
     return s[0].upper() + s[1:]
 
+def FILM_WORDS(slug):
+    """Pause and Play, as the Aki Cam page says them."""
+    def look(x, k):
+        if isinstance(x, dict):
+            if k in x: return x[k]
+            for v in x.values():
+                r = look(v, k)
+                if r: return r
+    return (look(C.get(slug, {}), "Pause") or "Pause", look(C.get(slug, {}), "Play") or "Play")
+
 def page(slug):
     d, x = D[slug], ui(slug); intro, S = parts(d); H = {k: join(slug, v) for k, v in d["heads"].items()}; sub = {k: e(v) for k, v in d["subs"].items()}
     t = lambda k: k if slug == "en" else W["words"][slug].get(k, k); T_ = lambda k: e(t(k)); cam = C.get(slug, {})
@@ -127,7 +137,7 @@ def page(slug):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/aki-studio/favicon-tab.svg?v=20261104">
 <link rel="apple-touch-icon" href="/aki-studio/favicon-app.png">
-<link rel="preload" as="image" href="{A}open/flower-4.webp" imagesrcset="{A}open/flower-4-sm.webp 640w, {A}open/flower-4.webp 1324w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="/aki-studio/assets/film/open.webp" fetchpriority="high">
 <link rel="stylesheet" href="/aki-camera/assets/app.css?v={VERSION}">
 <link rel="stylesheet" href="/aki-studio/page.css?v={VERSION}">
 <script type="application/ld+json">
@@ -144,14 +154,22 @@ def page(slug):
   <button class="menu" aria-label="{e(x["menu"])}" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
 </header>
 <main id="main">
-<section class="ed" id="open" aria-labelledby="hero-title">
-  <div class="ed-photo"><img class="on" src="{A}open/flower-4.webp" srcset="{A}open/flower-4-sm.webp 640w, {A}open/flower-4.webp 1324w" sizes="100vw" width="1324" height="1656" fetchpriority="high" alt="{H["01"][1]}. {sub["01"]}"></div>
+<section class="cine" id="open" aria-labelledby="hero-title">
+  <div class="cine-film"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true" poster="/aki-studio/assets/film/open.webp" data-film="/aki-studio/assets/film/"></video></div>
+  <div class="cine-copy">
+    <h1 id="hero-title">{star(HL[slug])}</h1>
+    <div class="actions">{badge()}</div>
+  </div>
+  <button class="cine-hold" type="button" data-pause="{e(x.get("Pause") or cam.get("Pause") or FILM_WORDS(slug)[0])}" data-play="{e(x.get("Play") or cam.get("Play") or FILM_WORDS(slug)[1])}" aria-label="{e(x.get("Pause") or cam.get("Pause") or FILM_WORDS(slug)[0])}" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="p" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="g" d="M5 3v10l8-5z"/></svg></button>
+</section>
+
+<section class="ed" id="photo" aria-labelledby="photo-title">
+  <div class="ed-photo"><img class="on" src="{A}open/flower-4.webp" srcset="{A}open/flower-4-sm.webp 640w, {A}open/flower-4.webp 1324w" sizes="100vw" width="1324" height="1656" alt="{H["01"][1]}. {sub["01"]}"></div>
   <div class="ed-shade"></div>
   <div class="ed-grid">
     <div class="ed-copy">
-      <h1 id="hero-title"><span class="kick">{e(H["01"][1])}</span> {star(HL[slug])}</h1>
+      <h2 id="photo-title">{H["01"][0]}</h2>
       <p>{first}<span class="rest"> {rest}</span></p>
-      <div class="actions">{badge()}</div>
     </div>
     <div class="ed-rig">{phone("live", f'<img class="ui" src="{A}ui/{slug}/01.webp" width="640" height="1391" alt=""><div class="shot"></div><div class="pdial" aria-hidden="true"><p><span></span> <b></b></p><i></i></div><div class="pstrip" aria-hidden="true"><div></div></div>')}</div>
   </div>
